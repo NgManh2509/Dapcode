@@ -1554,9 +1554,9 @@
     "semantic_hash": ""
   },
   "DapcodeFrontend/src/api/client.js": {
-    "mtime": 1795231937.6754134,
-    "seen": 1795231974.9186888,
-    "ast_hash": "ae54c1740f45050ad7f0c68713d5dd8e",
+    "mtime": 1795349293.139822,
+    "seen": 1795349942.3925745,
+    "ast_hash": "685968c1ba19704e2e92ff697db55120",
     "semantic_hash": ""
   },
   "DapcodeFrontend/src/api/problems.js": {
@@ -1584,21 +1584,21 @@
     "semantic_hash": ""
   },
   "DapcodeFrontend/src/components/AuthModal.jsx": {
-    "mtime": 1791907253.2672594,
-    "seen": 1791907634.137134,
-    "ast_hash": "5fb3672c3f20081102b0a4ec7ed389a5",
+    "mtime": 1795349897.761577,
+    "seen": 1795349942.3934321,
+    "ast_hash": "7d8b8b5b57e295a222bc10a686fc7f88",
     "semantic_hash": ""
   },
   "DapcodeFrontend/src/components/CodeEditor.jsx": {
-    "mtime": 1791789608.8990083,
-    "seen": 1791789792.3552516,
-    "ast_hash": "fa95c709042b27dfe9587ab4d755e7d2",
+    "mtime": 1795348782.1241305,
+    "seen": 1795349266.0032747,
+    "ast_hash": "9efc47a6eeb2716fa6c2ae451ec55e3b",
     "semantic_hash": ""
   },
   "DapcodeFrontend/src/components/ConsoleDrawer.jsx": {
-    "mtime": 1792129410.6082857,
-    "seen": 1792129891.6517968,
-    "ast_hash": "d2df54d2300c2843a5d7b1d2c1f2ebe6",
+    "mtime": 1795348782.320389,
+    "seen": 1795349266.0032773,
+    "ast_hash": "dafea22bdb159f4afc4e4c3838e6e692",
     "semantic_hash": ""
   },
   "DapcodeFrontend/src/components/DifficultyBadge.jsx": {
@@ -1614,9 +1614,9 @@
     "semantic_hash": ""
   },
   "DapcodeFrontend/src/components/Navbar.jsx": {
-    "mtime": 1795166725.4721508,
-    "seen": 1795168185.772675,
-    "ast_hash": "815cb3ab7f518216d78798d7db5a9e79",
+    "mtime": 1795349293.5097914,
+    "seen": 1795349942.3939593,
+    "ast_hash": "16f2811b15d826f74c8fb7eb1ed5ab91",
     "semantic_hash": ""
   },
   "DapcodeFrontend/src/components/ProgressSidebar.jsx": {
@@ -1698,9 +1698,9 @@
     "semantic_hash": ""
   },
   "DapcodeFrontend/src/pages/WorkspacePage.jsx": {
-    "mtime": 1795166725.6947534,
-    "seen": 1795168185.776039,
-    "ast_hash": "bba9e17033a71ed9a0677098b2210a01",
+    "mtime": 1795349224.9561155,
+    "seen": 1795349266.0056343,
+    "ast_hash": "0ba22669e7823ceb3429496c7044ee5b",
     "semantic_hash": ""
   },
   "DapcodeFrontend/vite.config.js": {
@@ -1800,9 +1800,9 @@
     "semantic_hash": ""
   },
   "DapcodeFrontend/index.html": {
-    "mtime": 1791907069.973773,
-    "seen": 1791907634.165483,
-    "ast_hash": "2acaa1add9535a0963d799124b0085cf",
+    "mtime": 1795349894.561503,
+    "seen": 1795349942.4613209,
+    "ast_hash": "f5d2cad223430c8b5eecd870c706c797",
     "semantic_hash": ""
   },
   "DapcodeFrontend/public/favicon.svg": {
@@ -1890,9 +1890,9 @@
     "semantic_hash": ""
   },
   "DapcodeFrontend/src/components/DapcodeLogo.jsx": {
-    "mtime": 1791907049.516829,
-    "seen": 1791907634.137274,
-    "ast_hash": "310a8b7c9b0ecf5d8e3745da79b36c87",
+    "mtime": 1795349892.6510072,
+    "seen": 1795349942.393697,
+    "ast_hash": "22670aa1f33b88fcf6e967f80e74ba07",
     "semantic_hash": ""
   },
   "DapcodeFrontend/public/dapcode_logo.png": {
@@ -2157,6 +2157,12 @@
     "mtime": 1795231930.1337204,
     "seen": 1795231974.9192462,
     "ast_hash": "9b76a46e3edc3ceddbb278337e1b0521",
+    "semantic_hash": ""
+  },
+  "DapcodeFrontend/public/LietCodeLogo.svg": {
+    "mtime": 1795349890.56186,
+    "seen": 1795349942.462191,
+    "ast_hash": "b810a1933fc99057da9a3b02e89fd1fb",
     "semantic_hash": ""
   }
 }

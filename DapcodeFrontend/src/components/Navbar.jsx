@@ -52,24 +52,52 @@ export default function Navbar() {
   }, []);
 
   useEffect(() => {
+    const syncAuthFromStorage = () => {
+      try {
+        const token = localStorage.getItem('dapcode_token');
+        const rawUser = localStorage.getItem('dapcode_user');
+        if (!token) {
+          if (rawUser) localStorage.removeItem('dapcode_user');
+          setUser(null);
+          return;
+        }
+        setUser(rawUser ? JSON.parse(rawUser) : null);
+      } catch {
+        setUser(null);
+      }
+    };
+
+    window.addEventListener('dapcode-auth-change', syncAuthFromStorage);
+    return () => window.removeEventListener('dapcode-auth-change', syncAuthFromStorage);
+  }, []);
+
+  useEffect(() => {
     const token = localStorage.getItem('dapcode_token');
-    if (token && !user) {
-      getCurrentUser()
-        .then((res) => {
-          let userData = res?.data || res;
-          if (userData && userData.data && typeof userData.data === 'object') {
-            userData = userData.data;
-          }
-          if (userData && (userData.id || userData.email || userData.username)) {
-            if (!userData.name && userData.username) userData.name = userData.username;
-            localStorage.setItem('dapcode_user', JSON.stringify(userData));
-            setUser(userData);
-            window.dispatchEvent(new Event('dapcode-auth-change'));
-          }
-        })
-        .catch(() => {});
+    if (!token) {
+      if (user) {
+        localStorage.removeItem('dapcode_user');
+        setUser(null);
+      }
+      return;
     }
-  }, [user]);
+
+    // Luôn kiểm tra token với Backend khi mở trang để đồng bộ XP/Streak mới nhất hoặc tự đăng xuất nếu token hết hạn
+    getCurrentUser()
+      .then((res) => {
+        let userData = res?.data || res;
+        if (userData && userData.data && typeof userData.data === 'object') {
+          userData = userData.data;
+        }
+        if (userData && (userData.id || userData.email || userData.username)) {
+          if (!userData.name && userData.username) userData.name = userData.username;
+          localStorage.setItem('dapcode_user', JSON.stringify(userData));
+          setUser(userData);
+        }
+      })
+      .catch(() => {
+        // Nếu 401 thì interceptor trong client.js đã tự xóa token & user và phát sự kiện dapcode-auth-change
+      });
+  }, []);
 
   const handleLogout = () => {
     localStorage.removeItem('dapcode_user');

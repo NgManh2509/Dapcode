@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
-import { X, Sparkles, User, ShieldCheck, AlertCircle, Loader2 } from 'lucide-react';
+import { X, User, ShieldCheck, AlertCircle, Loader2 } from 'lucide-react';
 import api from '../api/client';
+import DapcodeLogo from './DapcodeLogo';
 
 export default function AuthModal({ isOpen, onClose, onLoginSuccess, promptMessage }) {
   const [isLoading, setIsLoading] = useState(false);
@@ -53,23 +54,39 @@ export default function AuthModal({ isOpen, onClose, onLoginSuccess, promptMessa
     }
   };
 
-  const handleAdminDemoLogin = () => {
+  const handleAdminDemoLogin = async () => {
     setIsLoading(true);
-    const adminUser = {
-      id: '00000000-0000-0000-0000-000000000001',
-      username: 'lietcode_admin',
-      name: 'LiệtCode Admin',
-      email: 'admin@lietcode.io',
-      role: 'ROLE_ADMIN',
-      avatarUrl: 'https://api.dicebear.com/7.x/bottts/svg?seed=dapcode_admin',
-      streak: 30,
-      xp: 9999,
-    };
-    localStorage.setItem('dapcode_user', JSON.stringify(adminUser));
-    localStorage.setItem('dapcode_token', 'demo_admin_jwt_token');
-    if (onLoginSuccess) onLoginSuccess(adminUser);
-    setIsLoading(false);
-    onClose();
+    setErrorMsg(null);
+    try {
+      const res = await api.post('/auth/admin/login', {
+        usernameOrEmail: 'admin@dapcode.io',
+        password: 'admin123',
+      });
+      const data = res?.data || res;
+      if (data && data.token) {
+        localStorage.setItem('dapcode_token', data.token);
+        const adminUser = data.user || {
+          username: 'dapcode_admin',
+          name: 'LiệtCode Admin',
+          email: 'admin@dapcode.io',
+          role: 'ROLE_ADMIN',
+        };
+        if (!adminUser.name && adminUser.username) adminUser.name = adminUser.username;
+        localStorage.setItem('dapcode_user', JSON.stringify(adminUser));
+        if (onLoginSuccess) onLoginSuccess(adminUser);
+        window.dispatchEvent(new Event('dapcode-auth-change'));
+        onClose();
+        return;
+      }
+      setErrorMsg('Không nhận được token hợp lệ từ máy chủ.');
+    } catch (err) {
+      setErrorMsg(
+        err.response?.data?.message ||
+          'Không thể đăng nhập Admin. Hãy kiểm tra Backend đã chạy chưa.'
+      );
+    } finally {
+      setIsLoading(false);
+    }
   };
 
   return (
@@ -88,8 +105,8 @@ export default function AuthModal({ isOpen, onClose, onLoginSuccess, promptMessa
 
         {/* Modal Brand Header */}
         <div className="text-center mb-5">
-          <div className="mx-auto mb-3 flex h-10 w-10 items-center justify-center rounded-xl bg-[#262626] dark:bg-[#EFF1F6] text-white dark:text-[#262626]">
-            <Sparkles className="h-5 w-5" />
+          <div className="mx-auto mb-3 flex h-12 w-12 items-center justify-center rounded-xl bg-[#F7F8FA] dark:bg-[#333333] border border-[#E6E6E6] dark:border-[#3E3E3E]">
+            <DapcodeLogo size="lg" />
           </div>
           <h2 className="text-base font-semibold text-[#262626] dark:text-[#EFF1F6] tracking-tight">
             Đăng nhập vào LiệtCode

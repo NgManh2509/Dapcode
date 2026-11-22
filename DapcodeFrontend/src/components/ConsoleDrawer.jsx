@@ -1,23 +1,28 @@
 import React, { useState } from 'react';
 import { 
-  Play, 
-  Send, 
   Terminal, 
   CheckCircle2, 
   XCircle, 
   Clock, 
   Cpu, 
   AlertCircle,
-  Loader2 
+  Loader2,
+  ChevronDown
 } from 'lucide-react';
 
 export default function ConsoleDrawer({
   publicTestCases = [],
   submissionState, // { isRunning, isSubmitting, progress, result, error }
-  onRunCode,
-  onSubmitCode,
+  activeTab: controlledTab,
+  onTabChange,
+  onClose,
 }) {
-  const [activeTab, setActiveTab] = useState('testcases'); // 'testcases' | 'result'
+  const [internalTab, setInternalTab] = useState('testcases'); // 'testcases' | 'result'
+  const activeTab = controlledTab || internalTab;
+  const setActiveTab = (tab) => {
+    setInternalTab(tab);
+    if (onTabChange) onTabChange(tab);
+  };
   const [selectedTestCaseIndex, setSelectedTestCaseIndex] = useState(0);
 
   const { isRunning, isSubmitting, progress, result, error } = submissionState;
@@ -95,42 +100,17 @@ export default function ConsoleDrawer({
           </button>
         </div>
 
-        {/* Action Buttons: Run & Submit */}
-        <div className="flex items-center space-x-2">
+        {/* Close / Collapse Drawer Button */}
+        {onClose && (
           <button
             type="button"
-            disabled={isBusy}
-            onClick={() => {
-              setActiveTab('result');
-              onRunCode();
-            }}
-            className="flex items-center space-x-1.5 rounded-lg bg-white hover:bg-neutral-100 dark:bg-[#282828] dark:hover:bg-[#333333] disabled:opacity-50 border border-[#E6E6E6] dark:border-[#3E3E3E] px-3.5 py-1.5 text-xs font-medium text-neutral-700 dark:text-neutral-200 transition-colors"
+            onClick={onClose}
+            title="Thu gọn bảng kiểm thử"
+            className="flex h-7 w-7 items-center justify-center rounded-md text-neutral-500 hover:bg-[#E6E6E6] dark:hover:bg-[#282828] hover:text-[#262626] dark:hover:text-[#EFF1F6] transition-colors cursor-pointer"
           >
-            {isRunning ? (
-              <Loader2 className="h-3.5 w-3.5 animate-spin text-neutral-500 dark:text-neutral-400" />
-            ) : (
-              <Play className="h-3.5 w-3.5 text-neutral-600 dark:text-neutral-400 fill-neutral-600 dark:fill-neutral-400" />
-            )}
-            <span>Run Code</span>
+            <ChevronDown className="h-4 w-4" />
           </button>
-
-          <button
-            type="button"
-            disabled={isBusy}
-            onClick={() => {
-              setActiveTab('result');
-              onSubmitCode();
-            }}
-            className="flex items-center space-x-1.5 rounded-lg bg-[#2CBB5D] hover:bg-[#28A754] disabled:opacity-50 px-4 py-1.5 text-xs font-medium text-white transition-colors"
-          >
-            {isSubmitting ? (
-              <Loader2 className="h-3.5 w-3.5 animate-spin text-white" />
-            ) : (
-              <Send className="h-3.5 w-3.5" />
-            )}
-            <span>Submit</span>
-          </button>
-        </div>
+        )}
       </div>
 
       {/* Drawer Body Content */}

@@ -173,19 +173,6 @@
       "source_location": "L7"
     },
     {
-      "id": "backend_core_src_main_java_com_dapcode_backend_core_service_submission_submissionservice_submissionservice",
-      "label": "SubmissionService",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "community": 13,
-      "community_name": "org.junit.jupiter.api.Test",
-      "file_type": "code",
-      "norm_label": "submissionservice",
-      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/service/submission/SubmissionService.java",
-      "source_location": "L13"
-    },
-    {
       "id": "backend_core_src_test_java_com_dapcode_backend_core_controller_problemapiintegrationtest_problemapiintegrationtest",
       "label": "ProblemApiIntegrationTest",
       "_callable": true,
@@ -197,32 +184,6 @@
       "norm_label": "problemapiintegrationtest",
       "source_file": "backend-core/src/test/java/com/dapcode/backend_core/controller/ProblemApiIntegrationTest.java",
       "source_location": "L21"
-    },
-    {
-      "id": "backend_core_src_test_java_com_dapcode_backend_core_service_submission_submissionharnessintegrationtest_submissionharnessintegrationtest",
-      "label": "SubmissionHarnessIntegrationTest",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "community": 13,
-      "community_name": "org.junit.jupiter.api.Test",
-      "file_type": "code",
-      "norm_label": "submissionharnessintegrationtest",
-      "source_file": "backend-core/src/test/java/com/dapcode/backend_core/service/submission/SubmissionHarnessIntegrationTest.java",
-      "source_location": "L17"
-    },
-    {
-      "id": "backend_core_src_test_java_com_dapcode_backend_core_service_submissionevaluationintegrationtest_submissionevaluationintegrationtest",
-      "label": "SubmissionEvaluationIntegrationTest",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "community": 13,
-      "community_name": "org.junit.jupiter.api.Test",
-      "file_type": "code",
-      "norm_label": "submissionevaluationintegrationtest",
-      "source_file": "backend-core/src/test/java/com/dapcode/backend_core/service/SubmissionEvaluationIntegrationTest.java",
-      "source_location": "L19"
     },
     {
       "id": "ai_service_app_core_config_settings",
@@ -511,19 +472,6 @@
       "source_location": "L12"
     },
     {
-      "id": "backend_core_src_main_java_com_dapcode_backend_core_repository_theoryrepository_theoryrepository",
-      "label": "TheoryRepository",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "community": 216,
-      "community_name": "TheoryRepository",
-      "file_type": "code",
-      "norm_label": "theoryrepository",
-      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/repository/TheoryRepository.java",
-      "source_location": "L13"
-    },
-    {
       "id": "backend_core_src_main_java_com_dapcode_backend_core_exception_globalexceptionhandler_globalexceptionhandler",
       "label": "GlobalExceptionHandler",
       "_callable": true,
@@ -535,6 +483,19 @@
       "norm_label": "globalexceptionhandler",
       "source_file": "backend-core/src/main/java/com/dapcode/backend_core/exception/GlobalExceptionHandler.java",
       "source_location": "L11"
+    },
+    {
+      "id": "backend_core_src_main_java_com_dapcode_backend_core_repository_theoryrepository_theoryrepository",
+      "label": "TheoryRepository",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 218,
+      "community_name": "TheoryServiceImpl",
+      "file_type": "code",
+      "norm_label": "theoryrepository",
+      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/repository/TheoryRepository.java",
+      "source_location": "L13"
     },
     {
       "id": "backend_core_src_main_java_com_dapcode_backend_core_service_theory_theoryserviceimpl_theoryserviceimpl",
@@ -574,19 +535,6 @@
       "norm_label": "errorcode",
       "source_file": "backend-core/src/main/java/com/dapcode/backend_core/common/ErrorCode.java",
       "source_location": "L6"
-    },
-    {
-      "id": "backend_core_src_main_java_com_dapcode_backend_core_service_problem_problemserviceimpl_problemserviceimpl",
-      "label": "ProblemServiceImpl",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "community": 253,
-      "community_name": "ProblemServiceImpl",
-      "file_type": "code",
-      "norm_label": "problemserviceimpl",
-      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/service/problem/ProblemServiceImpl.java",
-      "source_location": "L29"
     },
     {
       "id": "backend_core_src_main_java_com_dapcode_backend_core_config_securityconfig_securityconfig",
@@ -836,19 +784,6 @@
       "source_location": "L12"
     },
     {
-      "id": "backend_core_src_main_java_com_dapcode_backend_core_judge0_judge0client_judge0client",
-      "label": "Judge0Client",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "community": 260,
-      "community_name": "SubmissionServiceImpl",
-      "file_type": "code",
-      "norm_label": "judge0client",
-      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/judge0/Judge0Client.java",
-      "source_location": "L5"
-    },
-    {
       "id": "backend_core_src_main_java_com_dapcode_backend_core_service_submission_codeharnessservice_codeharnessservice",
       "label": "CodeHarnessService",
       "_callable": true,
@@ -886,6 +821,19 @@
       "norm_label": "submissionserviceimpl",
       "source_file": "backend-core/src/main/java/com/dapcode/backend_core/service/submission/SubmissionServiceImpl.java",
       "source_location": "L35"
+    },
+    {
+      "id": "backend_core_src_main_java_com_dapcode_backend_core_service_submission_submissionstreammanager_submissionstreammanager",
+      "label": "SubmissionStreamManager",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 260,
+      "community_name": "SubmissionServiceImpl",
+      "file_type": "code",
+      "norm_label": "submissionstreammanager",
+      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/service/submission/SubmissionStreamManager.java",
+      "source_location": "L18"
     },
     {
       "id": "backend_core_src_main_java_com_dapcode_backend_core_ai_aiserviceclientimpl_aiserviceclientimpl",
@@ -927,17 +875,17 @@
       "source_location": "L16"
     },
     {
-      "id": "backend_core_src_main_java_com_dapcode_backend_core_service_submission_submissionstreammanager_submissionstreammanager",
-      "label": "SubmissionStreamManager",
+      "id": "backend_core_src_main_java_com_dapcode_backend_core_entity_testcase_testcase",
+      "label": "TestCase",
       "_callable": true,
       "_callable_class": true,
       "_origin": "ast",
-      "community": 262,
-      "community_name": "SubmissionStreamManager",
+      "community": 263,
+      "community_name": "AppException",
       "file_type": "code",
-      "norm_label": "submissionstreammanager",
-      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/service/submission/SubmissionStreamManager.java",
-      "source_location": "L18"
+      "norm_label": "testcase",
+      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/entity/TestCase.java",
+      "source_location": "L23"
     },
     {
       "id": "backend_core_src_main_java_com_dapcode_backend_core_exception_appexception_appexception",
@@ -953,6 +901,32 @@
       "source_location": "L7"
     },
     {
+      "id": "backend_core_src_main_java_com_dapcode_backend_core_repository_testcaserepository_testcaserepository",
+      "label": "TestCaseRepository",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 263,
+      "community_name": "AppException",
+      "file_type": "code",
+      "norm_label": "testcaserepository",
+      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/repository/TestCaseRepository.java",
+      "source_location": "L10"
+    },
+    {
+      "id": "backend_core_src_main_java_com_dapcode_backend_core_service_problem_problemserviceimpl_problemserviceimpl",
+      "label": "ProblemServiceImpl",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 263,
+      "community_name": "AppException",
+      "file_type": "code",
+      "norm_label": "problemserviceimpl",
+      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/service/problem/ProblemServiceImpl.java",
+      "source_location": "L29"
+    },
+    {
       "id": "backend_core_src_main_java_com_dapcode_backend_core_service_testcase_testcaseserviceimpl_testcaseserviceimpl",
       "label": "TestCaseServiceImpl",
       "_callable": true,
@@ -964,19 +938,6 @@
       "norm_label": "testcaseserviceimpl",
       "source_file": "backend-core/src/main/java/com/dapcode/backend_core/service/testcase/TestCaseServiceImpl.java",
       "source_location": "L21"
-    },
-    {
-      "id": "backend_core_src_main_java_com_dapcode_backend_core_service_user_adminuserserviceimpl_adminuserserviceimpl",
-      "label": "AdminUserServiceImpl",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "community": 263,
-      "community_name": "AppException",
-      "file_type": "code",
-      "norm_label": "adminuserserviceimpl",
-      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/service/user/AdminUserServiceImpl.java",
-      "source_location": "L22"
     },
     {
       "id": "backend_core_src_main_java_com_dapcode_backend_core_judge0_judge0status_judge0status",
@@ -1057,6 +1018,19 @@
       "source_location": "L10"
     },
     {
+      "id": "backend_core_src_main_java_com_dapcode_backend_core_judge0_judge0client_judge0client",
+      "label": "Judge0Client",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 266,
+      "community_name": "Judge0Response",
+      "file_type": "code",
+      "norm_label": "judge0client",
+      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/judge0/Judge0Client.java",
+      "source_location": "L5"
+    },
+    {
       "id": "backend_core_src_main_java_com_dapcode_backend_core_judge0_judge0response_judge0response",
       "label": "Judge0Response",
       "_callable": true,
@@ -1070,13 +1044,26 @@
       "source_location": "L8"
     },
     {
+      "id": "backend_core_src_test_java_com_dapcode_backend_core_judge0_judge0clientintegrationtest_judge0clientintegrationtest",
+      "label": "Judge0ClientIntegrationTest",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 266,
+      "community_name": "Judge0Response",
+      "file_type": "code",
+      "norm_label": "judge0clientintegrationtest",
+      "source_file": "backend-core/src/test/java/com/dapcode/backend_core/judge0/Judge0ClientIntegrationTest.java",
+      "source_location": "L14"
+    },
+    {
       "id": "backend_core_src_main_java_com_dapcode_backend_core_judge0_judge0response_status",
       "label": "Status",
       "_callable": true,
       "_callable_class": true,
       "_origin": "ast",
       "community": 267,
-      "community_name": "UserRepository",
+      "community_name": "ProblemApiIntegrationTest.java",
       "file_type": "code",
       "norm_label": "status",
       "source_file": "backend-core/src/main/java/com/dapcode/backend_core/judge0/Judge0Response.java",
@@ -1088,12 +1075,25 @@
       "_callable": true,
       "_callable_class": true,
       "_origin": "ast",
-      "community": 267,
+      "community": 268,
       "community_name": "UserRepository",
       "file_type": "code",
       "norm_label": "userrepository",
       "source_file": "backend-core/src/main/java/com/dapcode/backend_core/repository/UserRepository.java",
       "source_location": "L14"
+    },
+    {
+      "id": "backend_core_src_main_java_com_dapcode_backend_core_service_submission_submissionservice_submissionservice",
+      "label": "SubmissionService",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 268,
+      "community_name": "UserRepository",
+      "file_type": "code",
+      "norm_label": "submissionservice",
+      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/service/submission/SubmissionService.java",
+      "source_location": "L13"
     },
     {
       "id": "backend_core_src_test_java_com_dapcode_backend_core_backendcoreapplicationtests_backendcoreapplicationtests",
@@ -1102,24 +1102,37 @@
       "_callable_class": true,
       "_origin": "ast",
       "community": 268,
-      "community_name": "SubmissionEvaluationIntegrationTest.java",
+      "community_name": "UserRepository",
       "file_type": "code",
       "norm_label": "backendcoreapplicationtests",
       "source_file": "backend-core/src/test/java/com/dapcode/backend_core/BackendCoreApplicationTests.java",
       "source_location": "L6"
     },
     {
-      "id": "backend_core_src_test_java_com_dapcode_backend_core_judge0_judge0clientintegrationtest_judge0clientintegrationtest",
-      "label": "Judge0ClientIntegrationTest",
+      "id": "backend_core_src_test_java_com_dapcode_backend_core_service_submission_submissionharnessintegrationtest_submissionharnessintegrationtest",
+      "label": "SubmissionHarnessIntegrationTest",
       "_callable": true,
       "_callable_class": true,
       "_origin": "ast",
       "community": 268,
-      "community_name": "SubmissionEvaluationIntegrationTest.java",
+      "community_name": "UserRepository",
       "file_type": "code",
-      "norm_label": "judge0clientintegrationtest",
-      "source_file": "backend-core/src/test/java/com/dapcode/backend_core/judge0/Judge0ClientIntegrationTest.java",
-      "source_location": "L14"
+      "norm_label": "submissionharnessintegrationtest",
+      "source_file": "backend-core/src/test/java/com/dapcode/backend_core/service/submission/SubmissionHarnessIntegrationTest.java",
+      "source_location": "L17"
+    },
+    {
+      "id": "backend_core_src_test_java_com_dapcode_backend_core_service_submissionevaluationintegrationtest_submissionevaluationintegrationtest",
+      "label": "SubmissionEvaluationIntegrationTest",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 268,
+      "community_name": "UserRepository",
+      "file_type": "code",
+      "norm_label": "submissionevaluationintegrationtest",
+      "source_file": "backend-core/src/test/java/com/dapcode/backend_core/service/SubmissionEvaluationIntegrationTest.java",
+      "source_location": "L19"
     },
     {
       "id": "backend_core_src_main_java_com_dapcode_backend_core_controller_authcontroller_authcontroller",
@@ -1226,30 +1239,17 @@
       "source_location": "L11"
     },
     {
-      "id": "backend_core_src_main_java_com_dapcode_backend_core_entity_testcase_testcase",
-      "label": "TestCase",
+      "id": "backend_core_src_main_java_com_dapcode_backend_core_service_user_adminuserserviceimpl_adminuserserviceimpl",
+      "label": "AdminUserServiceImpl",
       "_callable": true,
       "_callable_class": true,
       "_origin": "ast",
       "community": 28,
-      "community_name": "ProblemServiceImpl.java",
+      "community_name": "AdminUserServiceImpl",
       "file_type": "code",
-      "norm_label": "testcase",
-      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/entity/TestCase.java",
-      "source_location": "L23"
-    },
-    {
-      "id": "backend_core_src_main_java_com_dapcode_backend_core_repository_testcaserepository_testcaserepository",
-      "label": "TestCaseRepository",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "community": 28,
-      "community_name": "ProblemServiceImpl.java",
-      "file_type": "code",
-      "norm_label": "testcaserepository",
-      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/repository/TestCaseRepository.java",
-      "source_location": "L10"
+      "norm_label": "adminuserserviceimpl",
+      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/service/user/AdminUserServiceImpl.java",
+      "source_location": "L22"
     },
     {
       "id": "backend_core_src_main_java_com_dapcode_backend_core_ai_aiconfig_aiconfig",
@@ -1810,18 +1810,6 @@
       "source_location": "L10"
     },
     {
-      "id": "backend_core_src_main_java_com_dapcode_backend_core_service_submission_submissionservice_submissionservice_getsolvedproblemslugs",
-      "label": ".getSolvedProblemSlugs()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 13,
-      "community_name": "org.junit.jupiter.api.Test",
-      "file_type": "code",
-      "norm_label": ".getsolvedproblemslugs()",
-      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/service/submission/SubmissionService.java",
-      "source_location": "L21"
-    },
-    {
       "id": "backend_core_src_main_java_com_dapcode_backend_core_service_submission_submissionservice_submissionservice_submitandevaluate",
       "label": ".submitAndEvaluate()",
       "_callable": true,
@@ -2072,6 +2060,18 @@
       "source_location": "L35"
     },
     {
+      "id": "backend_core_src_main_java_com_dapcode_backend_core_repository_problemrepository_problemrepository_existsbyslug",
+      "label": ".existsBySlug()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 17,
+      "community_name": "SubmissionServiceImpl.java",
+      "file_type": "code",
+      "norm_label": ".existsbyslug()",
+      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/repository/ProblemRepository.java",
+      "source_location": "L18"
+    },
+    {
       "id": "backend_core_src_main_java_com_dapcode_backend_core_repository_problemrepository_problemrepository_findbydifficulty",
       "label": ".findByDifficulty()",
       "_callable": true,
@@ -2094,18 +2094,6 @@
       "norm_label": ".countbystatus()",
       "source_file": "backend-core/src/main/java/com/dapcode/backend_core/repository/SubmissionRepository.java",
       "source_location": "L19"
-    },
-    {
-      "id": "backend_core_src_main_java_com_dapcode_backend_core_repository_submissionrepository_submissionrepository_existsbyuseridandproblemidandstatus",
-      "label": ".existsByUserIdAndProblemIdAndStatus()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 17,
-      "community_name": "SubmissionServiceImpl.java",
-      "file_type": "code",
-      "norm_label": ".existsbyuseridandproblemidandstatus()",
-      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/repository/SubmissionRepository.java",
-      "source_location": "L28"
     },
     {
       "id": "backend_core_src_main_java_com_dapcode_backend_core_repository_submissionrepository_submissionrepository_findbycreatedatafterorderbycreatedatasc",
@@ -2616,6 +2604,18 @@
       "source_location": "L19"
     },
     {
+      "id": "dapcodefrontend_src_components_admin_adminui_toastprovider",
+      "label": "ToastProvider()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 202,
+      "community_name": "WorkspacePage.jsx",
+      "file_type": "code",
+      "norm_label": "toastprovider()",
+      "source_file": "DapcodeFrontend/src/components/admin/AdminUi.jsx",
+      "source_location": "L175"
+    },
+    {
       "id": "dapcodefrontend_src_components_authmodal_authmodal",
       "label": "AuthModal()",
       "_callable": true,
@@ -2625,7 +2625,7 @@
       "file_type": "code",
       "norm_label": "authmodal()",
       "source_file": "DapcodeFrontend/src/components/AuthModal.jsx",
-      "source_location": "L5"
+      "source_location": "L6"
     },
     {
       "id": "dapcodefrontend_src_components_codeeditor_codeeditor",
@@ -2649,7 +2649,19 @@
       "file_type": "code",
       "norm_label": "consoledrawer()",
       "source_file": "DapcodeFrontend/src/components/ConsoleDrawer.jsx",
-      "source_location": "L14"
+      "source_location": "L13"
+    },
+    {
+      "id": "dapcodefrontend_src_components_dapcodelogo_dapcodelogo",
+      "label": "DapcodeLogo()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 202,
+      "community_name": "WorkspacePage.jsx",
+      "file_type": "code",
+      "norm_label": "dapcodelogo()",
+      "source_file": "DapcodeFrontend/src/components/DapcodeLogo.jsx",
+      "source_location": "L3"
     },
     {
       "id": "dapcodefrontend_src_components_difficultybadge_difficultybadge",
@@ -2760,6 +2772,18 @@
       "source_location": "L153"
     },
     {
+      "id": "dapcodefrontend_src_layouts_adminlayout_adminlayout",
+      "label": "AdminLayout()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 202,
+      "community_name": "WorkspacePage.jsx",
+      "file_type": "code",
+      "norm_label": "adminlayout()",
+      "source_file": "DapcodeFrontend/src/layouts/AdminLayout.jsx",
+      "source_location": "L26"
+    },
+    {
       "id": "dapcodefrontend_src_pages_problemspage_getusercompletedkey",
       "label": "getUserCompletedKey()",
       "_callable": true,
@@ -2793,7 +2817,7 @@
       "file_type": "code",
       "norm_label": "workspacepage()",
       "source_file": "DapcodeFrontend/src/pages/WorkspacePage.jsx",
-      "source_location": "L33"
+      "source_location": "L42"
     },
     {
       "id": "backend_core_src_main_java_com_dapcode_backend_core_service_submission_codeharnessserviceimpl_codeharnessserviceimpl_buildcppdriver",
@@ -3067,47 +3091,11 @@
       "_callable": true,
       "_origin": "ast",
       "community": 207,
-      "community_name": "TheoryDetailPage.jsx",
+      "community_name": "AiTutorDrawer.jsx",
       "file_type": "code",
       "norm_label": "getaihint()",
       "source_file": "DapcodeFrontend/src/api/ai.js",
       "source_location": "L3"
-    },
-    {
-      "id": "dapcodefrontend_src_api_theories_gettheories",
-      "label": "getTheories()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 207,
-      "community_name": "TheoryDetailPage.jsx",
-      "file_type": "code",
-      "norm_label": "gettheories()",
-      "source_file": "DapcodeFrontend/src/api/theories.js",
-      "source_location": "L6"
-    },
-    {
-      "id": "dapcodefrontend_src_api_theories_gettheorybyslug",
-      "label": "getTheoryBySlug()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 207,
-      "community_name": "TheoryDetailPage.jsx",
-      "file_type": "code",
-      "norm_label": "gettheorybyslug()",
-      "source_file": "DapcodeFrontend/src/api/theories.js",
-      "source_location": "L32"
-    },
-    {
-      "id": "dapcodefrontend_src_api_theories_gettheorycategories",
-      "label": "getTheoryCategories()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 207,
-      "community_name": "TheoryDetailPage.jsx",
-      "file_type": "code",
-      "norm_label": "gettheorycategories()",
-      "source_file": "DapcodeFrontend/src/api/theories.js",
-      "source_location": "L22"
     },
     {
       "id": "dapcodefrontend_src_components_aitutordrawer_aitutordrawer",
@@ -3115,7 +3103,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 207,
-      "community_name": "TheoryDetailPage.jsx",
+      "community_name": "AiTutorDrawer.jsx",
       "file_type": "code",
       "norm_label": "aitutordrawer()",
       "source_file": "DapcodeFrontend/src/components/AiTutorDrawer.jsx",
@@ -3127,47 +3115,11 @@
       "_callable": true,
       "_origin": "ast",
       "community": 207,
-      "community_name": "TheoryDetailPage.jsx",
+      "community_name": "AiTutorDrawer.jsx",
       "file_type": "code",
       "norm_label": "markdownrenderer()",
       "source_file": "DapcodeFrontend/src/components/MarkdownRenderer.jsx",
       "source_location": "L4"
-    },
-    {
-      "id": "dapcodefrontend_src_components_navbar_navbar",
-      "label": "Navbar()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 207,
-      "community_name": "TheoryDetailPage.jsx",
-      "file_type": "code",
-      "norm_label": "navbar()",
-      "source_file": "DapcodeFrontend/src/components/Navbar.jsx",
-      "source_location": "L17"
-    },
-    {
-      "id": "dapcodefrontend_src_pages_theoriespage_theoriespage",
-      "label": "TheoriesPage()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 207,
-      "community_name": "TheoryDetailPage.jsx",
-      "file_type": "code",
-      "norm_label": "theoriespage()",
-      "source_file": "DapcodeFrontend/src/pages/TheoriesPage.jsx",
-      "source_location": "L12"
-    },
-    {
-      "id": "dapcodefrontend_src_pages_theorydetailpage_theorydetailpage",
-      "label": "TheoryDetailPage()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 207,
-      "community_name": "TheoryDetailPage.jsx",
-      "file_type": "code",
-      "norm_label": "theorydetailpage()",
-      "source_file": "DapcodeFrontend/src/pages/TheoryDetailPage.jsx",
-      "source_location": "L17"
     },
     {
       "id": "ai_service_app_api_v1_endpoints_hint_get_hint",
@@ -3187,59 +3139,11 @@
       "_callable": true,
       "_origin": "ast",
       "community": 216,
-      "community_name": "TheoryRepository",
+      "community_name": "ProblemRepository.java",
       "file_type": "code",
       "norm_label": ".findproblemswithfilters()",
       "source_file": "backend-core/src/main/java/com/dapcode/backend_core/repository/ProblemRepository.java",
       "source_location": "L22"
-    },
-    {
-      "id": "backend_core_src_main_java_com_dapcode_backend_core_repository_theoryrepository_theoryrepository_findalltheoriesforadmin",
-      "label": ".findAllTheoriesForAdmin()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 216,
-      "community_name": "TheoryRepository",
-      "file_type": "code",
-      "norm_label": ".findalltheoriesforadmin()",
-      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/repository/TheoryRepository.java",
-      "source_location": "L31"
-    },
-    {
-      "id": "backend_core_src_main_java_com_dapcode_backend_core_repository_theoryrepository_theoryrepository_findbyslug",
-      "label": ".findBySlug()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 216,
-      "community_name": "TheoryRepository",
-      "file_type": "code",
-      "norm_label": ".findbyslug()",
-      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/repository/TheoryRepository.java",
-      "source_location": "L29"
-    },
-    {
-      "id": "backend_core_src_main_java_com_dapcode_backend_core_repository_theoryrepository_theoryrepository_finddistinctcategories",
-      "label": ".findDistinctCategories()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 216,
-      "community_name": "TheoryRepository",
-      "file_type": "code",
-      "norm_label": ".finddistinctcategories()",
-      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/repository/TheoryRepository.java",
-      "source_location": "L26"
-    },
-    {
-      "id": "backend_core_src_main_java_com_dapcode_backend_core_repository_theoryrepository_theoryrepository_findpublishedtheories",
-      "label": ".findPublishedTheories()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 216,
-      "community_name": "TheoryRepository",
-      "file_type": "code",
-      "norm_label": ".findpublishedtheories()",
-      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/repository/TheoryRepository.java",
-      "source_location": "L18"
     },
     {
       "id": "backend_core_src_main_java_com_dapcode_backend_core_repository_userrepository_userrepository_finduserswithfilters",
@@ -3247,7 +3151,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 216,
-      "community_name": "TheoryRepository",
+      "community_name": "ProblemRepository.java",
       "file_type": "code",
       "norm_label": ".finduserswithfilters()",
       "source_file": "backend-core/src/main/java/com/dapcode/backend_core/repository/UserRepository.java",
@@ -3350,6 +3254,30 @@
       "source_location": "L16"
     },
     {
+      "id": "backend_core_src_main_java_com_dapcode_backend_core_repository_theoryrepository_theoryrepository_findalltheoriesforadmin",
+      "label": ".findAllTheoriesForAdmin()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 218,
+      "community_name": "TheoryServiceImpl",
+      "file_type": "code",
+      "norm_label": ".findalltheoriesforadmin()",
+      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/repository/TheoryRepository.java",
+      "source_location": "L31"
+    },
+    {
+      "id": "backend_core_src_main_java_com_dapcode_backend_core_repository_theoryrepository_theoryrepository_findbyslug",
+      "label": ".findBySlug()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 218,
+      "community_name": "TheoryServiceImpl",
+      "file_type": "code",
+      "norm_label": ".findbyslug()",
+      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/repository/TheoryRepository.java",
+      "source_location": "L29"
+    },
+    {
       "id": "backend_core_src_main_java_com_dapcode_backend_core_repository_theoryrepository_theoryrepository_findbyslugandispublishedtrue",
       "label": ".findBySlugAndIsPublishedTrue()",
       "_callable": true,
@@ -3360,6 +3288,30 @@
       "norm_label": ".findbyslugandispublishedtrue()",
       "source_file": "backend-core/src/main/java/com/dapcode/backend_core/repository/TheoryRepository.java",
       "source_location": "L14"
+    },
+    {
+      "id": "backend_core_src_main_java_com_dapcode_backend_core_repository_theoryrepository_theoryrepository_finddistinctcategories",
+      "label": ".findDistinctCategories()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 218,
+      "community_name": "TheoryServiceImpl",
+      "file_type": "code",
+      "norm_label": ".finddistinctcategories()",
+      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/repository/TheoryRepository.java",
+      "source_location": "L26"
+    },
+    {
+      "id": "backend_core_src_main_java_com_dapcode_backend_core_repository_theoryrepository_theoryrepository_findpublishedtheories",
+      "label": ".findPublishedTheories()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 218,
+      "community_name": "TheoryServiceImpl",
+      "file_type": "code",
+      "norm_label": ".findpublishedtheories()",
+      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/repository/TheoryRepository.java",
+      "source_location": "L18"
     },
     {
       "id": "backend_core_src_main_java_com_dapcode_backend_core_service_theory_theoryserviceimpl_theoryserviceimpl_createtheory",
@@ -3586,18 +3538,6 @@
       "norm_label": ".errorcode()",
       "source_file": "backend-core/src/main/java/com/dapcode/backend_core/common/ErrorCode.java",
       "source_location": "L24"
-    },
-    {
-      "id": "backend_core_src_main_java_com_dapcode_backend_core_exception_appexception_appexception_appexception",
-      "label": ".AppException()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 23,
-      "community_name": "ErrorCode",
-      "file_type": "code",
-      "norm_label": ".appexception()",
-      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/exception/AppException.java",
-      "source_location": "L11"
     },
     {
       "id": "seedingdata_fetch_and_seed_starter_codes_fetch_snippets_for_slug",
@@ -3862,168 +3802,6 @@
       "norm_label": "timeago()",
       "source_file": "DapcodeFrontend/src/pages/admin/AdminDashboardPage.jsx",
       "source_location": "L11"
-    },
-    {
-      "id": "backend_core_src_main_java_com_dapcode_backend_core_repository_problemrepository_problemrepository_existsbyslug",
-      "label": ".existsBySlug()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 253,
-      "community_name": "ProblemServiceImpl",
-      "file_type": "code",
-      "norm_label": ".existsbyslug()",
-      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/repository/ProblemRepository.java",
-      "source_location": "L18"
-    },
-    {
-      "id": "backend_core_src_main_java_com_dapcode_backend_core_service_problem_problemserviceimpl_problemserviceimpl_createproblem",
-      "label": ".createProblem()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 253,
-      "community_name": "ProblemServiceImpl",
-      "file_type": "code",
-      "metadata": {
-        "unresolved_calls": [
-          {
-            "callee": "randomUUID",
-            "receiver_type": "UUID",
-            "lang": "java",
-            "line": "L142"
-          }
-        ]
-      },
-      "norm_label": ".createproblem()",
-      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/service/problem/ProblemServiceImpl.java",
-      "source_location": "L131"
-    },
-    {
-      "id": "backend_core_src_main_java_com_dapcode_backend_core_service_problem_problemserviceimpl_problemserviceimpl_deleteproblem",
-      "label": ".deleteProblem()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 253,
-      "community_name": "ProblemServiceImpl",
-      "file_type": "code",
-      "norm_label": ".deleteproblem()",
-      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/service/problem/ProblemServiceImpl.java",
-      "source_location": "L190"
-    },
-    {
-      "id": "backend_core_src_main_java_com_dapcode_backend_core_service_problem_problemserviceimpl_problemserviceimpl_getadminproblems",
-      "label": ".getAdminProblems()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 253,
-      "community_name": "ProblemServiceImpl",
-      "file_type": "code",
-      "norm_label": ".getadminproblems()",
-      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/service/problem/ProblemServiceImpl.java",
-      "source_location": "L198"
-    },
-    {
-      "id": "backend_core_src_main_java_com_dapcode_backend_core_service_problem_problemserviceimpl_problemserviceimpl_getproblembyslug",
-      "label": ".getProblemBySlug()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 253,
-      "community_name": "ProblemServiceImpl",
-      "file_type": "code",
-      "metadata": {
-        "unresolved_calls": [
-          {
-            "callee": "readValue",
-            "receiver_type": "ObjectMapper",
-            "lang": "java",
-            "line": "L91"
-          }
-        ]
-      },
-      "norm_label": ".getproblembyslug()",
-      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/service/problem/ProblemServiceImpl.java",
-      "source_location": "L73"
-    },
-    {
-      "id": "backend_core_src_main_java_com_dapcode_backend_core_service_problem_problemserviceimpl_problemserviceimpl_getproblems",
-      "label": ".getProblems()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 253,
-      "community_name": "ProblemServiceImpl",
-      "file_type": "code",
-      "metadata": {
-        "unresolved_calls": [
-          {
-            "callee": "getContent",
-            "receiver_type": "Page",
-            "lang": "java",
-            "line": "L52"
-          },
-          {
-            "callee": "getNumber",
-            "receiver_type": "Page",
-            "lang": "java",
-            "line": "L64"
-          },
-          {
-            "callee": "getSize",
-            "receiver_type": "Page",
-            "lang": "java",
-            "line": "L65"
-          },
-          {
-            "callee": "getTotalElements",
-            "receiver_type": "Page",
-            "lang": "java",
-            "line": "L66"
-          },
-          {
-            "callee": "getTotalPages",
-            "receiver_type": "Page",
-            "lang": "java",
-            "line": "L67"
-          },
-          {
-            "callee": "isFirst",
-            "receiver_type": "Page",
-            "lang": "java",
-            "line": "L68"
-          },
-          {
-            "callee": "isLast",
-            "receiver_type": "Page",
-            "lang": "java",
-            "line": "L69"
-          }
-        ]
-      },
-      "norm_label": ".getproblems()",
-      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/service/problem/ProblemServiceImpl.java",
-      "source_location": "L38"
-    },
-    {
-      "id": "backend_core_src_main_java_com_dapcode_backend_core_service_problem_problemserviceimpl_problemserviceimpl_toslug",
-      "label": ".toSlug()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 253,
-      "community_name": "ProblemServiceImpl",
-      "file_type": "code",
-      "norm_label": ".toslug()",
-      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/service/problem/ProblemServiceImpl.java",
-      "source_location": "L115"
-    },
-    {
-      "id": "backend_core_src_main_java_com_dapcode_backend_core_service_problem_problemserviceimpl_problemserviceimpl_updateproblem",
-      "label": ".updateProblem()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 253,
-      "community_name": "ProblemServiceImpl",
-      "file_type": "code",
-      "norm_label": ".updateproblem()",
-      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/service/problem/ProblemServiceImpl.java",
-      "source_location": "L162"
     },
     {
       "id": "backend_core_src_main_java_com_dapcode_backend_core_config_securityconfig_securityconfig_securityfilterchain",
@@ -4466,6 +4244,42 @@
       "source_location": "L3"
     },
     {
+      "id": "dapcodefrontend_src_api_theories_gettheories",
+      "label": "getTheories()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 257,
+      "community_name": "App.jsx",
+      "file_type": "code",
+      "norm_label": "gettheories()",
+      "source_file": "DapcodeFrontend/src/api/theories.js",
+      "source_location": "L6"
+    },
+    {
+      "id": "dapcodefrontend_src_api_theories_gettheorybyslug",
+      "label": "getTheoryBySlug()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 257,
+      "community_name": "App.jsx",
+      "file_type": "code",
+      "norm_label": "gettheorybyslug()",
+      "source_file": "DapcodeFrontend/src/api/theories.js",
+      "source_location": "L32"
+    },
+    {
+      "id": "dapcodefrontend_src_api_theories_gettheorycategories",
+      "label": "getTheoryCategories()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 257,
+      "community_name": "App.jsx",
+      "file_type": "code",
+      "norm_label": "gettheorycategories()",
+      "source_file": "DapcodeFrontend/src/api/theories.js",
+      "source_location": "L22"
+    },
+    {
       "id": "dapcodefrontend_src_app_app",
       "label": "App()",
       "_callable": true,
@@ -4476,18 +4290,6 @@
       "norm_label": "app()",
       "source_file": "DapcodeFrontend/src/App.jsx",
       "source_location": "L20"
-    },
-    {
-      "id": "dapcodefrontend_src_components_admin_adminui_toastprovider",
-      "label": "ToastProvider()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 257,
-      "community_name": "App.jsx",
-      "file_type": "code",
-      "norm_label": "toastprovider()",
-      "source_file": "DapcodeFrontend/src/components/admin/AdminUi.jsx",
-      "source_location": "L175"
     },
     {
       "id": "dapcodefrontend_src_components_adminroute_adminroute",
@@ -4514,28 +4316,16 @@
       "source_location": "L4"
     },
     {
-      "id": "dapcodefrontend_src_components_dapcodelogo_dapcodelogo",
-      "label": "DapcodeLogo()",
+      "id": "dapcodefrontend_src_components_navbar_navbar",
+      "label": "Navbar()",
       "_callable": true,
       "_origin": "ast",
       "community": 257,
       "community_name": "App.jsx",
       "file_type": "code",
-      "norm_label": "dapcodelogo()",
-      "source_file": "DapcodeFrontend/src/components/DapcodeLogo.jsx",
-      "source_location": "L3"
-    },
-    {
-      "id": "dapcodefrontend_src_layouts_adminlayout_adminlayout",
-      "label": "AdminLayout()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 257,
-      "community_name": "App.jsx",
-      "file_type": "code",
-      "norm_label": "adminlayout()",
-      "source_file": "DapcodeFrontend/src/layouts/AdminLayout.jsx",
-      "source_location": "L26"
+      "norm_label": "navbar()",
+      "source_file": "DapcodeFrontend/src/components/Navbar.jsx",
+      "source_location": "L17"
     },
     {
       "id": "dapcodefrontend_src_pages_authcallbackpage_authcallbackpage",
@@ -4548,6 +4338,30 @@
       "norm_label": "authcallbackpage()",
       "source_file": "DapcodeFrontend/src/pages/AuthCallbackPage.jsx",
       "source_location": "L6"
+    },
+    {
+      "id": "dapcodefrontend_src_pages_theoriespage_theoriespage",
+      "label": "TheoriesPage()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 257,
+      "community_name": "App.jsx",
+      "file_type": "code",
+      "norm_label": "theoriespage()",
+      "source_file": "DapcodeFrontend/src/pages/TheoriesPage.jsx",
+      "source_location": "L12"
+    },
+    {
+      "id": "dapcodefrontend_src_pages_theorydetailpage_theorydetailpage",
+      "label": "TheoryDetailPage()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 257,
+      "community_name": "App.jsx",
+      "file_type": "code",
+      "norm_label": "theorydetailpage()",
+      "source_file": "DapcodeFrontend/src/pages/TheoryDetailPage.jsx",
+      "source_location": "L17"
     },
     {
       "id": "backend_core_src_main_java_com_dapcode_backend_core_controller_admin_admintheorycontroller_admintheorycontroller_createtheory",
@@ -4754,16 +4568,16 @@
       "source_location": "L88"
     },
     {
-      "id": "backend_core_src_main_java_com_dapcode_backend_core_judge0_judge0client_judge0client_executebatch",
-      "label": ".executeBatch()",
+      "id": "backend_core_src_main_java_com_dapcode_backend_core_controller_submissioncontroller_submissioncontroller_streamsubmissionprogress",
+      "label": ".streamSubmissionProgress()",
       "_callable": true,
       "_origin": "ast",
       "community": 260,
       "community_name": "SubmissionServiceImpl",
       "file_type": "code",
-      "norm_label": ".executebatch()",
-      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/judge0/Judge0Client.java",
-      "source_location": "L8"
+      "norm_label": ".streamsubmissionprogress()",
+      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/controller/SubmissionController.java",
+      "source_location": "L51"
     },
     {
       "id": "backend_core_src_main_java_com_dapcode_backend_core_repository_problemrepository_problemrepository_findbyslug",
@@ -4776,6 +4590,18 @@
       "norm_label": ".findbyslug()",
       "source_file": "backend-core/src/main/java/com/dapcode/backend_core/repository/ProblemRepository.java",
       "source_location": "L16"
+    },
+    {
+      "id": "backend_core_src_main_java_com_dapcode_backend_core_repository_submissionrepository_submissionrepository_existsbyuseridandproblemidandstatus",
+      "label": ".existsByUserIdAndProblemIdAndStatus()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 260,
+      "community_name": "SubmissionServiceImpl",
+      "file_type": "code",
+      "norm_label": ".existsbyuseridandproblemidandstatus()",
+      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/repository/SubmissionRepository.java",
+      "source_location": "L28"
     },
     {
       "id": "backend_core_src_main_java_com_dapcode_backend_core_repository_submissionrepository_submissionrepository_findsolvedproblemslugsbyuserid",
@@ -4800,6 +4626,18 @@
       "norm_label": ".preparesourcecode()",
       "source_file": "backend-core/src/main/java/com/dapcode/backend_core/service/submission/CodeHarnessService.java",
       "source_location": "L4"
+    },
+    {
+      "id": "backend_core_src_main_java_com_dapcode_backend_core_service_submission_submissionservice_submissionservice_subscribestream",
+      "label": ".subscribeStream()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 260,
+      "community_name": "SubmissionServiceImpl",
+      "file_type": "code",
+      "norm_label": ".subscribestream()",
+      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/service/submission/SubmissionService.java",
+      "source_location": "L19"
     },
     {
       "id": "backend_core_src_main_java_com_dapcode_backend_core_service_submission_submissionserviceimpl_submissionserviceimpl_canonicalizenestedarray",
@@ -4980,58 +4818,12 @@
       "source_location": "L266"
     },
     {
-      "id": "backend_core_src_main_java_com_dapcode_backend_core_ai_aiserviceclientimpl_aiserviceclientimpl_gethint",
-      "label": ".getHint()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 261,
-      "community_name": "lombok.extern.slf4j.Slf4j",
-      "file_type": "code",
-      "metadata": {
-        "unresolved_calls": [
-          {
-            "callee": "post",
-            "receiver_type": "RestClient",
-            "lang": "java",
-            "line": "L21"
-          }
-        ]
-      },
-      "norm_label": ".gethint()",
-      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/ai/AiServiceClientImpl.java",
-      "source_location": "L16"
-    },
-    {
-      "id": "backend_core_src_main_java_com_dapcode_backend_core_controller_submissioncontroller_submissioncontroller_streamsubmissionprogress",
-      "label": ".streamSubmissionProgress()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 262,
-      "community_name": "SubmissionStreamManager",
-      "file_type": "code",
-      "norm_label": ".streamsubmissionprogress()",
-      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/controller/SubmissionController.java",
-      "source_location": "L51"
-    },
-    {
-      "id": "backend_core_src_main_java_com_dapcode_backend_core_service_submission_submissionservice_submissionservice_subscribestream",
-      "label": ".subscribeStream()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 262,
-      "community_name": "SubmissionStreamManager",
-      "file_type": "code",
-      "norm_label": ".subscribestream()",
-      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/service/submission/SubmissionService.java",
-      "source_location": "L19"
-    },
-    {
       "id": "backend_core_src_main_java_com_dapcode_backend_core_service_submission_submissionserviceimpl_submissionserviceimpl_subscribestream",
       "label": ".subscribeStream()",
       "_callable": true,
       "_origin": "ast",
-      "community": 262,
-      "community_name": "SubmissionStreamManager",
+      "community": 260,
+      "community_name": "SubmissionServiceImpl",
       "file_type": "code",
       "norm_label": ".subscribestream()",
       "source_file": "backend-core/src/main/java/com/dapcode/backend_core/service/submission/SubmissionServiceImpl.java",
@@ -5042,8 +4834,8 @@
       "label": ".createEmitter()",
       "_callable": true,
       "_origin": "ast",
-      "community": 262,
-      "community_name": "SubmissionStreamManager",
+      "community": 260,
+      "community_name": "SubmissionServiceImpl",
       "file_type": "code",
       "metadata": {
         "unresolved_calls": [
@@ -5088,8 +4880,8 @@
       "label": ".removeEmitter()",
       "_callable": true,
       "_origin": "ast",
-      "community": 262,
-      "community_name": "SubmissionStreamManager",
+      "community": 260,
+      "community_name": "SubmissionServiceImpl",
       "file_type": "code",
       "norm_label": ".removeemitter()",
       "source_file": "backend-core/src/main/java/com/dapcode/backend_core/service/submission/SubmissionStreamManager.java",
@@ -5100,8 +4892,8 @@
       "label": ".sendCompleted()",
       "_callable": true,
       "_origin": "ast",
-      "community": 262,
-      "community_name": "SubmissionStreamManager",
+      "community": 260,
+      "community_name": "SubmissionServiceImpl",
       "file_type": "code",
       "metadata": {
         "unresolved_calls": [
@@ -5122,8 +4914,8 @@
       "label": ".sendError()",
       "_callable": true,
       "_origin": "ast",
-      "community": 262,
-      "community_name": "SubmissionStreamManager",
+      "community": 260,
+      "community_name": "SubmissionServiceImpl",
       "file_type": "code",
       "metadata": {
         "unresolved_calls": [
@@ -5144,8 +4936,8 @@
       "label": ".sendProgress()",
       "_callable": true,
       "_origin": "ast",
-      "community": 262,
-      "community_name": "SubmissionStreamManager",
+      "community": 260,
+      "community_name": "SubmissionServiceImpl",
       "file_type": "code",
       "metadata": {
         "unresolved_calls": [
@@ -5160,6 +4952,214 @@
       "norm_label": ".sendprogress()",
       "source_file": "backend-core/src/main/java/com/dapcode/backend_core/service/submission/SubmissionStreamManager.java",
       "source_location": "L56"
+    },
+    {
+      "id": "backend_core_src_main_java_com_dapcode_backend_core_ai_aiserviceclientimpl_aiserviceclientimpl_gethint",
+      "label": ".getHint()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 261,
+      "community_name": "lombok.extern.slf4j.Slf4j",
+      "file_type": "code",
+      "metadata": {
+        "unresolved_calls": [
+          {
+            "callee": "post",
+            "receiver_type": "RestClient",
+            "lang": "java",
+            "line": "L21"
+          }
+        ]
+      },
+      "norm_label": ".gethint()",
+      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/ai/AiServiceClientImpl.java",
+      "source_location": "L16"
+    },
+    {
+      "id": "backend_core_src_main_java_com_dapcode_backend_core_exception_appexception_appexception_appexception",
+      "label": ".AppException()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 263,
+      "community_name": "AppException",
+      "file_type": "code",
+      "norm_label": ".appexception()",
+      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/exception/AppException.java",
+      "source_location": "L11"
+    },
+    {
+      "id": "backend_core_src_main_java_com_dapcode_backend_core_repository_testcaserepository_testcaserepository_findbyproblemid",
+      "label": ".findByProblemId()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 263,
+      "community_name": "AppException",
+      "file_type": "code",
+      "norm_label": ".findbyproblemid()",
+      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/repository/TestCaseRepository.java",
+      "source_location": "L11"
+    },
+    {
+      "id": "backend_core_src_main_java_com_dapcode_backend_core_repository_testcaserepository_testcaserepository_findbyproblemidandishiddenfalse",
+      "label": ".findByProblemIdAndIsHiddenFalse()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 263,
+      "community_name": "AppException",
+      "file_type": "code",
+      "norm_label": ".findbyproblemidandishiddenfalse()",
+      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/repository/TestCaseRepository.java",
+      "source_location": "L13"
+    },
+    {
+      "id": "backend_core_src_main_java_com_dapcode_backend_core_service_problem_problemserviceimpl_problemserviceimpl_createproblem",
+      "label": ".createProblem()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 263,
+      "community_name": "AppException",
+      "file_type": "code",
+      "metadata": {
+        "unresolved_calls": [
+          {
+            "callee": "randomUUID",
+            "receiver_type": "UUID",
+            "lang": "java",
+            "line": "L142"
+          }
+        ]
+      },
+      "norm_label": ".createproblem()",
+      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/service/problem/ProblemServiceImpl.java",
+      "source_location": "L131"
+    },
+    {
+      "id": "backend_core_src_main_java_com_dapcode_backend_core_service_problem_problemserviceimpl_problemserviceimpl_deleteproblem",
+      "label": ".deleteProblem()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 263,
+      "community_name": "AppException",
+      "file_type": "code",
+      "norm_label": ".deleteproblem()",
+      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/service/problem/ProblemServiceImpl.java",
+      "source_location": "L190"
+    },
+    {
+      "id": "backend_core_src_main_java_com_dapcode_backend_core_service_problem_problemserviceimpl_problemserviceimpl_getadminproblems",
+      "label": ".getAdminProblems()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 263,
+      "community_name": "AppException",
+      "file_type": "code",
+      "norm_label": ".getadminproblems()",
+      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/service/problem/ProblemServiceImpl.java",
+      "source_location": "L198"
+    },
+    {
+      "id": "backend_core_src_main_java_com_dapcode_backend_core_service_problem_problemserviceimpl_problemserviceimpl_getproblembyslug",
+      "label": ".getProblemBySlug()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 263,
+      "community_name": "AppException",
+      "file_type": "code",
+      "metadata": {
+        "unresolved_calls": [
+          {
+            "callee": "readValue",
+            "receiver_type": "ObjectMapper",
+            "lang": "java",
+            "line": "L91"
+          }
+        ]
+      },
+      "norm_label": ".getproblembyslug()",
+      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/service/problem/ProblemServiceImpl.java",
+      "source_location": "L73"
+    },
+    {
+      "id": "backend_core_src_main_java_com_dapcode_backend_core_service_problem_problemserviceimpl_problemserviceimpl_getproblems",
+      "label": ".getProblems()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 263,
+      "community_name": "AppException",
+      "file_type": "code",
+      "metadata": {
+        "unresolved_calls": [
+          {
+            "callee": "getContent",
+            "receiver_type": "Page",
+            "lang": "java",
+            "line": "L52"
+          },
+          {
+            "callee": "getNumber",
+            "receiver_type": "Page",
+            "lang": "java",
+            "line": "L64"
+          },
+          {
+            "callee": "getSize",
+            "receiver_type": "Page",
+            "lang": "java",
+            "line": "L65"
+          },
+          {
+            "callee": "getTotalElements",
+            "receiver_type": "Page",
+            "lang": "java",
+            "line": "L66"
+          },
+          {
+            "callee": "getTotalPages",
+            "receiver_type": "Page",
+            "lang": "java",
+            "line": "L67"
+          },
+          {
+            "callee": "isFirst",
+            "receiver_type": "Page",
+            "lang": "java",
+            "line": "L68"
+          },
+          {
+            "callee": "isLast",
+            "receiver_type": "Page",
+            "lang": "java",
+            "line": "L69"
+          }
+        ]
+      },
+      "norm_label": ".getproblems()",
+      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/service/problem/ProblemServiceImpl.java",
+      "source_location": "L38"
+    },
+    {
+      "id": "backend_core_src_main_java_com_dapcode_backend_core_service_problem_problemserviceimpl_problemserviceimpl_toslug",
+      "label": ".toSlug()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 263,
+      "community_name": "AppException",
+      "file_type": "code",
+      "norm_label": ".toslug()",
+      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/service/problem/ProblemServiceImpl.java",
+      "source_location": "L115"
+    },
+    {
+      "id": "backend_core_src_main_java_com_dapcode_backend_core_service_problem_problemserviceimpl_problemserviceimpl_updateproblem",
+      "label": ".updateProblem()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 263,
+      "community_name": "AppException",
+      "file_type": "code",
+      "norm_label": ".updateproblem()",
+      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/service/problem/ProblemServiceImpl.java",
+      "source_location": "L162"
     },
     {
       "id": "backend_core_src_main_java_com_dapcode_backend_core_service_testcase_testcaseserviceimpl_testcaseserviceimpl_createbatchtestcases",
@@ -5232,112 +5232,6 @@
       "norm_label": ".updatetestcase()",
       "source_file": "backend-core/src/main/java/com/dapcode/backend_core/service/testcase/TestCaseServiceImpl.java",
       "source_location": "L84"
-    },
-    {
-      "id": "backend_core_src_main_java_com_dapcode_backend_core_service_user_adminuserserviceimpl_adminuserserviceimpl_getuserbyid",
-      "label": ".getUserById()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 263,
-      "community_name": "AppException",
-      "file_type": "code",
-      "norm_label": ".getuserbyid()",
-      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/service/user/AdminUserServiceImpl.java",
-      "source_location": "L63"
-    },
-    {
-      "id": "backend_core_src_main_java_com_dapcode_backend_core_service_user_adminuserserviceimpl_adminuserserviceimpl_getusers",
-      "label": ".getUsers()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 263,
-      "community_name": "AppException",
-      "file_type": "code",
-      "metadata": {
-        "unresolved_calls": [
-          {
-            "callee": "getContent",
-            "receiver_type": "Page",
-            "lang": "java",
-            "line": "L50"
-          },
-          {
-            "callee": "getNumber",
-            "receiver_type": "Page",
-            "lang": "java",
-            "line": "L54"
-          },
-          {
-            "callee": "getSize",
-            "receiver_type": "Page",
-            "lang": "java",
-            "line": "L55"
-          },
-          {
-            "callee": "getTotalElements",
-            "receiver_type": "Page",
-            "lang": "java",
-            "line": "L56"
-          },
-          {
-            "callee": "getTotalPages",
-            "receiver_type": "Page",
-            "lang": "java",
-            "line": "L57"
-          },
-          {
-            "callee": "isFirst",
-            "receiver_type": "Page",
-            "lang": "java",
-            "line": "L58"
-          },
-          {
-            "callee": "isLast",
-            "receiver_type": "Page",
-            "lang": "java",
-            "line": "L59"
-          }
-        ]
-      },
-      "norm_label": ".getusers()",
-      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/service/user/AdminUserServiceImpl.java",
-      "source_location": "L44"
-    },
-    {
-      "id": "backend_core_src_main_java_com_dapcode_backend_core_service_user_adminuserserviceimpl_adminuserserviceimpl_maptoresponse",
-      "label": ".mapToResponse()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 263,
-      "community_name": "AppException",
-      "file_type": "code",
-      "norm_label": ".maptoresponse()",
-      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/service/user/AdminUserServiceImpl.java",
-      "source_location": "L28"
-    },
-    {
-      "id": "backend_core_src_main_java_com_dapcode_backend_core_service_user_adminuserserviceimpl_adminuserserviceimpl_updateuserrole",
-      "label": ".updateUserRole()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 263,
-      "community_name": "AppException",
-      "file_type": "code",
-      "norm_label": ".updateuserrole()",
-      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/service/user/AdminUserServiceImpl.java",
-      "source_location": "L83"
-    },
-    {
-      "id": "backend_core_src_main_java_com_dapcode_backend_core_service_user_adminuserserviceimpl_adminuserserviceimpl_updateuserstatus",
-      "label": ".updateUserStatus()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 263,
-      "community_name": "AppException",
-      "file_type": "code",
-      "norm_label": ".updateuserstatus()",
-      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/service/user/AdminUserServiceImpl.java",
-      "source_location": "L70"
     },
     {
       "id": "backend_core_src_main_java_com_dapcode_backend_core_judge0_judge0status_judge0status_isaccepted",
@@ -5640,7 +5534,7 @@
       "label": ".existsByEmail()",
       "_callable": true,
       "_origin": "ast",
-      "community": 267,
+      "community": 268,
       "community_name": "UserRepository",
       "file_type": "code",
       "norm_label": ".existsbyemail()",
@@ -5652,7 +5546,7 @@
       "label": ".existsByUsername()",
       "_callable": true,
       "_origin": "ast",
-      "community": 267,
+      "community": 268,
       "community_name": "UserRepository",
       "file_type": "code",
       "norm_label": ".existsbyusername()",
@@ -5664,7 +5558,7 @@
       "label": ".findByEmail()",
       "_callable": true,
       "_origin": "ast",
-      "community": 267,
+      "community": 268,
       "community_name": "UserRepository",
       "file_type": "code",
       "norm_label": ".findbyemail()",
@@ -5672,11 +5566,35 @@
       "source_location": "L15"
     },
     {
+      "id": "backend_core_src_main_java_com_dapcode_backend_core_service_submission_submissionservice_submissionservice_getsolvedproblemslugs",
+      "label": ".getSolvedProblemSlugs()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 268,
+      "community_name": "UserRepository",
+      "file_type": "code",
+      "norm_label": ".getsolvedproblemslugs()",
+      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/service/submission/SubmissionService.java",
+      "source_location": "L21"
+    },
+    {
+      "id": "backend_core_src_test_java_com_dapcode_backend_core_backendcoreapplicationtests_backendcoreapplicationtests_contextloads",
+      "label": ".contextLoads()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 268,
+      "community_name": "UserRepository",
+      "file_type": "code",
+      "norm_label": ".contextloads()",
+      "source_file": "backend-core/src/test/java/com/dapcode/backend_core/BackendCoreApplicationTests.java",
+      "source_location": "L9"
+    },
+    {
       "id": "backend_core_src_test_java_com_dapcode_backend_core_controller_problemapiintegrationtest_problemapiintegrationtest_setup",
       "label": ".setUp()",
       "_callable": true,
       "_origin": "ast",
-      "community": 267,
+      "community": 268,
       "community_name": "UserRepository",
       "file_type": "code",
       "metadata": {
@@ -5704,7 +5622,7 @@
       "label": ".setUp()",
       "_callable": true,
       "_origin": "ast",
-      "community": 267,
+      "community": 268,
       "community_name": "UserRepository",
       "file_type": "code",
       "metadata": {
@@ -5726,7 +5644,7 @@
       "label": ".setUp()",
       "_callable": true,
       "_origin": "ast",
-      "community": 267,
+      "community": 268,
       "community_name": "UserRepository",
       "file_type": "code",
       "metadata": {
@@ -5742,18 +5660,6 @@
       "norm_label": ".setup()",
       "source_file": "backend-core/src/test/java/com/dapcode/backend_core/service/SubmissionEvaluationIntegrationTest.java",
       "source_location": "L30"
-    },
-    {
-      "id": "backend_core_src_test_java_com_dapcode_backend_core_backendcoreapplicationtests_backendcoreapplicationtests_contextloads",
-      "label": ".contextLoads()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 268,
-      "community_name": "SubmissionEvaluationIntegrationTest.java",
-      "file_type": "code",
-      "norm_label": ".contextloads()",
-      "source_file": "backend-core/src/test/java/com/dapcode/backend_core/BackendCoreApplicationTests.java",
-      "source_location": "L9"
     },
     {
       "id": "backend_core_src_main_java_com_dapcode_backend_core_controller_authcontroller_authcontroller_loginadmin",
@@ -5802,6 +5708,18 @@
       "norm_label": ".authenticatewithgoogle()",
       "source_file": "backend-core/src/main/java/com/dapcode/backend_core/service/auth/AuthService.java",
       "source_location": "L7"
+    },
+    {
+      "id": "backend_core_src_main_java_com_dapcode_backend_core_judge0_judge0client_judge0client_executebatch",
+      "label": ".executeBatch()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 270,
+      "community_name": "Judge0SubmissionRequest",
+      "file_type": "code",
+      "norm_label": ".executebatch()",
+      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/judge0/Judge0Client.java",
+      "source_location": "L8"
     },
     {
       "id": "backend_core_src_main_java_com_dapcode_backend_core_judge0_judge0clientimpl_judge0clientimpl_executebatch",
@@ -6004,28 +5922,110 @@
       "source_location": "L25"
     },
     {
-      "id": "backend_core_src_main_java_com_dapcode_backend_core_repository_testcaserepository_testcaserepository_findbyproblemid",
-      "label": ".findByProblemId()",
+      "id": "backend_core_src_main_java_com_dapcode_backend_core_service_user_adminuserserviceimpl_adminuserserviceimpl_getuserbyid",
+      "label": ".getUserById()",
       "_callable": true,
       "_origin": "ast",
       "community": 28,
-      "community_name": "ProblemServiceImpl.java",
+      "community_name": "AdminUserServiceImpl",
       "file_type": "code",
-      "norm_label": ".findbyproblemid()",
-      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/repository/TestCaseRepository.java",
-      "source_location": "L11"
+      "norm_label": ".getuserbyid()",
+      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/service/user/AdminUserServiceImpl.java",
+      "source_location": "L63"
     },
     {
-      "id": "backend_core_src_main_java_com_dapcode_backend_core_repository_testcaserepository_testcaserepository_findbyproblemidandishiddenfalse",
-      "label": ".findByProblemIdAndIsHiddenFalse()",
+      "id": "backend_core_src_main_java_com_dapcode_backend_core_service_user_adminuserserviceimpl_adminuserserviceimpl_getusers",
+      "label": ".getUsers()",
       "_callable": true,
       "_origin": "ast",
       "community": 28,
-      "community_name": "ProblemServiceImpl.java",
+      "community_name": "AdminUserServiceImpl",
       "file_type": "code",
-      "norm_label": ".findbyproblemidandishiddenfalse()",
-      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/repository/TestCaseRepository.java",
-      "source_location": "L13"
+      "metadata": {
+        "unresolved_calls": [
+          {
+            "callee": "getContent",
+            "receiver_type": "Page",
+            "lang": "java",
+            "line": "L50"
+          },
+          {
+            "callee": "getNumber",
+            "receiver_type": "Page",
+            "lang": "java",
+            "line": "L54"
+          },
+          {
+            "callee": "getSize",
+            "receiver_type": "Page",
+            "lang": "java",
+            "line": "L55"
+          },
+          {
+            "callee": "getTotalElements",
+            "receiver_type": "Page",
+            "lang": "java",
+            "line": "L56"
+          },
+          {
+            "callee": "getTotalPages",
+            "receiver_type": "Page",
+            "lang": "java",
+            "line": "L57"
+          },
+          {
+            "callee": "isFirst",
+            "receiver_type": "Page",
+            "lang": "java",
+            "line": "L58"
+          },
+          {
+            "callee": "isLast",
+            "receiver_type": "Page",
+            "lang": "java",
+            "line": "L59"
+          }
+        ]
+      },
+      "norm_label": ".getusers()",
+      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/service/user/AdminUserServiceImpl.java",
+      "source_location": "L44"
+    },
+    {
+      "id": "backend_core_src_main_java_com_dapcode_backend_core_service_user_adminuserserviceimpl_adminuserserviceimpl_maptoresponse",
+      "label": ".mapToResponse()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 28,
+      "community_name": "AdminUserServiceImpl",
+      "file_type": "code",
+      "norm_label": ".maptoresponse()",
+      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/service/user/AdminUserServiceImpl.java",
+      "source_location": "L28"
+    },
+    {
+      "id": "backend_core_src_main_java_com_dapcode_backend_core_service_user_adminuserserviceimpl_adminuserserviceimpl_updateuserrole",
+      "label": ".updateUserRole()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 28,
+      "community_name": "AdminUserServiceImpl",
+      "file_type": "code",
+      "norm_label": ".updateuserrole()",
+      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/service/user/AdminUserServiceImpl.java",
+      "source_location": "L83"
+    },
+    {
+      "id": "backend_core_src_main_java_com_dapcode_backend_core_service_user_adminuserserviceimpl_adminuserserviceimpl_updateuserstatus",
+      "label": ".updateUserStatus()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 28,
+      "community_name": "AdminUserServiceImpl",
+      "file_type": "code",
+      "norm_label": ".updateuserstatus()",
+      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/service/user/AdminUserServiceImpl.java",
+      "source_location": "L70"
     },
     {
       "id": "dapcodefrontend_src_components_admin_adminui_badge",
@@ -13328,6 +13328,17 @@
       "source_location": "L1"
     },
     {
+      "id": "backend_core_src_main_java_com_dapcode_backend_core_judge0_judge0response",
+      "label": "Judge0Response.java",
+      "_origin": "ast",
+      "community": 197,
+      "community_name": "JwtTokenProvider.java",
+      "file_type": "code",
+      "norm_label": "judge0response.java",
+      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/judge0/Judge0Response.java",
+      "source_location": "L1"
+    },
+    {
       "id": "javax_crypto_secretkey",
       "label": "javax.crypto.SecretKey",
       "_origin": "ast",
@@ -14491,6 +14502,17 @@
       "source_location": "L1"
     },
     {
+      "id": "dapcodefrontend_src_components_dapcodelogo",
+      "label": "DapcodeLogo.jsx",
+      "_origin": "ast",
+      "community": 202,
+      "community_name": "WorkspacePage.jsx",
+      "file_type": "code",
+      "norm_label": "dapcodelogo.jsx",
+      "source_file": "DapcodeFrontend/src/components/DapcodeLogo.jsx",
+      "source_location": "L1"
+    },
+    {
       "id": "dapcodefrontend_src_components_difficultybadge",
       "label": "DifficultyBadge.jsx",
       "_origin": "ast",
@@ -14499,6 +14521,17 @@
       "file_type": "code",
       "norm_label": "difficultybadge.jsx",
       "source_file": "DapcodeFrontend/src/components/DifficultyBadge.jsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "dapcodefrontend_src_components_lietcodelogo",
+      "label": "LietCodeLogo.jsx",
+      "_origin": "ast",
+      "community": 202,
+      "community_name": "WorkspacePage.jsx",
+      "file_type": "code",
+      "norm_label": "lietcodelogo.jsx",
+      "source_file": "DapcodeFrontend/src/components/LietCodeLogo.jsx",
       "source_location": "L1"
     },
     {
@@ -14665,6 +14698,28 @@
       "norm_label": "problem_starter_templates",
       "source_file": "DapcodeFrontend/src/data/starterTemplates.js",
       "source_location": "L24"
+    },
+    {
+      "id": "dapcodefrontend_src_layouts_adminlayout",
+      "label": "AdminLayout.jsx",
+      "_origin": "ast",
+      "community": 202,
+      "community_name": "WorkspacePage.jsx",
+      "file_type": "code",
+      "norm_label": "adminlayout.jsx",
+      "source_file": "DapcodeFrontend/src/layouts/AdminLayout.jsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "dapcodefrontend_src_layouts_adminlayout_nav",
+      "label": "NAV",
+      "_origin": "ast",
+      "community": 202,
+      "community_name": "WorkspacePage.jsx",
+      "file_type": "code",
+      "norm_label": "nav",
+      "source_file": "DapcodeFrontend/src/layouts/AdminLayout.jsx",
+      "source_location": "L18"
     },
     {
       "id": "dapcodefrontend_src_pages_problemspage",
@@ -15333,21 +15388,10 @@
       "label": "ai.js",
       "_origin": "ast",
       "community": 207,
-      "community_name": "TheoryDetailPage.jsx",
+      "community_name": "AiTutorDrawer.jsx",
       "file_type": "code",
       "norm_label": "ai.js",
       "source_file": "DapcodeFrontend/src/api/ai.js",
-      "source_location": "L1"
-    },
-    {
-      "id": "dapcodefrontend_src_api_theories",
-      "label": "theories.js",
-      "_origin": "ast",
-      "community": 207,
-      "community_name": "TheoryDetailPage.jsx",
-      "file_type": "code",
-      "norm_label": "theories.js",
-      "source_file": "DapcodeFrontend/src/api/theories.js",
       "source_location": "L1"
     },
     {
@@ -15355,7 +15399,7 @@
       "label": "AiTutorDrawer.jsx",
       "_origin": "ast",
       "community": 207,
-      "community_name": "TheoryDetailPage.jsx",
+      "community_name": "AiTutorDrawer.jsx",
       "file_type": "code",
       "norm_label": "aitutordrawer.jsx",
       "source_file": "DapcodeFrontend/src/components/AiTutorDrawer.jsx",
@@ -15366,32 +15410,10 @@
       "label": "MarkdownRenderer.jsx",
       "_origin": "ast",
       "community": 207,
-      "community_name": "TheoryDetailPage.jsx",
+      "community_name": "AiTutorDrawer.jsx",
       "file_type": "code",
       "norm_label": "markdownrenderer.jsx",
       "source_file": "DapcodeFrontend/src/components/MarkdownRenderer.jsx",
-      "source_location": "L1"
-    },
-    {
-      "id": "dapcodefrontend_src_pages_theoriespage",
-      "label": "TheoriesPage.jsx",
-      "_origin": "ast",
-      "community": 207,
-      "community_name": "TheoryDetailPage.jsx",
-      "file_type": "code",
-      "norm_label": "theoriespage.jsx",
-      "source_file": "DapcodeFrontend/src/pages/TheoriesPage.jsx",
-      "source_location": "L1"
-    },
-    {
-      "id": "dapcodefrontend_src_pages_theorydetailpage",
-      "label": "TheoryDetailPage.jsx",
-      "_origin": "ast",
-      "community": 207,
-      "community_name": "TheoryDetailPage.jsx",
-      "file_type": "code",
-      "norm_label": "theorydetailpage.jsx",
-      "source_file": "DapcodeFrontend/src/pages/TheoryDetailPage.jsx",
       "source_location": "L1"
     },
     {
@@ -16423,7 +16445,7 @@
       "label": "ProblemRepository.java",
       "_origin": "ast",
       "community": 216,
-      "community_name": "TheoryRepository",
+      "community_name": "ProblemRepository.java",
       "file_type": "code",
       "norm_label": "problemrepository.java",
       "source_file": "backend-core/src/main/java/com/dapcode/backend_core/repository/ProblemRepository.java",
@@ -16434,7 +16456,7 @@
       "label": "SubmissionRepository.java",
       "_origin": "ast",
       "community": 216,
-      "community_name": "TheoryRepository",
+      "community_name": "ProblemRepository.java",
       "file_type": "code",
       "norm_label": "submissionrepository.java",
       "source_file": "backend-core/src/main/java/com/dapcode/backend_core/repository/SubmissionRepository.java",
@@ -16445,7 +16467,7 @@
       "label": "TheoryRepository.java",
       "_origin": "ast",
       "community": 216,
-      "community_name": "TheoryRepository",
+      "community_name": "ProblemRepository.java",
       "file_type": "code",
       "norm_label": "theoryrepository.java",
       "source_file": "backend-core/src/main/java/com/dapcode/backend_core/repository/TheoryRepository.java",
@@ -16456,7 +16478,7 @@
       "label": "UserRepository.java",
       "_origin": "ast",
       "community": 216,
-      "community_name": "TheoryRepository",
+      "community_name": "ProblemRepository.java",
       "file_type": "code",
       "norm_label": "userrepository.java",
       "source_file": "backend-core/src/main/java/com/dapcode/backend_core/repository/UserRepository.java",
@@ -16467,7 +16489,7 @@
       "label": "org.springframework.data.domain.Page",
       "_origin": "ast",
       "community": 216,
-      "community_name": "TheoryRepository",
+      "community_name": "ProblemRepository.java",
       "file_type": "code",
       "norm_label": "org.springframework.data.domain.page",
       "source_file": "",
@@ -16478,7 +16500,7 @@
       "label": "org.springframework.data.jpa.repository.JpaRepository",
       "_origin": "ast",
       "community": 216,
-      "community_name": "TheoryRepository",
+      "community_name": "ProblemRepository.java",
       "file_type": "code",
       "norm_label": "org.springframework.data.jpa.repository.jparepository",
       "source_file": "",
@@ -16489,7 +16511,7 @@
       "label": "org.springframework.data.jpa.repository.Query",
       "_origin": "ast",
       "community": 216,
-      "community_name": "TheoryRepository",
+      "community_name": "ProblemRepository.java",
       "file_type": "code",
       "norm_label": "org.springframework.data.jpa.repository.query",
       "source_file": "",
@@ -19045,17 +19067,6 @@
       "source_location": "L2"
     },
     {
-      "id": "backend_core_src_main_java_com_dapcode_backend_core_service_problem_problemserviceimpl_java_override",
-      "label": "Override",
-      "_origin": "ast",
-      "community": 253,
-      "community_name": "ProblemServiceImpl",
-      "file_type": "code",
-      "norm_label": "override",
-      "source_file": "",
-      "source_location": ""
-    },
-    {
       "id": "backend_core_src_main_java_com_dapcode_backend_core_config_securityconfig",
       "label": "SecurityConfig.java",
       "_origin": "ast",
@@ -19232,6 +19243,17 @@
       "source_location": "L1"
     },
     {
+      "id": "dapcodefrontend_src_api_theories",
+      "label": "theories.js",
+      "_origin": "ast",
+      "community": 257,
+      "community_name": "App.jsx",
+      "file_type": "code",
+      "norm_label": "theories.js",
+      "source_file": "DapcodeFrontend/src/api/theories.js",
+      "source_location": "L1"
+    },
+    {
       "id": "dapcodefrontend_src_app",
       "label": "App.jsx",
       "_origin": "ast",
@@ -19265,50 +19287,6 @@
       "source_location": "L1"
     },
     {
-      "id": "dapcodefrontend_src_components_dapcodelogo",
-      "label": "DapcodeLogo.jsx",
-      "_origin": "ast",
-      "community": 257,
-      "community_name": "App.jsx",
-      "file_type": "code",
-      "norm_label": "dapcodelogo.jsx",
-      "source_file": "DapcodeFrontend/src/components/DapcodeLogo.jsx",
-      "source_location": "L1"
-    },
-    {
-      "id": "dapcodefrontend_src_components_lietcodelogo",
-      "label": "LietCodeLogo.jsx",
-      "_origin": "ast",
-      "community": 257,
-      "community_name": "App.jsx",
-      "file_type": "code",
-      "norm_label": "lietcodelogo.jsx",
-      "source_file": "DapcodeFrontend/src/components/LietCodeLogo.jsx",
-      "source_location": "L1"
-    },
-    {
-      "id": "dapcodefrontend_src_layouts_adminlayout",
-      "label": "AdminLayout.jsx",
-      "_origin": "ast",
-      "community": 257,
-      "community_name": "App.jsx",
-      "file_type": "code",
-      "norm_label": "adminlayout.jsx",
-      "source_file": "DapcodeFrontend/src/layouts/AdminLayout.jsx",
-      "source_location": "L1"
-    },
-    {
-      "id": "dapcodefrontend_src_layouts_adminlayout_nav",
-      "label": "NAV",
-      "_origin": "ast",
-      "community": 257,
-      "community_name": "App.jsx",
-      "file_type": "code",
-      "norm_label": "nav",
-      "source_file": "DapcodeFrontend/src/layouts/AdminLayout.jsx",
-      "source_location": "L18"
-    },
-    {
       "id": "dapcodefrontend_src_main",
       "label": "main.jsx",
       "_origin": "ast",
@@ -19328,6 +19306,28 @@
       "file_type": "code",
       "norm_label": "authcallbackpage.jsx",
       "source_file": "DapcodeFrontend/src/pages/AuthCallbackPage.jsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "dapcodefrontend_src_pages_theoriespage",
+      "label": "TheoriesPage.jsx",
+      "_origin": "ast",
+      "community": 257,
+      "community_name": "App.jsx",
+      "file_type": "code",
+      "norm_label": "theoriespage.jsx",
+      "source_file": "DapcodeFrontend/src/pages/TheoriesPage.jsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "dapcodefrontend_src_pages_theorydetailpage",
+      "label": "TheoryDetailPage.jsx",
+      "_origin": "ast",
+      "community": 257,
+      "community_name": "App.jsx",
+      "file_type": "code",
+      "norm_label": "theorydetailpage.jsx",
+      "source_file": "DapcodeFrontend/src/pages/TheoryDetailPage.jsx",
       "source_location": "L1"
     },
     {
@@ -19485,17 +19485,6 @@
       "source_location": "L1"
     },
     {
-      "id": "backend_core_src_main_java_com_dapcode_backend_core_judge0_judge0client",
-      "label": "Judge0Client.java",
-      "_origin": "ast",
-      "community": 260,
-      "community_name": "SubmissionServiceImpl",
-      "file_type": "code",
-      "norm_label": "judge0client.java",
-      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/judge0/Judge0Client.java",
-      "source_location": "L1"
-    },
-    {
       "id": "backend_core_src_main_java_com_dapcode_backend_core_service_submission_codeharnessservice",
       "label": "CodeHarnessService.java",
       "_origin": "ast",
@@ -19514,6 +19503,17 @@
       "community_name": "SubmissionServiceImpl",
       "file_type": "code",
       "norm_label": "override",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "org_springframework_web_servlet_mvc_method_annotation_sseemitter",
+      "label": "org.springframework.web.servlet.mvc.method.annotation.SseEmitter",
+      "_origin": "ast",
+      "community": 260,
+      "community_name": "SubmissionServiceImpl",
+      "file_type": "code",
+      "norm_label": "org.springframework.web.servlet.mvc.method.annotation.sseemitter",
       "source_file": "",
       "source_location": ""
     },
@@ -19595,13 +19595,35 @@
       "source_location": ""
     },
     {
-      "id": "org_springframework_web_servlet_mvc_method_annotation_sseemitter",
-      "label": "org.springframework.web.servlet.mvc.method.annotation.SseEmitter",
+      "id": "backend_core_src_main_java_com_dapcode_backend_core_repository_testcaserepository",
+      "label": "TestCaseRepository.java",
       "_origin": "ast",
-      "community": 262,
-      "community_name": "SubmissionStreamManager",
+      "community": 263,
+      "community_name": "AppException",
       "file_type": "code",
-      "norm_label": "org.springframework.web.servlet.mvc.method.annotation.sseemitter",
+      "norm_label": "testcaserepository.java",
+      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/repository/TestCaseRepository.java",
+      "source_location": "L1"
+    },
+    {
+      "id": "backend_core_src_main_java_com_dapcode_backend_core_service_problem_problemserviceimpl",
+      "label": "ProblemServiceImpl.java",
+      "_origin": "ast",
+      "community": 263,
+      "community_name": "AppException",
+      "file_type": "code",
+      "norm_label": "problemserviceimpl.java",
+      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/service/problem/ProblemServiceImpl.java",
+      "source_location": "L1"
+    },
+    {
+      "id": "backend_core_src_main_java_com_dapcode_backend_core_service_problem_problemserviceimpl_java_override",
+      "label": "Override",
+      "_origin": "ast",
+      "community": 263,
+      "community_name": "AppException",
+      "file_type": "code",
+      "norm_label": "override",
       "source_file": "",
       "source_location": ""
     },
@@ -19618,17 +19640,6 @@
     },
     {
       "id": "backend_core_src_main_java_com_dapcode_backend_core_service_testcase_testcaseserviceimpl_java_override",
-      "label": "Override",
-      "_origin": "ast",
-      "community": 263,
-      "community_name": "AppException",
-      "file_type": "code",
-      "norm_label": "override",
-      "source_file": "",
-      "source_location": ""
-    },
-    {
-      "id": "backend_core_src_main_java_com_dapcode_backend_core_service_user_adminuserserviceimpl_java_override",
       "label": "Override",
       "_origin": "ast",
       "community": 263,
@@ -19826,14 +19837,14 @@
       "source_location": "L1"
     },
     {
-      "id": "backend_core_src_main_java_com_dapcode_backend_core_judge0_judge0response",
-      "label": "Judge0Response.java",
+      "id": "backend_core_src_main_java_com_dapcode_backend_core_judge0_judge0client",
+      "label": "Judge0Client.java",
       "_origin": "ast",
       "community": 266,
       "community_name": "Judge0Response",
       "file_type": "code",
-      "norm_label": "judge0response.java",
-      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/judge0/Judge0Response.java",
+      "norm_label": "judge0client.java",
+      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/judge0/Judge0Client.java",
       "source_location": "L1"
     },
     {
@@ -19841,29 +19852,18 @@
       "label": "ProblemApiIntegrationTest.java",
       "_origin": "ast",
       "community": 267,
-      "community_name": "UserRepository",
+      "community_name": "ProblemApiIntegrationTest.java",
       "file_type": "code",
       "norm_label": "problemapiintegrationtest.java",
       "source_file": "backend-core/src/test/java/com/dapcode/backend_core/controller/ProblemApiIntegrationTest.java",
       "source_location": "L1"
     },
     {
-      "id": "org_junit_jupiter_api_beforeeach",
-      "label": "org.junit.jupiter.api.BeforeEach",
-      "_origin": "ast",
-      "community": 267,
-      "community_name": "UserRepository",
-      "file_type": "code",
-      "norm_label": "org.junit.jupiter.api.beforeeach",
-      "source_file": "",
-      "source_location": ""
-    },
-    {
       "id": "org_springframework_test_web_servlet_mockmvc",
       "label": "org.springframework.test.web.servlet.MockMvc",
       "_origin": "ast",
       "community": 267,
-      "community_name": "UserRepository",
+      "community_name": "ProblemApiIntegrationTest.java",
       "file_type": "code",
       "norm_label": "org.springframework.test.web.servlet.mockmvc",
       "source_file": "",
@@ -19874,7 +19874,7 @@
       "label": "org.springframework.web.context.WebApplicationContext",
       "_origin": "ast",
       "community": 267,
-      "community_name": "UserRepository",
+      "community_name": "ProblemApiIntegrationTest.java",
       "file_type": "code",
       "norm_label": "org.springframework.web.context.webapplicationcontext",
       "source_file": "",
@@ -19885,7 +19885,7 @@
       "label": "BackendCoreApplicationTests.java",
       "_origin": "ast",
       "community": 268,
-      "community_name": "SubmissionEvaluationIntegrationTest.java",
+      "community_name": "UserRepository",
       "file_type": "code",
       "norm_label": "backendcoreapplicationtests.java",
       "source_file": "backend-core/src/test/java/com/dapcode/backend_core/BackendCoreApplicationTests.java",
@@ -19896,7 +19896,7 @@
       "label": "Judge0ClientIntegrationTest.java",
       "_origin": "ast",
       "community": 268,
-      "community_name": "SubmissionEvaluationIntegrationTest.java",
+      "community_name": "UserRepository",
       "file_type": "code",
       "norm_label": "judge0clientintegrationtest.java",
       "source_file": "backend-core/src/test/java/com/dapcode/backend_core/judge0/Judge0ClientIntegrationTest.java",
@@ -19907,7 +19907,7 @@
       "label": "SubmissionHarnessIntegrationTest.java",
       "_origin": "ast",
       "community": 268,
-      "community_name": "SubmissionEvaluationIntegrationTest.java",
+      "community_name": "UserRepository",
       "file_type": "code",
       "norm_label": "submissionharnessintegrationtest.java",
       "source_file": "backend-core/src/test/java/com/dapcode/backend_core/service/submission/SubmissionHarnessIntegrationTest.java",
@@ -19918,18 +19918,29 @@
       "label": "SubmissionEvaluationIntegrationTest.java",
       "_origin": "ast",
       "community": 268,
-      "community_name": "SubmissionEvaluationIntegrationTest.java",
+      "community_name": "UserRepository",
       "file_type": "code",
       "norm_label": "submissionevaluationintegrationtest.java",
       "source_file": "backend-core/src/test/java/com/dapcode/backend_core/service/SubmissionEvaluationIntegrationTest.java",
       "source_location": "L1"
     },
     {
+      "id": "org_junit_jupiter_api_beforeeach",
+      "label": "org.junit.jupiter.api.BeforeEach",
+      "_origin": "ast",
+      "community": 268,
+      "community_name": "UserRepository",
+      "file_type": "code",
+      "norm_label": "org.junit.jupiter.api.beforeeach",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
       "id": "org_springframework_boot_test_context_springboottest",
       "label": "org.springframework.boot.test.context.SpringBootTest",
       "_origin": "ast",
       "community": 268,
-      "community_name": "SubmissionEvaluationIntegrationTest.java",
+      "community_name": "UserRepository",
       "file_type": "code",
       "norm_label": "org.springframework.boot.test.context.springboottest",
       "source_file": "",
@@ -20065,26 +20076,15 @@
       "source_location": ""
     },
     {
-      "id": "backend_core_src_main_java_com_dapcode_backend_core_repository_testcaserepository",
-      "label": "TestCaseRepository.java",
+      "id": "backend_core_src_main_java_com_dapcode_backend_core_service_user_adminuserserviceimpl_java_override",
+      "label": "Override",
       "_origin": "ast",
       "community": 28,
-      "community_name": "ProblemServiceImpl.java",
+      "community_name": "AdminUserServiceImpl",
       "file_type": "code",
-      "norm_label": "testcaserepository.java",
-      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/repository/TestCaseRepository.java",
-      "source_location": "L1"
-    },
-    {
-      "id": "backend_core_src_main_java_com_dapcode_backend_core_service_problem_problemserviceimpl",
-      "label": "ProblemServiceImpl.java",
-      "_origin": "ast",
-      "community": 28,
-      "community_name": "ProblemServiceImpl.java",
-      "file_type": "code",
-      "norm_label": "problemserviceimpl.java",
-      "source_file": "backend-core/src/main/java/com/dapcode/backend_core/service/problem/ProblemServiceImpl.java",
-      "source_location": "L1"
+      "norm_label": "override",
+      "source_file": "",
+      "source_location": ""
     },
     {
       "id": "ai_service_neetcode_150_main_02_two_pointer_05_trappingrainwater",
@@ -26044,6 +26044,18 @@
       "type": "external"
     },
     {
+      "id": "base64",
+      "label": "base64",
+      "_origin": "semantic",
+      "community": 197,
+      "community_name": "JwtTokenProvider.java",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "base64",
+      "source_file": "",
+      "type": "external"
+    },
+    {
       "id": "claims",
       "label": "claims",
       "_origin": "semantic",
@@ -26088,6 +26100,18 @@
       "external": true,
       "file_type": "concept",
       "norm_label": "keys",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "standardcharsets",
+      "label": "standardcharsets",
+      "_origin": "semantic",
+      "community": 197,
+      "community_name": "JwtTokenProvider.java",
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "standardcharsets",
       "source_file": "",
       "type": "external"
     },
@@ -26288,7 +26312,7 @@
       "label": "optional",
       "_origin": "semantic",
       "community": 216,
-      "community_name": "TheoryRepository",
+      "community_name": "ProblemRepository.java",
       "external": true,
       "file_type": "concept",
       "norm_label": "optional",
@@ -26300,7 +26324,7 @@
       "label": "param",
       "_origin": "semantic",
       "community": 216,
-      "community_name": "TheoryRepository",
+      "community_name": "ProblemRepository.java",
       "external": true,
       "file_type": "concept",
       "norm_label": "param",
@@ -26944,26 +26968,26 @@
       "type": "external"
     },
     {
-      "id": "base64",
-      "label": "base64",
+      "id": "page",
+      "label": "page",
       "_origin": "semantic",
-      "community": 266,
-      "community_name": "Judge0Response",
+      "community": 263,
+      "community_name": "AppException",
       "external": true,
       "file_type": "concept",
-      "norm_label": "base64",
+      "norm_label": "page",
       "source_file": "",
       "type": "external"
     },
     {
-      "id": "standardcharsets",
-      "label": "standardcharsets",
+      "id": "typereference",
+      "label": "typereference",
       "_origin": "semantic",
-      "community": 266,
-      "community_name": "Judge0Response",
+      "community": 263,
+      "community_name": "AppException",
       "external": true,
       "file_type": "concept",
-      "norm_label": "standardcharsets",
+      "norm_label": "typereference",
       "source_file": "",
       "type": "external"
     },
@@ -26972,7 +26996,7 @@
       "label": "jsonpath",
       "_origin": "semantic",
       "community": 267,
-      "community_name": "UserRepository",
+      "community_name": "ProblemApiIntegrationTest.java",
       "external": true,
       "file_type": "concept",
       "norm_label": "jsonpath",
@@ -26984,7 +27008,7 @@
       "label": "mockmvcbuilders",
       "_origin": "semantic",
       "community": 267,
-      "community_name": "UserRepository",
+      "community_name": "ProblemApiIntegrationTest.java",
       "external": true,
       "file_type": "concept",
       "norm_label": "mockmvcbuilders",
@@ -26996,7 +27020,7 @@
       "label": "assertequals",
       "_origin": "semantic",
       "community": 268,
-      "community_name": "SubmissionEvaluationIntegrationTest.java",
+      "community_name": "UserRepository",
       "external": true,
       "file_type": "concept",
       "norm_label": "assertequals",
@@ -27008,7 +27032,7 @@
       "label": "assertnotnull",
       "_origin": "semantic",
       "community": 268,
-      "community_name": "SubmissionEvaluationIntegrationTest.java",
+      "community_name": "UserRepository",
       "external": true,
       "file_type": "concept",
       "norm_label": "assertnotnull",
@@ -27020,7 +27044,7 @@
       "label": "asserttrue",
       "_origin": "semantic",
       "community": 268,
-      "community_name": "SubmissionEvaluationIntegrationTest.java",
+      "community_name": "UserRepository",
       "external": true,
       "file_type": "concept",
       "norm_label": "asserttrue",
@@ -27032,34 +27056,10 @@
       "label": "autowired",
       "_origin": "semantic",
       "community": 268,
-      "community_name": "SubmissionEvaluationIntegrationTest.java",
+      "community_name": "UserRepository",
       "external": true,
       "file_type": "concept",
       "norm_label": "autowired",
-      "source_file": "",
-      "type": "external"
-    },
-    {
-      "id": "page",
-      "label": "page",
-      "_origin": "semantic",
-      "community": 28,
-      "community_name": "ProblemServiceImpl.java",
-      "external": true,
-      "file_type": "concept",
-      "norm_label": "page",
-      "source_file": "",
-      "type": "external"
-    },
-    {
-      "id": "typereference",
-      "label": "typereference",
-      "_origin": "semantic",
-      "community": 28,
-      "community_name": "ProblemServiceImpl.java",
-      "external": true,
-      "file_type": "concept",
-      "norm_label": "typereference",
       "source_file": "",
       "type": "external"
     },
@@ -33734,7 +33734,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "DapcodeFrontend/src/components/Navbar.jsx",
-      "source_location": "L57",
+      "source_location": "L85",
       "weight": 1.0
     },
     {
@@ -34411,6 +34411,18 @@
     },
     {
       "source": "dapcodefrontend_src_pages_workspacepage_workspacepage",
+      "target": "dapcodefrontend_src_api_problems_getproblems",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "DapcodeFrontend/src/pages/WorkspacePage.jsx",
+      "source_location": "L130",
+      "weight": 1.0
+    },
+    {
+      "source": "dapcodefrontend_src_pages_workspacepage_workspacepage",
       "target": "dapcodefrontend_src_api_problems_getproblembyslug",
       "relation": "calls",
       "_origin": "ast",
@@ -34418,7 +34430,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "DapcodeFrontend/src/pages/WorkspacePage.jsx",
-      "source_location": "L118",
+      "source_location": "L171",
       "weight": 1.0
     },
     {
@@ -34430,7 +34442,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "DapcodeFrontend/src/pages/WorkspacePage.jsx",
-      "source_location": "L181",
+      "source_location": "L236",
       "weight": 1.0
     },
     {
@@ -34442,7 +34454,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "DapcodeFrontend/src/pages/WorkspacePage.jsx",
-      "source_location": "L197",
+      "source_location": "L252",
       "weight": 1.0
     },
     {
@@ -34454,7 +34466,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "DapcodeFrontend/src/pages/WorkspacePage.jsx",
-      "source_location": "L36",
+      "source_location": "L45",
       "weight": 1.0
     },
     {
@@ -34466,19 +34478,19 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "DapcodeFrontend/src/pages/WorkspacePage.jsx",
-      "source_location": "L47",
+      "source_location": "L56",
       "weight": 1.0
     },
     {
       "source": "dapcodefrontend_src_pages_workspacepage_workspacepage",
-      "target": "dapcodefrontend_src_api_problems_getproblems",
+      "target": "dapcodefrontend_src_api_auth_getcurrentuser",
       "relation": "calls",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "DapcodeFrontend/src/pages/WorkspacePage.jsx",
-      "source_location": "L77",
+      "source_location": "L99",
       "weight": 1.0
     },
     {
@@ -46494,6 +46506,18 @@
       "weight": 1.0
     },
     {
+      "source": "dapcodefrontend_src_components_authmodal",
+      "target": "dapcodefrontend_src_components_dapcodelogo_dapcodelogo",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "DapcodeFrontend/src/components/AuthModal.jsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
       "source": "dapcodefrontend_src_components_codeeditor",
       "target": "dapcodefrontend_src_context_themecontext_usetheme",
       "relation": "imports",
@@ -48043,7 +48067,7 @@
     },
     {
       "source": "dapcodefrontend_src_pages_workspacepage",
-      "target": "dapcodefrontend_src_data_startertemplates_getstartercode",
+      "target": "dapcodefrontend_src_api_auth_getcurrentuser",
       "relation": "imports",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -48055,7 +48079,7 @@
     },
     {
       "source": "dapcodefrontend_src_pages_workspacepage",
-      "target": "dapcodefrontend_src_context_themecontext_usetheme",
+      "target": "dapcodefrontend_src_data_startertemplates_getstartercode",
       "relation": "imports",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -48063,6 +48087,18 @@
       "context": "import",
       "source_file": "DapcodeFrontend/src/pages/WorkspacePage.jsx",
       "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "dapcodefrontend_src_pages_workspacepage",
+      "target": "dapcodefrontend_src_context_themecontext_usetheme",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "DapcodeFrontend/src/pages/WorkspacePage.jsx",
+      "source_location": "L16",
       "weight": 1.0
     },
     {
@@ -49275,6 +49311,18 @@
       "context": "import",
       "source_file": "DapcodeFrontend/src/components/AuthModal.jsx",
       "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "dapcodefrontend_src_components_authmodal",
+      "target": "dapcodefrontend_src_components_dapcodelogo",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "DapcodeFrontend/src/components/AuthModal.jsx",
+      "source_location": "L4",
       "weight": 1.0
     },
     {
@@ -50551,7 +50599,7 @@
     },
     {
       "source": "dapcodefrontend_src_pages_workspacepage",
-      "target": "dapcodefrontend_src_data_startertemplates",
+      "target": "dapcodefrontend_src_api_auth",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -50563,7 +50611,7 @@
     },
     {
       "source": "dapcodefrontend_src_pages_workspacepage",
-      "target": "dapcodefrontend_src_context_themecontext",
+      "target": "dapcodefrontend_src_data_startertemplates",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -50575,7 +50623,7 @@
     },
     {
       "source": "dapcodefrontend_src_pages_workspacepage",
-      "target": "ref_lucide_react",
+      "target": "dapcodefrontend_src_context_themecontext",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -50583,6 +50631,18 @@
       "context": "import",
       "source_file": "DapcodeFrontend/src/pages/WorkspacePage.jsx",
       "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "dapcodefrontend_src_pages_workspacepage",
+      "target": "ref_lucide_react",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "DapcodeFrontend/src/pages/WorkspacePage.jsx",
+      "source_location": "L17",
       "weight": 1.0
     },
     {
@@ -67142,7 +67202,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "DapcodeFrontend/src/components/AuthModal.jsx",
-      "source_location": "L5",
+      "source_location": "L6",
       "weight": 1.0
     },
     {
@@ -67186,7 +67246,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "DapcodeFrontend/src/components/ConsoleDrawer.jsx",
-      "source_location": "L14",
+      "source_location": "L13",
       "weight": 1.0
     },
     {
@@ -67703,7 +67763,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "DapcodeFrontend/src/pages/WorkspacePage.jsx",
-      "source_location": "L33",
+      "source_location": "L42",
       "weight": 1.0
     },
     {
@@ -72872,5 +72932,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "b59d279cc9f476f3fe631137491567b1dabcda39"
+  "built_at_commit": "9418c32b907c284706469cca5efc1c2a10817ada"
 }

@@ -1,6 +1,6 @@
 import React from 'react';
 import Editor from '@monaco-editor/react';
-import { RotateCcw, Sparkles, Code2 } from 'lucide-react';
+import { RotateCcw, Code2 } from 'lucide-react';
 import { useTheme } from '../context/ThemeContext';
 
 export const SUPPORTED_LANGUAGES = [
@@ -91,24 +91,14 @@ export default function CodeEditor({
           </select>
         </div>
 
-        {/* Right Tools: AI Tutor & Reset */}
+        {/* Right Tools: Reset */}
         <div className="flex items-center space-x-2">
-          {/* Socratic AI Tutor Button */}
-          <button
-            type="button"
-            onClick={onOpenAiTutor}
-            className="flex items-center space-x-1.5 rounded-lg bg-[#262626] hover:bg-[#3C3C3C] dark:bg-[#EFF1F6] dark:hover:bg-[#E6E6E6] text-white dark:text-[#262626] px-2.5 py-1 text-xs font-medium transition-colors"
-          >
-            <Sparkles className="h-3.5 w-3.5" />
-            <span>AI Tutor</span>
-          </button>
-
           {/* Reset Code */}
           <button
             type="button"
             onClick={onResetCode}
             title="Khôi phục mã mẫu ban đầu"
-            className="flex items-center space-x-1 rounded-lg bg-white hover:bg-neutral-100 dark:bg-[#282828] dark:hover:bg-[#333333] border border-[#E6E6E6] dark:border-[#3E3E3E] px-2 py-1 text-xs text-neutral-600 dark:text-neutral-300 transition-colors"
+            className="flex items-center space-x-1 rounded-lg bg-white hover:bg-neutral-100 dark:bg-[#282828] dark:hover:bg-[#333333] border border-[#E6E6E6] dark:border-[#3E3E3E] px-2 py-1 text-xs text-neutral-600 dark:text-neutral-300 transition-colors cursor-pointer"
           >
             <RotateCcw className="h-3.5 w-3.5" />
             <span className="hidden sm:inline">Reset</span>
