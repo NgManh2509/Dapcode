@@ -11,6 +11,8 @@ import org.springframework.data.domain.Page;
 import org.springframework.data.domain.Pageable;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
+import org.springframework.cache.annotation.CacheEvict;
+import org.springframework.cache.annotation.Cacheable;
 
 import com.dapcode.backend_core.common.ErrorCode;
 import com.dapcode.backend_core.dto.admin.CreateProblemRequest;
@@ -36,6 +38,7 @@ public class ProblemServiceImpl implements ProblemService {
         private final ObjectMapper objectMapper = new ObjectMapper();
 
         @Override
+        @Cacheable("problems")
         public PageResponse<ProblemSummaryResponse> getProblems(
                         String category,
                         String difficulty,
@@ -71,6 +74,7 @@ public class ProblemServiceImpl implements ProblemService {
         }
 
         @Override
+        @Cacheable(value = "problem_detail", key = "#slug")
         public ProblemDetailResponse getProblemBySlug(String slug) {
                 Problem problem = problemRepository.findBySlug(slug)
                                 .orElseThrow(() -> new AppException(ErrorCode.PROBLEM_NOT_FOUND));
@@ -130,6 +134,7 @@ public class ProblemServiceImpl implements ProblemService {
 
         @Override
         @Transactional
+        @CacheEvict(value = { "problems", "problem_detail" }, allEntries = true)
         public ProblemDetailResponse createProblem(CreateProblemRequest req) {
                 String slug = req.getSlug();
                 if (slug == null || slug.isBlank()) {
@@ -161,6 +166,7 @@ public class ProblemServiceImpl implements ProblemService {
 
         @Override
         @Transactional
+        @CacheEvict(value = { "problems", "problem_detail" }, allEntries = true)
         public ProblemDetailResponse updateProblem(UUID id, UpdateProblemRequest req) {
                 Problem problem = problemRepository.findById(id)
                                 .orElseThrow(() -> new AppException(ErrorCode.PROBLEM_NOT_FOUND));
@@ -189,6 +195,7 @@ public class ProblemServiceImpl implements ProblemService {
 
         @Override
         @Transactional
+        @CacheEvict(value = { "problems", "problem_detail" }, allEntries = true)
         public void deleteProblem(UUID id) {
                 Problem problem = problemRepository.findById(id)
                                 .orElseThrow(() -> new AppException(ErrorCode.PROBLEM_NOT_FOUND));

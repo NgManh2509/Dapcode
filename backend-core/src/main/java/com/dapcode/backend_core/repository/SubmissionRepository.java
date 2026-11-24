@@ -8,16 +8,19 @@ import java.util.Optional;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.data.jpa.repository.Query;
 import org.springframework.data.repository.query.Param;
+import org.springframework.data.jpa.repository.EntityGraph;
 
 import com.dapcode.backend_core.entity.Submission;
 
 public interface SubmissionRepository extends JpaRepository<Submission, UUID> {
     List<Submission> findByUserIdOrderByCreatedAtDesc(UUID userId);
 
+    @EntityGraph(attributePaths = { "user", "problem" })
     List<Submission> findByUserIdAndProblemIdOrderByCreatedAtDesc(UUID userId, UUID problemId);
 
     long countByStatus(String status);
 
+    @EntityGraph(attributePaths = { "user", "problem" })
     List<Submission> findTop5ByOrderByCreatedAtDesc();
 
     List<Submission> findByCreatedAtAfterOrderByCreatedAtAsc(Instant after);

@@ -12,9 +12,9 @@
     "semantic_hash": ""
   },
   "backend-core/src/main/java/com/dapcode/backend_core/BackendCoreApplication.java": {
-    "mtime": 1791041179.7472987,
-    "seen": 1791041226.5882778,
-    "ast_hash": "253063614a68412d95bc3b00a48dd4a8",
+    "mtime": 1795537068.1563988,
+    "seen": 1795537995.3636568,
+    "ast_hash": "d5473b0bc636743ffc853769fb880833",
     "semantic_hash": ""
   },
   "backend-core/src/main/java/com/dapcode/backend_core/common/ApiResponse.java": {
@@ -156,9 +156,9 @@
     "semantic_hash": ""
   },
   "backend-core/src/main/java/com/dapcode/backend_core/repository/SubmissionRepository.java": {
-    "mtime": 1795167246.0238328,
-    "seen": 1795168185.806962,
-    "ast_hash": "11f6a83a23949560ff88ab2b0d6174f8",
+    "mtime": 1795514265.4064078,
+    "seen": 1795514723.8692253,
+    "ast_hash": "225860a5b7353b8f7e426da308530a3d",
     "semantic_hash": ""
   },
   "backend-core/src/main/java/com/dapcode/backend_core/repository/TestCaseRepository.java": {
@@ -180,9 +180,9 @@
     "semantic_hash": ""
   },
   "backend-core/src/main/java/com/dapcode/backend_core/service/submission/SubmissionServiceImpl.java": {
-    "mtime": 1795167931.0817084,
-    "seen": 1795168185.8100486,
-    "ast_hash": "4fd9a97d3c984b9a56607063b741a78e",
+    "mtime": 1795514176.576326,
+    "seen": 1795514723.8700743,
+    "ast_hash": "6a33ab8d6a3c062ace20b6b89e5b0f8c",
     "semantic_hash": ""
   },
   "backend-core/src/test/java/com/dapcode/backend_core/BackendCoreApplicationTests.java": {
@@ -246,9 +246,9 @@
     "semantic_hash": ""
   },
   "backend-core/src/main/java/com/dapcode/backend_core/service/problem/ProblemServiceImpl.java": {
-    "mtime": 1791532864.038812,
-    "seen": 1791533896.0735204,
-    "ast_hash": "5312cf437f8a09de27848a6f5fe6126a",
+    "mtime": 1795514525.1155722,
+    "seen": 1795514723.8698418,
+    "ast_hash": "b83f14e3fbc967da0a06047825c4829f",
     "semantic_hash": ""
   },
   "backend-core/src/test/java/com/dapcode/backend_core/controller/ProblemApiIntegrationTest.java": {
@@ -270,9 +270,9 @@
     "semantic_hash": ""
   },
   "backend-core/src/main/resources/application.yaml": {
-    "mtime": 1791040261.3759313,
-    "seen": 1791040325.1846519,
-    "ast_hash": "30d7f66151b7607e35367a0bc0de3dc2",
+    "mtime": 1795513846.3615885,
+    "seen": 1795514723.891759,
+    "ast_hash": "8ec7d47a9fa5d9941d32cd218c0e72c4",
     "semantic_hash": ""
   },
   "infra/database/docker-compose.db.yml": {
@@ -1542,9 +1542,9 @@
     "semantic_hash": ""
   },
   "DapcodeFrontend/src/App.jsx": {
-    "mtime": 1795231931.847653,
-    "seen": 1795231974.9184942,
-    "ast_hash": "0c9cabfe3e8eb13ad3d58ab146b8ddb6",
+    "mtime": 1795514751.221663,
+    "seen": 1795537995.3549056,
+    "ast_hash": "6dc9cbf378c785743c81460adbf7c8dc",
     "semantic_hash": ""
   },
   "DapcodeFrontend/src/api/ai.js": {
@@ -1560,9 +1560,9 @@
     "semantic_hash": ""
   },
   "DapcodeFrontend/src/api/problems.js": {
-    "mtime": 1791790111.1529803,
-    "seen": 1791790454.5455532,
-    "ast_hash": "9cb2cc21e9f151072b14c4c7293f8fc3",
+    "mtime": 1795514751.274902,
+    "seen": 1795537995.3554788,
+    "ast_hash": "e8a665cfdfa7b245854dd2092f0333f3",
     "semantic_hash": ""
   },
   "DapcodeFrontend/src/api/submissions.js": {
@@ -1572,9 +1572,9 @@
     "semantic_hash": ""
   },
   "DapcodeFrontend/src/api/theories.js": {
-    "mtime": 1790874219.9476826,
-    "seen": 1790933110.4444883,
-    "ast_hash": "baa15f8f03f90024fb840685e18ecb9b",
+    "mtime": 1795514751.3450484,
+    "seen": 1795537995.3555846,
+    "ast_hash": "48e217bdec0d5d249187d048f5635bd1",
     "semantic_hash": ""
   },
   "DapcodeFrontend/src/components/AiTutorDrawer.jsx": {
@@ -1584,8 +1584,8 @@
     "semantic_hash": ""
   },
   "DapcodeFrontend/src/components/AuthModal.jsx": {
-    "mtime": 1795349897.761577,
-    "seen": 1795349942.3934321,
+    "mtime": 1795349984.287958,
+    "seen": 1795514723.8577864,
     "ast_hash": "7d8b8b5b57e295a222bc10a686fc7f88",
     "semantic_hash": ""
   },
@@ -1800,20 +1800,14 @@
     "semantic_hash": ""
   },
   "DapcodeFrontend/index.html": {
-    "mtime": 1795349894.561503,
-    "seen": 1795349942.4613209,
+    "mtime": 1795349984.1800094,
+    "seen": 1795514723.8914418,
     "ast_hash": "f5d2cad223430c8b5eecd870c706c797",
     "semantic_hash": ""
   },
-  "DapcodeFrontend/public/favicon.svg": {
-    "mtime": 1791907029.6677718,
-    "seen": 1791907634.1659682,
-    "ast_hash": "38ded3da9e44636b17c0084329230802",
-    "semantic_hash": ""
-  },
   "DapcodeFrontend/public/icons.svg": {
-    "mtime": 1790779759.87845,
-    "seen": 1790846285.2384458,
+    "mtime": 1795507161.295363,
+    "seen": 1795514723.8920138,
     "ast_hash": "3b4fcfcf393eca4d264dca4a4663bc37",
     "semantic_hash": ""
   },
@@ -1890,15 +1884,9 @@
     "semantic_hash": ""
   },
   "DapcodeFrontend/src/components/DapcodeLogo.jsx": {
-    "mtime": 1795349892.6510072,
-    "seen": 1795349942.393697,
+    "mtime": 1795349984.3550117,
+    "seen": 1795514723.8579988,
     "ast_hash": "22670aa1f33b88fcf6e967f80e74ba07",
-    "semantic_hash": ""
-  },
-  "DapcodeFrontend/public/dapcode_logo.png": {
-    "mtime": 1790956437.5801706,
-    "seen": 1790956587.2711616,
-    "ast_hash": "369bb0d7ad5c2c1bd9d176016f9771f6",
     "semantic_hash": ""
   },
   "HOW_TO_RUN.md": {
@@ -2141,12 +2129,6 @@
     "ast_hash": "76942396a24e65a7234611b7d7694df0",
     "semantic_hash": ""
   },
-  "DapcodeFrontend/public/lietcode_logo.svg": {
-    "mtime": 1791907014.6526718,
-    "seen": 1791907634.1660242,
-    "ast_hash": "5cf9987ad826ba6636ca3a27382d6b8d",
-    "semantic_hash": ""
-  },
   "infra/sandbox/active.rb": {
     "mtime": 1791946075.9338179,
     "seen": 1791946292.3652668,
@@ -2160,9 +2142,21 @@
     "semantic_hash": ""
   },
   "DapcodeFrontend/public/LietCodeLogo.svg": {
-    "mtime": 1795349890.56186,
-    "seen": 1795349942.462191,
-    "ast_hash": "b810a1933fc99057da9a3b02e89fd1fb",
+    "mtime": 1795349978.266395,
+    "seen": 1795514723.8920124,
+    "ast_hash": "a0f2e35db03efe9ad051f5dce774d8ee",
+    "semantic_hash": ""
+  },
+  "backend-core/src/test/java/com/dapcode/backend_core/config/JwtAndAuthSecurityTest.java": {
+    "mtime": 1795410082.3513026,
+    "seen": 1795514723.8707185,
+    "ast_hash": "7c28e8e41203112ffbed9aaf7f45518f",
+    "semantic_hash": ""
+  },
+  "backend-core/src/test/java/com/dapcode/backend_core/service/submission/SubmissionOutputMatcherTest.java": {
+    "mtime": 1795410084.1658473,
+    "seen": 1795514723.8710132,
+    "ast_hash": "96324d7ed093fd003649702570d381ca",
     "semantic_hash": ""
   }
 }
