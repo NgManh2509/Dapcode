@@ -1,7 +1,7 @@
 # ♿ LiệtCode (LietCode)
 
 <p align="center">
-  <img src="DapcodeFrontend/public/lietcode_logo.svg" alt="LiệtCode Logo" width="160" />
+  <img src="DapcodeFrontend/public/LietCodeLogo.svg" alt="LiệtCode Logo" width="160" />
 </p>
 
 <p align="center">
@@ -30,7 +30,7 @@
 
 ## 🌟 Giới Thiệu
 
-**Dapcode** ("*Đập Code*" — tinh thần phá tan mọi rào cản thuật toán khó nhằn) là nền tảng học và luyện thi thuật toán DSA full-stack hiện đại. Lấy cảm hứng từ những ưu điểm hàng đầu của LeetCode và NeetCode, Dapcode kết hợp giao diện làm bài trực quan, lộ trình đồ thị phụ thuộc DAG, hệ thống chấm mã nguồn sandbox đa ngôn ngữ, và đặc biệt là **Trợ lý AI Socratic** giúp định hướng tư duy giải quyết vấn đề mà không làm lộ đáp án (anti-spoil code).
+**LiệtCode (LietCode)** là nền tảng học và luyện thi thuật toán DSA full-stack hiện đại. Lấy cảm hứng từ những ưu điểm hàng đầu của LeetCode và NeetCode, LiệtCode kết hợp giao diện làm bài trực quan, lộ trình đồ thị phụ thuộc DAG, hệ thống chấm mã nguồn sandbox đa ngôn ngữ, **Trợ lý AI Socratic** giúp định hướng tư duy giải quyết vấn đề mà không làm lộ đáp án (anti-spoil code), cùng **Phân hệ Quản trị (Admin Portal)** toàn diện.
 
 ---
 
@@ -47,21 +47,22 @@
 - **Bộ Đóng Gói Mã Nguồn Tự Động (Code Harness Engine)**: Tự động phân tích kiểu tham số đầu vào (`vector<int>`, `target`, `string`, `matrix`,...) và sinh mã kiểm thử chuẩn mực cho từng test case mà không yêu cầu học viên tự viết hàm `main()`.
 
 ### 3. 🛡️ Môi Trường Chấm Code Cô Lập (Judge0 Sandbox)
-- **Hỗ trợ Đa Ngôn Ngữ**: C++ (GCC 13), Java 21 (OpenJDK), Python 3.11+.
-- **Luồng Dữ Liệu Thời Gian Thực**: Sử dụng Server-Sent Events (SSE) để truyền trạng thái chạy từng test case (Đang chạy, Passed, Failed, Thời gian thực thi, Bộ nhớ tiêu thụ) về thanh điều khiển của học viên.
+- **Hỗ trợ Đa Ngôn Ngữ**: C++ (GCC 9.2), Java (OpenJDK 13), Python 3 (3.8).
+- **Luồng Dữ Liệu Thời Gian Thực**: Sử dụng Server-Sent Events (SSE) để truyền trạng thái chạy từng test case (Đang chạy, Passed, Failed, Thời gian thực thi, Bộ nhớ tiêu thụ) về bảng Console đóng/mở tự động khi nộp bài.
 - **An toàn Tuyệt đối**: Mã nguồn học viên chạy trong container Docker bị cô lập với giới hạn nghiêm ngặt về CPU, RAM và system call.
 
-### 4. 🗺️ Lộ Trình Học Thuật Toán NeetCode 150/250 (DAG Visual Tree)
+### 4. 🗺️ Lộ Trình Học Thuật Toán LiệtCode 150/250 (DAG Visual Tree)
 - **Biểu đồ Cây Phân Cấp**: Trực quan hóa lộ trình kiến thức DSA theo đồ thị định hướng không chu trình (Arrays & Hashing → Two Pointers → Sliding Window → Trees → Dynamic Programming).
-- **Theo dõi Tiến độ**: Thống kê số lượng bài đã giải theo từng danh mục, đánh dấu trạng thái trực tiếp trên các nút của cây.
+- **Đồng Bộ Tiến Độ Theo Tài Khoản**: Thống kê và đánh dấu bài đã giải (`ACCEPTED`) trực tiếp từ cơ sở dữ liệu PostgreSQL theo từng tài khoản học viên.
 
 ### 5. 📚 Thư Viện Lý Thuyết Thuật Toán Toàn Diện
 - **29 Chuyên đề Chuẩn mực**: Bao quát toàn bộ kiến thức cốt lõi từ cơ bản đến nâng cao (Array, Hash Map, Binary Tree, Heap, Trie, Graph, Dynamic Programming).
-- **Trình bày Markdown & Code Block Đẹp mắt**: Hỗ trợ hiển thị bảng so sánh độ phức tạp Big-O, mã giả và ví dụ minh họa trực quan.
+- **Trình bày Markdown & Code Block Đẹp mắt**: Hỗ trợ giao diện Sáng/Tối, bảng so sánh độ phức tạp Big-O, mã giả và ví dụ minh họa trực quan.
 
-### 6. 🔐 Bảo Mật & Thói Quen Học Tập
-- **Xác thực Google OAuth2 & JWT**: Đăng nhập nhanh chóng, bảo mật token stateless qua header ủy quyền.
-- **Hệ thống Chuỗi Học Tập (Streak)**: Ghi nhận số ngày luyện code liên tiếp, tạo động lực rèn luyện mỗi ngày.
+### 6. 🔐 Bảo Mật, Chuỗi Ngày Học (Daily Streak) & Quản Trị Hệ Thống
+- **Xác thực Google OAuth2 & JWT**: Đăng nhập nhanh chóng, tự động kiểm tra và làm mới trạng thái phiên đăng nhập.
+- **Chuỗi Học Tập (Daily Streak) & Điểm Kinh Nghiệm (XP)**: Tính chuỗi ngày giải bài liên tiếp chuẩn theo ngày thực tế và cộng XP cho lần đầu tiên giải thành công bài toán (`Easy: +20`, `Medium: +50`, `Hard: +100`).
+- **Phân hệ Quản trị viên (`/admin`)**: Thống kê biểu đồ lượt nộp 7 ngày, quản lý CRUD Bài tập / Test Cases / Bài giảng lý thuyết, phân quyền Admin và khóa tài khoản vi phạm kèm thông báo Modal nguyên nhân khóa khi đăng nhập.
 
 ---
 
@@ -80,7 +81,7 @@ graph TD
 
     subgraph DataStore ["Cơ Sở Dữ Liệu"]
         Postgres[("PostgreSQL 16<br/>(dapcode_db)")]
-        Flyway["Flyway Migrations<br/>(V1 - V8)"]
+        Flyway["Flyway Migrations<br/>(V1 - V12)"]
     end
 
     subgraph SandboxCluster ["Cụm Sandbox Chấm Code (Port 2358)"]
@@ -135,7 +136,7 @@ Dapcode/
 │   └── package.json        # Danh sách thư viện JavaScript / React
 ├── backend-core/           # Backend trung tâm REST API (Spring Boot 4)
 │   ├── src/main/java/      # Controllers, Services, Models, Bộ xử lý Harness
-│   ├── src/main/resources/ # application.yaml, Flyway migrations (V1-V8)
+│   ├── src/main/resources/ # application.yaml, Flyway migrations (V1-V12)
 │   └── pom.xml             # Cấu hình dự án Maven
 ├── infra/                  # Môi trường hạ tầng containerized (Docker Compose)
 │   ├── database/           # Container PostgreSQL cho dữ liệu chính
@@ -150,7 +151,7 @@ Dapcode/
 
 ## 🚀 Khởi Chạy Nhanh
 
-Xem hướng dẫn chi tiết từng bước tại [HOW_TO_RUN.md](file:///i:/Github/Dapcode/HOW_TO_RUN.md).
+Xem hướng dẫn chi tiết từng bước tại [HOW_TO_RUN.md](HOW_TO_RUN.md).
 
 ```bash
 # 1. Khởi động Hạ tầng Docker (PostgreSQL & Judge0 Sandbox)

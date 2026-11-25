@@ -57,7 +57,7 @@ Khi toàn bộ hệ thống hoạt động, các dịch vụ sẽ lắng nghe tr
 ## 3. Thiết Lập Biến Môi Trường (.env)
 
 ### 3.1. Cấu hình Backend Core (`backend-core/.env`)
-Tạo file `.env` bên trong thư mục `backend-core/` dựa trên file mẫu [`.env.example`](file:///i:/Github/Dapcode/backend-core/.env.example):
+Tạo file `.env` bên trong thư mục `backend-core/` dựa trên file mẫu [`.env.example`](backend-core/.env.example):
 
 ```bash
 cd backend-core
@@ -78,7 +78,7 @@ AI_SERVICE_BASE_URL=http://localhost:8000
 ```
 
 ### 3.2. Cấu hình AI Service (`AI-service/.env`)
-Tạo file `.env` bên trong thư mục `AI-service/` dựa trên file mẫu [`AI-service/.env.example`](file:///i:/Github/Dapcode/AI-service/.env.example):
+Tạo file `.env` bên trong thư mục `AI-service/` dựa trên file mẫu [`AI-service/.env.example`](AI-service/.env.example):
 
 ```bash
 cd AI-service
@@ -148,11 +148,11 @@ cd backend-core
 ```
 
 > [!NOTE]
-> Khi khởi động lần đầu tiên, **Flyway Migration** sẽ tự động chạy liên tiếp các script từ `V1` đến `V10` trong `backend-core/src/main/resources/db/migration/`:
+> Khi khởi động lần đầu tiên, **Flyway Migration** sẽ tự động chạy liên tiếp các script từ `V1` đến `V12` trong `backend-core/src/main/resources/db/migration/`:
 > - Tạo cấu trúc các bảng (`users`, `problems`, `test_cases`, `theories`, `submissions`,...).
-> - Tự nạp 250 bài tập thuật toán NeetCode kèm test case (`V3`).
+> - Tự nạp 250 bài tập thuật toán kèm bộ test case chuẩn hóa (`V3`, `V12`).
 > - Tự nạp 29 chuyên đề lý thuyết thuật toán (`V6`).
-> - Tự nạp starter code template (C++, Java, Python 3) cho tất cả bài tập (`V8`).
+> - Tự nạp starter code template (C++, Java, Python 3) cho tất cả 250 bài tập (`V8`, `V12`).
 > - Khởi tạo tài khoản Quản trị viên mặc định `admin@dapcode.io` với quyền `ROLE_ADMIN` (`V10`).
 
 Khi thấy log hiển thị:
@@ -279,7 +279,7 @@ cd seedingData
    # Chạy toàn bộ và tự sao chép sang migrations của backend:
    python seed_theory.py --copy-to-migrations
    ```
-Chi tiết cấu hình xem tại [seedingData/README.md](file:///i:/Github/Dapcode/seedingData/README.md).
+Chi tiết cấu hình xem tại [seedingData/README.md](seedingData/README.md).
 
 ---
 
@@ -326,4 +326,4 @@ Chi tiết cấu hình xem tại [seedingData/README.md](file:///i:/Github/Dapco
 
 ---
 
-🎉 **Chúc bạn có những giờ phút luyện tập thuật toán và phát triển hệ thống thật hiệu quả cùng Dapcode!**
+🎉 **Chúc bạn có những giờ phút luyện tập thuật toán và phát triển hệ thống thật hiệu quả cùng LiệtCode!**

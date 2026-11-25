@@ -1,7 +1,7 @@
 # ♿ LiệtCode (LietCode)
 
 <p align="center">
-  <img src="DapcodeFrontend/public/lietcode_logo.svg" alt="LiệtCode Logo" width="160" />
+  <img src="DapcodeFrontend/public/LietCodeLogo.svg" alt="LiệtCode Logo" width="160" />
 </p>
 
 <p align="center">
@@ -30,7 +30,7 @@
 
 ## 🌟 Overview
 
-**Dapcode** (*Vietnamese: "Đập Code" — crushing coding challenges*) is a modern, full-stack algorithmic learning platform. Inspired by LeetCode and NeetCode, Dapcode blends interactive problem-solving, structured roadmaps, sandboxed multi-language code execution, and an **intelligent Socratic AI tutor** that guides learners through intuition and hints without giving away answers.
+**LiệtCode (LietCode)** is a modern, full-stack algorithmic learning and interview preparation platform. Inspired by LeetCode and NeetCode, LiệtCode blends interactive problem-solving, structured DAG roadmaps, sandboxed multi-language code execution, an **intelligent Socratic AI tutor** that guides learners through intuition and hints without giving away answers, and a comprehensive **Admin Portal** for content and user management.
 
 ---
 
@@ -47,21 +47,22 @@
 - **Universal Code Harness**: Intelligent reflection driver supporting vectors, multidimensional matrices, targets, strings, and custom test archetype wrappers.
 
 ### 3. 🛡️ Isolated Sandboxed Execution (Judge0 CE)
-- **Multi-Language Support**: C++ (GCC 13), Java 21 (OpenJDK), Python 3.11+.
-- **Real-Time Streaming**: Server-Sent Events (SSE) stream test case progress (Running, Passed, Failed, Time/Memory metrics) directly to the frontend console drawer.
+- **Multi-Language Support**: C++ (GCC 9.2), Java (OpenJDK 13), and Python 3 (3.8).
+- **Real-Time Streaming**: Server-Sent Events (SSE) stream test case progress (Running, Passed, Failed, Time/Memory metrics) directly to the collapsible console drawer.
 - **Safe Execution**: Fully containerized and resource-capped (CPU time, memory ceiling, blocked syscalls).
 
-### 4. 🗺️ NeetCode 150/250 Interactive Roadmap
+### 4. 🗺️ LiệtCode 150/250 Interactive Roadmap
 - **Visual DAG Graph**: Visual dependency tree representing topic progression (Arrays & Hashing → Two Pointers → Sliding Window → Trees → Dynamic Programming).
-- **Progress Tracking**: Real-time completion badges, category statistics, and status filters.
+- **Per-Account Progress Tracking**: Real-time solved checkmarks synced directly with PostgreSQL per authenticated user, category statistics, and status filters.
 
 ### 5. 📚 Comprehensive DSA Theory Hub
 - **29 Curated Topics**: Core data structures and algorithms explained with clean diagrams, asymptotic complexity analyses, and implementation patterns.
-- **Markdown & Code Rendering**: High-fidelity dark mode reading experience.
+- **Markdown & Code Rendering**: High-fidelity light and dark mode reading experience.
 
-### 6. 🔐 Auth & Learning Habits
-- **Google OAuth2 & JWT**: Seamless authentication with secure HTTP-only session flows.
-- **Streak & Analytics**: Tracks consecutive daily coding activity and submission success rates.
+### 6. 🔐 Auth, Daily Streak & Account Governance
+- **Google OAuth2 & JWT**: Seamless authentication with automatic session validation and token expiration recovery.
+- **Daily Streak & XP System**: Date-aware daily streak tracking (`Asia/Ho_Chi_Minh`) and first-time solve XP rewards by difficulty (`Easy: +20`, `Medium: +50`, `Hard: +100`).
+- **Admin Portal (`/admin`)**: Full administrative suite for real-time 7-day submission analytics, Problem/Test Case/Theory CRUD, role assignment, and user account locking with instant Ban Reason modal notification.
 
 ---
 
@@ -80,7 +81,7 @@ graph TD
 
     subgraph DataStore ["Persistence"]
         Postgres[("PostgreSQL 16<br/>(dapcode_db)")]
-        Flyway["Flyway Migrations<br/>(V1 - V8)"]
+        Flyway["Flyway Migrations<br/>(V1 - V12)"]
     end
 
     subgraph SandboxCluster ["Execution Sandbox (Port 2358)"]
@@ -135,7 +136,7 @@ Dapcode/
 │   └── package.json        # Node dependencies
 ├── backend-core/           # Spring Boot 4 backend REST API
 │   ├── src/main/java/      # Controllers, services, models, harness engine
-│   ├── src/main/resources/ # application.yaml, Flyway migrations (V1-V8)
+│   ├── src/main/resources/ # application.yaml, Flyway migrations (V1-V12)
 │   └── pom.xml             # Maven build configuration
 ├── infra/                  # Docker Compose orchestration
 │   ├── database/           # Main PostgreSQL container setup
@@ -150,7 +151,7 @@ Dapcode/
 
 ## 🚀 Quick Start
 
-For detailed step-by-step instructions, please read [HOW_TO_RUN.md](file:///i:/Github/Dapcode/HOW_TO_RUN.md).
+For detailed step-by-step instructions, please read [HOW_TO_RUN.md](HOW_TO_RUN.md).
 
 ```bash
 # 1. Start Infrastructure (PostgreSQL & Judge0 Sandbox)
