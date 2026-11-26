@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { X, User, ShieldCheck, AlertCircle, Loader2 } from 'lucide-react';
 import api from '../api/client';
+import { loginAdmin } from '../api/auth';
 import DapcodeLogo from './DapcodeLogo';
 
 export default function AuthModal({ isOpen, onClose, onLoginSuccess, promptMessage }) {
@@ -37,7 +38,6 @@ export default function AuthModal({ isOpen, onClose, onLoginSuccess, promptMessa
         return;
       }
     } catch {
-      // Fallback local test session
       const demoUser = {
         name: 'LiệtCode Master',
         email: 'demo@lietcode.io',
@@ -58,10 +58,7 @@ export default function AuthModal({ isOpen, onClose, onLoginSuccess, promptMessa
     setIsLoading(true);
     setErrorMsg(null);
     try {
-      const res = await api.post('/auth/admin/login', {
-        usernameOrEmail: 'admin@dapcode.io',
-        password: 'admin123',
-      });
+      const res = await loginAdmin('admin@dapcode.io', 'admin123');
       const data = res?.data || res;
       if (data && data.token) {
         localStorage.setItem('dapcode_token', data.token);
@@ -103,7 +100,6 @@ export default function AuthModal({ isOpen, onClose, onLoginSuccess, promptMessa
           <X className="h-4 w-4" />
         </button>
 
-        {/* Modal Brand Header */}
         <div className="text-center mb-5">
           <div className="mx-auto mb-3 flex h-12 w-12 items-center justify-center rounded-xl bg-[#F7F8FA] dark:bg-[#333333] border border-[#E6E6E6] dark:border-[#3E3E3E]">
             <DapcodeLogo size="lg" />
@@ -116,7 +112,6 @@ export default function AuthModal({ isOpen, onClose, onLoginSuccess, promptMessa
           </p>
         </div>
 
-        {/* Action Prompt Banner if opened from submit/run/ai */}
         {promptMessage && (
           <div className="mb-4 rounded-xl border border-[#FFD98A] dark:border-[#B36B00]/40 bg-[#FFF6E5] dark:bg-[#78350F]/20 p-3 text-xs text-[#FFA116] dark:text-[#FFC01E] flex items-start space-x-2">
             <AlertCircle className="h-4 w-4 flex-shrink-0 mt-0.5" />
@@ -124,7 +119,6 @@ export default function AuthModal({ isOpen, onClose, onLoginSuccess, promptMessa
           </div>
         )}
 
-        {/* Error Banner if login fails */}
         {errorMsg && (
           <div className="mb-4 rounded-xl border border-[#FECACA] dark:border-[#991B1B]/40 bg-[#FDEDED] dark:bg-[#7F1D1D]/20 p-3 text-xs text-[#EF4743] dark:text-[#FF6B68] flex items-start space-x-2">
             <AlertCircle className="h-4 w-4 flex-shrink-0 mt-0.5" />
@@ -132,9 +126,7 @@ export default function AuthModal({ isOpen, onClose, onLoginSuccess, promptMessa
           </div>
         )}
 
-        {/* Action Buttons */}
         <div className="space-y-3">
-          {/* Google Login Button */}
           <button
             type="button"
             disabled={isLoading}
@@ -173,7 +165,6 @@ export default function AuthModal({ isOpen, onClose, onLoginSuccess, promptMessa
             </span>
           </div>
 
-          {/* Quick Demo Login */}
           <button
             type="button"
             disabled={isLoading}
@@ -188,7 +179,6 @@ export default function AuthModal({ isOpen, onClose, onLoginSuccess, promptMessa
             <span>Đăng nhập nhanh (Guest / Demo)</span>
           </button>
 
-          {/* Quick Admin Login for Dev/Testing */}
           <button
             type="button"
             disabled={isLoading}
