@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { 
   Sparkles, 
   X, 
@@ -27,6 +27,13 @@ export default function AiTutorDrawer({
   const [isLoading, setIsLoading] = useState(false);
   const [hintResponse, setHintResponse] = useState(null);
   const [errorMsg, setErrorMsg] = useState(null);
+  const [includeError, setIncludeError] = useState(true);
+
+  useEffect(() => {
+    setHintResponse(null);
+    setErrorMsg(null);
+    setQuestion('');
+  }, [problemSlug]);
 
   if (!isOpen) return null;
 
@@ -39,7 +46,7 @@ export default function AiTutorDrawer({
         code: includeCode ? currentCode : '',
         language,
         hintLevel,
-        errorMessage: lastError || '',
+        errorMessage: includeError ? (lastError || '') : '',
         question,
       });
 
@@ -152,7 +159,6 @@ export default function AiTutorDrawer({
             />
           </div>
 
-          {/* Include current code switch */}
           <div className="flex items-center justify-between rounded-lg border border-[#E6E6E6] dark:border-[#3E3E3E] bg-[#F7F8FA] dark:bg-[#333333] px-3 py-2 text-xs text-neutral-700 dark:text-neutral-300">
             <span className="text-[11px]">Tự động gửi code hiện tại để AI phân tích</span>
             <input
@@ -162,6 +168,20 @@ export default function AiTutorDrawer({
               className="h-4 w-4 rounded border-neutral-300 dark:border-neutral-600 bg-white dark:bg-neutral-800 text-neutral-900 focus:ring-0 accent-neutral-800 cursor-pointer"
             />
           </div>
+
+          {lastError && (
+            <div className="flex items-center justify-between rounded-lg border border-[#FECACA] dark:border-[#991B1B]/40 bg-[#FDEDED] dark:bg-[#7F1D1D]/20 px-3 py-2 text-xs text-[#EF4743] dark:text-[#FF6B68]">
+              <span className="text-[11px] truncate pr-2">
+                Đính kèm lỗi lần chấm gần nhất ({lastError.split('\n')[0]})
+              </span>
+              <input
+                type="checkbox"
+                checked={includeError}
+                onChange={(e) => setIncludeError(e.target.checked)}
+                className="h-4 w-4 rounded accent-[#EF4743] cursor-pointer flex-shrink-0"
+              />
+            </div>
+          )}
 
           {/* Submit Ask Button: Flat Charcoal Minimalist */}
           <button

@@ -27,4 +27,16 @@ public class AiHintRequest {
 
     private String question;
 
+    @JsonProperty("problem_title")
+    private String problemTitle;
+
+    @JsonProperty("problem_difficulty")
+    private String problemDifficulty;
+
+    @JsonProperty("problem_category")
+    private String problemCategory;
+
+    @JsonProperty("problem_description")
+    private String problemDescription;
+
 }

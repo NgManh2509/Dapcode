@@ -446,6 +446,36 @@ export default function WorkspacePage() {
     window.dispatchEvent(new Event('dapcode-auth-change'));
   };
 
+  const buildLastErrorContext = () => {
+    if (submissionState.error) return submissionState.error;
+    const res = submissionState.result;
+    if (!res || !res.status || res.status.toUpperCase() === 'ACCEPTED') return '';
+
+    const tcs = Array.isArray(res.testCaseResults) ? res.testCaseResults : [];
+    const lines = [
+      `Verdict: ${res.status} (Passed ${res.passedTestCases ?? 0}/${tcs.length} test cases)`,
+    ];
+
+    const firstFail = tcs.find((tc) => tc.status && tc.status.toUpperCase() !== 'ACCEPTED');
+    if (firstFail) {
+      if (firstFail.errMes) {
+        lines.push(`Error Output:\n${String(firstFail.errMes).slice(0, 800)}`);
+      }
+      const isHidden = Boolean(firstFail.hidden || firstFail.isHidden);
+      if (!isHidden && firstFail.inputData != null) {
+        lines.push(
+          `First Failed Public Test Case:`,
+          `- Input: ${String(firstFail.inputData).slice(0, 300)}`,
+          `- Expected: ${String(firstFail.expectedOutput ?? '').slice(0, 300)}`,
+          `- Actual: ${String(firstFail.actualOutput ?? '').slice(0, 300)}`
+        );
+      } else if (isHidden) {
+        lines.push(`Failed on a hidden test case.`);
+      }
+    }
+    return lines.join('\n');
+  };
+
   return (
     <div className="flex h-screen flex-col bg-[#F0F0F0] dark:bg-[#1A1A1A] text-[#262626] dark:text-[#EFF1F6] overflow-hidden">
       <header className="relative flex h-[48px] items-center justify-between border-b border-[#E6E6E6] dark:border-[#3E3E3E] bg-white dark:bg-[#282828] px-3 flex-shrink-0">
@@ -786,7 +816,7 @@ export default function WorkspacePage() {
         problemTitle={problem.title}
         currentCode={code}
         language={language}
-        lastError={submissionState.error || (submissionState.result?.status !== 'ACCEPTED' ? submissionState.result?.status : '')}
+        lastError={buildLastErrorContext()}
       />
 
       {/* Global Modals in Workspace */}
