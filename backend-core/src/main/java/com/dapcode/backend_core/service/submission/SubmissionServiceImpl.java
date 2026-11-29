@@ -355,7 +355,8 @@ public class SubmissionServiceImpl implements SubmissionService {
                     request.getSourceCode(),
                     preparedCode);
 
-            summary = evalutateResults(setup.problem().getSlug(), setup.testCases(), judge0Responses, setup.submissionId());
+            summary = evalutateResults(setup.problem().getSlug(), setup.testCases(), judge0Responses,
+                    setup.submissionId());
         } catch (RuntimeException ex) {
             executeInTransaction(() -> {
                 submissionRepository.findById(setup.submissionId()).ifPresent(sub -> {
@@ -476,6 +477,19 @@ public class SubmissionServiceImpl implements SubmissionService {
 
     }
 
+    private SubmissionDetailResponse toDetailResponse(Submission submission) {
+        return SubmissionDetailResponse.builder().id(submission.getId())
+                .problemSlug(submission.getProblem().getSlug())
+                .problemTitle(submission.getProblem().getTitle())
+                .status(submission.getStatus())
+                .sourceCode(submission.getSourceCode())
+                .languageId(submission.getLanguageId())
+                .totalRuntimeMs(submission.getTotalRuntimeMs())
+                .maxMemoryKb(submission.getMaxMemoryKb())
+                .createdAt(submission.getCreatedAt())
+                .build();
+    }
+
     @Override
     @Transactional(readOnly = true)
     public SubmissionDetailResponse getSubmissionById(UUID id, Users currUser) {
@@ -504,6 +518,23 @@ public class SubmissionServiceImpl implements SubmissionService {
             return List.of();
         }
         return submissionRepository.findSolvedProblemSlugsByUserId(userId);
+    }
+
+    @Override
+    @Transactional(readOnly = true)
+    public List<SubmissionDetailResponse> getSubmissionHistory(UUID userId, String problemSlug) {
+        if (userId == null) {
+            return List.of();
+        }
+        List<Submission> submissions;
+        if (problemSlug != null && !problemSlug.isBlank()) {
+            Problem problem = findProblemBySlug(problemSlug.trim());
+            submissions = submissionRepository.findByUserIdAndProblemIdOrderByCreatedAtDesc(userId, problem.getId());
+
+        } else {
+            submissions = submissionRepository.findByUserIdOrderByCreatedAtDesc(userId);
+        }
+        return submissions.stream().map(this::toDetailResponse).toList();
     }
 
 }

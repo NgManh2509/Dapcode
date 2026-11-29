@@ -9,6 +9,7 @@ import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 import org.springframework.web.servlet.mvc.method.annotation.SseEmitter;
+import org.springframework.web.bind.annotation.RequestParam;
 
 import com.dapcode.backend_core.common.ApiResponse;
 import com.dapcode.backend_core.dto.submission.SubmissionDetailResponse;
@@ -62,4 +63,14 @@ public class SubmissionController {
         return ApiResponse.success(submissionService.getSolvedProblemSlugs(currUser.getId()));
     }
 
+    @GetMapping("/history")
+    public ApiResponse<List<SubmissionDetailResponse>> getSubmissionHistory(
+            @AuthenticationPrincipal Users currUser,
+            @RequestParam(required = false) String problemSlug) {
+        if (currUser == null) {
+            return ApiResponse.success(List.of());
+        }
+        return ApiResponse.success(
+                submissionService.getSubmissionHistory(currUser.getId(), problemSlug));
+    }
 }

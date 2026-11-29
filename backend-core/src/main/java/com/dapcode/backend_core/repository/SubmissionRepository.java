@@ -31,4 +31,5 @@ public interface SubmissionRepository extends JpaRepository<Submission, UUID> {
     boolean existsByUserIdAndProblemIdAndStatus(UUID userId, UUID problemId, String status);
 
     Optional<Submission> findFirstByUserIdAndStatusOrderByCreatedAtDesc(UUID userId, String status);
+
 }
