@@ -1,44 +1,44 @@
-# Graph Report - Dapcode  (2026-11-27)
+# Graph Report - Dapcode  (2026-11-29)
 
 ## Corpus Check
-- 368 files · ~605,376 words
+- 369 files · ~606,292 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 13 file(s) not represented in the graph (top: (none) 6, .example 2, .css 2)
 
 ## Summary
-- 2333 nodes · 4450 edges · 270 communities (206 shown, 64 thin omitted)
-- Extraction: 97% EXTRACTED · 3% INFERRED · 0% AMBIGUOUS · INFERRED: 130 edges (avg confidence: 0.81)
+- 2343 nodes · 4485 edges · 277 communities (211 shown, 66 thin omitted)
+- Extraction: 97% EXTRACTED · 3% INFERRED · 0% AMBIGUOUS · INFERRED: 133 edges (avg confidence: 0.81)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `37c66829`
+- Built from commit: `f11cdb3a`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
 ## Community Hubs (Navigation)
 - lombok.AllArgsConstructor
 - admin.js
-- ApiResponse
+- lombok.RequiredArgsConstructor
 - AdminProblemsPage.jsx
 - SecurityConfig.java
 - NeetCode-150
 - 🚀 Hướng Dẫn Cài Đặt & Khởi Chạy LiệtCode (How To Run)
 - ♿ LiệtCode (LietCode)
 - mvnw
-- JwtTokenProvider
+- JwtTokenProvider.java
 - com.dapcode:backend-core
 - ♿ LiệtCode (LietCode)
 - org.junit.jupiter.api.Test
 - 🐳 Judge0 Code Execution Sandbox
 - rules/graphify.md
 - workflows/graphify.md
-- Submission
+- ApiResponse
 - Hướng Dẫn Khởi Động & Chạy Spring Boot (backend-core)
 - Hướng Dẫn Seeding Dữ Liệu Lý Thuyết (Theory) - Dapcode
-- Problem.java
+- TestCase
 - SubmissionOutputValidator
 - springsecurity
-- ProblemServiceImpl.java
+- Problem
 - seed_problems.py
 - get_neetcode_collection
 - seed_theory.py
@@ -211,7 +211,7 @@
 - CORE DIRECTIVE: PREMIUM MOBILE APP IMAGE DIRECTION
 - JwtAuthenticationFilter.java
 - High-Agency Frontend Skill
-- SubmissionStreamManager.java
+- UserRepository
 - Appendix B - Canonical Sources (read these before reinventing)
 - Design Audit
 - Analysis & Synthesis Instructions
@@ -221,7 +221,7 @@
 - SKILL: Industrial Brutalism & Tactical Telemetry UI
 - CodeHarnessServiceImpl
 - Design System: Taste Standard
-- AdminLayout.jsx
+- App.jsx
 - 2. THE COMBINATORIAL VARIATION ENGINE
 - 4. DESIGN ENGINEERING DIRECTIVES (Bias Correction)
 - LLM_service.py
@@ -240,7 +240,7 @@
 - 12. THE COMBINATORIAL VARIATION ENGINE
 - 8. ANTI-AI-SLOP RULES
 - parser.py
-- UserRepository
+- AuthServiceImpl.java
 - 11. REDESIGN PROTOCOL
 - 3. DEFAULT ARCHITECTURE & CONVENTIONS
 - 6. PERFORMANCE & ACCESSIBILITY GUARDRAILS
@@ -248,7 +248,7 @@
 - 33. CATEGORY-SPECIFIC BIAS
 - 13. COLOR & MATERIAL RULES
 - 4. HERO MINIMALISM RULES
-- 5.2. Phân hệ Quản trị viên (Admin Portal)
+- Users
 - APPENDICES - Real Source-Backed Reference Material
 - 29. ANTI-AI-SLOP RULES
 - 5. IMAGE COUNT & PAGE SLICING
@@ -268,61 +268,68 @@
 - mockProblems.js
 - 7. Xử Lý Lỗi Thường Gặp (Troubleshooting)
 - autowired
-- App.jsx
+- Judge0Response
+- AdminDashboardPage.jsx
 - ErrorCode
-- AppException
+- TestCaseResponse
 - SubmissionServiceImpl
+- AdminUserResponse
 - org.springframework.context.annotation.Bean
 - BackendCoreApplication.java
-- ProblemServiceImpl
-- TheoryDetailPage.jsx
+- AppException
+- .prepareSourceCode
+- lucide-react
 - lombok.extern.slf4j.Slf4j
 - re
 - BatchExecutionTest.java
 - OpenApiConfig.java
+- SubmissionHistoryPanel.jsx
 - pattern
 - requiredargsconstructor
+- 4. Các Bước Khởi Chạy Từng Dịch Vụ
+- AiServiceClient
+- AdminDashboardService
 
 ## God Nodes (most connected - your core abstractions)
-1. `ApiResponse` - 55 edges
-2. `Users` - 53 edges
+1. `ApiResponse` - 56 edges
+2. `Users` - 54 edges
 3. `CORE DIRECTIVE: IMAGE-FIRST WEBSITE DESIGN TO CODE` - 39 edges
 4. `CORE DIRECTIVE: PREMIUM MOBILE APP IMAGE DIRECTION` - 39 edges
 5. `AppException` - 36 edges
 6. `CodeHarnessServiceImpl` - 35 edges
 7. `UserRepository` - 34 edges
-8. `react` - 31 edges
-9. `SubmissionServiceImpl` - 30 edges
+8. `react` - 32 edges
+9. `SubmissionServiceImpl` - 32 edges
 10. `Theories` - 29 edges
 
 ## Surprising Connections (you probably didn't know these)
 - `5.2. Phân hệ Quản trị viên (Admin Portal)` --references--> `AdminRoute()`  [INFERRED]
   HOW_TO_RUN.md → DapcodeFrontend/src/components/AdminRoute.jsx
+- `BatchResponse` --references--> `Judge0Response`  [EXTRACTED]
+  backend-core/src/main/java/com/dapcode/backend_core/judge0/Judge0ClientImpl.java → backend-core/src/main/java/com/dapcode/backend_core/judge0/Judge0Response.java
 - `get_hint()` --uses--> `HintRequest`  [INFERRED]
   AI-service/app/api/v1/endpoints/hint.py → AI-service/app/schema/tutor.py
 - `generate_hint()` --calls--> `build_user_prompt()`  [EXTRACTED]
   AI-service/app/service/LLM_service.py → AI-service/app/core/prompt.py
 - `ingest_data()` --calls--> `load_all_neetcode_problems()`  [EXTRACTED]
   AI-service/app/rag/ingest.py → AI-service/app/rag/parser.py
-- `generate_hint()` --calls--> `get_problem_by_slug()`  [EXTRACTED]
-  AI-service/app/service/LLM_service.py → AI-service/app/rag/retriever.py
 
 ## Import Cycles
 - None detected.
 
-## Communities (270 total, 64 thin omitted)
+## Communities (277 total, 66 thin omitted)
 
 ### Community 0 - "lombok.AllArgsConstructor"
-Cohesion: 0.14
-Nodes (28): accesslevel, AiHintRequest, AiHintResponse, Override, AdminDashboardStatsResponse, BatchCreateTestCaseRequest, CreateTheoryRequest, DailySubmissionCount (+20 more)
+Cohesion: 0.12
+Nodes (32): accesslevel, AiHintRequest, AiHintResponse, AdminDashboardStatsResponse, CreateProblemRequest, DailySubmissionCount, RecentSubmissionDto, AdminLoginRequest (+24 more)
 
 ### Community 1 - "admin.js"
-Cohesion: 0.18
-Nodes (25): adminGetProblems(), adminGetTheories(), adminGetUsers(), createProblem(), createTestCase(), createTestCasesBatch(), createTheory(), deleteProblem() (+17 more)
+Cohesion: 0.17
+Nodes (26): adminGetProblems(), adminGetTheories(), adminGetUsers(), createProblem(), createTestCase(), createTestCasesBatch(), createTheory(), deleteProblem() (+18 more)
 
-### Community 2 - "ApiResponse"
-Cohesion: 0.06
-Nodes (41): authenticationprincipal, AiServiceClient, ApiResponse, AdminDashboardController, AdminProblemController, AdminTestCaseController, AdminTheoryController, AdminUserController (+33 more)
+### Community 2 - "lombok.RequiredArgsConstructor"
+Cohesion: 0.15
+Nodes (24): authenticationprincipal, AdminDashboardController, AdminProblemController, AdminUserController, AiController, ProblemController, TheoryController, UserController (+16 more)
 
 ### Community 3 - "AdminProblemsPage.jsx"
 Cohesion: 0.18
@@ -337,8 +344,8 @@ Cohesion: 0.10
 Nodes (20): 10. Backtracking [Resources](https://github.com/dipjul/NeetCode-150/blob/main/10.%20Backtracking/), 11. Graphs [Resources](https://github.com/dipjul/NeetCode-150/blob/main/11.%20Graphs/), 12. Advanced Graphs [Resources](https://github.com/dipjul/NeetCode-150/blob/main/12.%20Advanced%20Graphs/), 13. 1-D Dynamic Programming [Resources](https://github.com/dipjul/NeetCode-150/blob/main/13.%201-D%20Dynamic%20Programming/), 14. 2-D Dynamic Programming [Resources](https://github.com/dipjul/NeetCode-150/blob/main/14.%202-D%20Dynamic%20Programming/), 15. Greedy [Resources](https://github.com/dipjul/NeetCode-150/blob/main/15.%20Greedy/), 16. Intervals [Resources](https://github.com/dipjul/NeetCode-150/blob/main/16.%20Intervals/), 17. Math & Geometry [Resources](https://github.com/dipjul/NeetCode-150/blob/main/17.%20Math%20&%20Geometry/) (+12 more)
 
 ### Community 6 - "🚀 Hướng Dẫn Cài Đặt & Khởi Chạy LiệtCode (How To Run)"
-Cohesion: 0.15
-Nodes (13): 1. Yêu Cầu Môi Trường (Prerequisites), 2. Cấu Trúc Hệ Thống & Cổng Dịch Vụ, 3.1. Cấu hình Backend Core (`backend-core/.env`), 3.2. Cấu hình AI Service (`AI-service/.env`), 3. Thiết Lập Biến Môi Trường (.env), 4. Các Bước Khởi Chạy Từng Dịch Vụ, 6. Nạp & Cập Nhật Dữ Liệu (Seeding Data), Bước 1: Khởi động Hạ tầng Docker (PostgreSQL & Sandbox) (+5 more)
+Cohesion: 0.20
+Nodes (10): 1. Yêu Cầu Môi Trường (Prerequisites), 2. Cấu Trúc Hệ Thống & Cổng Dịch Vụ, 3.1. Cấu hình Backend Core (`backend-core/.env`), 3.2. Cấu hình AI Service (`AI-service/.env`), 3. Thiết Lập Biến Môi Trường (.env), 5.1. Phân hệ Học viên (Giao diện LeetCode Style), 5. Hướng Dẫn Truy Cập & Sử Dụng, 6. Nạp & Cập Nhật Dữ Liệu (Seeding Data) (+2 more)
 
 ### Community 7 - "♿ LiệtCode (LietCode)"
 Cohesion: 0.29
@@ -348,25 +355,25 @@ Nodes (7): 🏗️ Architecture, 📄 License, ♿ LiệtCode (LietCode), 🌟 O
 Cohesion: 0.38
 Nodes (8): mvnw script, clean(), die(), exec_maven(), hash_string(), set_java_home(), trim(), verbose()
 
-### Community 10 - "JwtTokenProvider"
+### Community 10 - "JwtTokenProvider.java"
 Cohesion: 0.26
-Nodes (6): Override, JwtAuthenticationFilter, JwtTokenProvider, JwtAndAuthSecurityTest, jakarta.servlet.http.HttpServletRequest, org.junit.jupiter.api.AfterEach
+Nodes (6): JwtTokenProvider, claims, date, javax.crypto.SecretKey, jwts, keys
 
 ### Community 12 - "♿ LiệtCode (LietCode)"
 Cohesion: 0.29
 Nodes (7): ⚡ Công Nghệ Sử Dụng, 📁 Cấu Trúc Thư Mục Dự Án, 📄 Giấy Phép (License), 🌟 Giới Thiệu, 🚀 Khởi Chạy Nhanh, 🏗️ Kiến Trúc Hệ Thống, ♿ LiệtCode (LietCode)
 
 ### Community 13 - "org.junit.jupiter.api.Test"
-Cohesion: 0.05
-Nodes (32): assertfalse, assertions, Judge0Client, Status, BatchExecutionProtocol, CaseOutcome, Override, SubmissionService (+24 more)
+Cohesion: 0.13
+Nodes (12): assertfalse, ProblemApiIntegrationTest, Judge0SubmissionRequestTest, CodeHarnessServiceImplTest, SubmissionOutputMatcherTest, jsonmapper, jsonpath, mockmvcbuilders (+4 more)
 
 ### Community 14 - "🐳 Judge0 Code Execution Sandbox"
 Cohesion: 0.40
 Nodes (4): ⏹ Dừng cụm Sandbox, 🐳 Judge0 Code Execution Sandbox, 🚀 Khởi động Sandbox, 🔍 Kiểm tra trạng thái
 
-### Community 17 - "Submission"
-Cohesion: 0.16
-Nodes (9): Submission, SubmissionRepository, AdminDashboardServiceImpl, Override, collectors, datetimeformatter, localdate, org.springframework.data.jpa.repository.EntityGraph (+1 more)
+### Community 17 - "ApiResponse"
+Cohesion: 0.11
+Nodes (9): ApiResponse, AdminTheoryController, SubmissionController, CreateTheoryRequest, UpdateTheoryRequest, TheoryDetailResponse, TheorySummaryResponse, TheoryService (+1 more)
 
 ### Community 18 - "Hướng Dẫn Khởi Động & Chạy Spring Boot (backend-core)"
 Cohesion: 0.15
@@ -376,13 +383,17 @@ Nodes (12): 1. Yêu cầu môi trường, 2. Bước 1: Khởi động Cơ sở 
 Cohesion: 0.18
 Nodes (11): 1. Chuẩn bị môi trường, 2. Các lệnh chạy chính, 3. Bảng tham số (CLI Arguments), 4. Các file được tạo ra sau khi chạy, 5. Khắc phục sự cố thường gặp, 6. Nạp dữ liệu vào Java Spring Boot qua Flyway, 🔹 Cách 1: Chạy thử nghiệm 1–2 bài trước (Khuyên dùng), 🔹 Cách 2: Chạy toàn bộ danh sách (+3 more)
 
-### Community 20 - "Problem.java"
-Cohesion: 0.27
-Nodes (16): CreateProblemRequest, column, creationtimestamp, fetchtype, generatedvalue, generationtype, id, instant (+8 more)
+### Community 20 - "TestCase"
+Cohesion: 0.34
+Nodes (15): TestCase, column, creationtimestamp, fetchtype, generatedvalue, generationtype, id, instant (+7 more)
 
-### Community 23 - "ProblemServiceImpl.java"
-Cohesion: 0.23
-Nodes (8): Problem, TestCase, ProblemRepository, TestCaseRepository, org.springframework.data.domain.Page, org.springframework.data.jpa.repository.JpaRepository, page, typereference
+### Community 21 - "SubmissionOutputValidator"
+Cohesion: 0.12
+Nodes (14): arraylist, arrays, SimpleTreeNode, SubmissionOutputValidator, collections, hashmap, hashset, java.util.regex.Pattern (+6 more)
+
+### Community 23 - "Problem"
+Cohesion: 0.22
+Nodes (9): Problem, ProblemRepository, lockmodetype, optional, org.springframework.data.domain.Page, org.springframework.data.jpa.repository.JpaRepository, org.springframework.data.jpa.repository.Lock, org.springframework.data.jpa.repository.Query (+1 more)
 
 ### Community 24 - "seed_problems.py"
 Cohesion: 0.21
@@ -401,8 +412,8 @@ Cohesion: 0.25
 Nodes (7): [139. Word Break](https://leetcode.com/problems/word-break/), Approach, Bottom up, Cache, Complexity Analysis, Decision tree of Backtracking, Solution
 
 ### Community 28 - "Theories"
-Cohesion: 0.15
-Nodes (9): Theories, TheoryRepository, Override, TheoryServiceImpl, lockmodetype, optional, org.springframework.data.jpa.repository.Lock, org.springframework.data.jpa.repository.Query (+1 more)
+Cohesion: 0.23
+Nodes (4): Theories, TheoryRepository, Override, TheoryServiceImpl
 
 ### Community 29 - "[42. Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/)"
 Cohesion: 0.29
@@ -861,16 +872,16 @@ Cohesion: 0.06
 Nodes (34): 10. DEVICE MOCKUP FRAME RULE, 11. ONBOARDING FLOW RULE, 12. FIRST SCREEN CLEANLINESS RULE, 13. SAFE AREA AND SYSTEM REGION RULE, 14. NAVIGATION RULE, 15. CLEAN LAYOUT RULE, 16. CREATIVE IMAGE DIRECTION RULE, 17. BACKGROUND TEXTURE AND SURFACE RULE (+26 more)
 
 ### Community 195 - "JwtAuthenticationFilter.java"
-Cohesion: 0.13
-Nodes (16): Override, OAuth2AuthenticationSuccessHandler, ioexception, jakarta.servlet.FilterChain, jakarta.servlet.http.HttpServletResponse, oauth2user, org.springframework.security.core.Authentication, org.springframework.security.web.authentication.SimpleUrlAuthenticationSuccessHandler (+8 more)
+Cohesion: 0.16
+Nodes (14): Override, JwtAuthenticationFilter, Override, jakarta.servlet.FilterChain, jakarta.servlet.http.HttpServletRequest, jakarta.servlet.http.HttpServletResponse, org.springframework.security.core.Authentication, org.springframework.web.filter.OncePerRequestFilter (+6 more)
 
 ### Community 196 - "High-Agency Frontend Skill"
 Cohesion: 0.06
 Nodes (30): 10. FINAL PRE-FLIGHT CHECK, 1. ACTIVE BASELINE CONFIGURATION, 2. DEFAULT ARCHITECTURE & CONVENTIONS, 3. DESIGN ENGINEERING DIRECTIVES (Bias Correction), 4. CREATIVE PROACTIVITY (Anti-Slop Implementation), 5. PERFORMANCE GUARDRAILS, 6. TECHNICAL REFERENCE (Dial Definitions), 7. AI TELLS (Forbidden Patterns) (+22 more)
 
-### Community 197 - "SubmissionStreamManager.java"
-Cohesion: 0.15
-Nodes (13): arraylist, arrays, concurrenthashmap, copyonwritearraylist, hashmap, hashset, java.util.regex.Pattern, linkedhashmap (+5 more)
+### Community 197 - "UserRepository"
+Cohesion: 0.12
+Nodes (11): assertions, UserRepository, AuthServiceImpl, JwtAndAuthSecurityTest, mockfilterchain, mockhttpservletrequest, mockhttpservletresponse, mockito (+3 more)
 
 ### Community 198 - "Appendix B - Canonical Sources (read these before reinventing)"
 Cohesion: 0.13
@@ -889,8 +900,8 @@ Cohesion: 0.11
 Nodes (17): 1. Meta Information & Core Directive, 2. THE "ABSOLUTE ZERO" DIRECTIVE (STRICT ANTI-PATTERNS), 3. THE CREATIVE VARIANCE ENGINE, 4. HAPTIC MICRO-AESTHETICS (COMPONENT MASTERY), 5. MOTION CHOREOGRAPHY (FLUID DYNAMICS), 6. PERFORMANCE GUARDRAILS, 7. EXECUTION PROTOCOL, 8. PRE-OUTPUT CHECKLIST (+9 more)
 
 ### Community 202 - "WorkspacePage.jsx"
-Cohesion: 0.11
-Nodes (31): getCurrentUser(), loginAdmin(), loginWithGoogle(), api, getProblemBySlug(), getProblems(), problemDetailCache, getSolvedSlugs() (+23 more)
+Cohesion: 0.15
+Nodes (18): getProblemBySlug(), getProblems(), problemDetailCache, getSolvedSlugs(), getSubmissionHistory(), submitCode(), subscribeSubmissionStream(), ConsoleDrawer() (+10 more)
 
 ### Community 203 - "CORE DIRECTIVE: AWWWARDS-LEVEL IMAGE ART DIRECTION"
 Cohesion: 0.12
@@ -908,9 +919,9 @@ Nodes (4): CodeHarnessServiceImpl, ParsedMethod, ParsedParam, SanitizedJava
 Cohesion: 0.13
 Nodes (14): 1. Visual Theme & Atmosphere, 2. Color Palette & Roles, 3. Typography Rules, 4. Component Stylings, 5. Hero Section, 6. Layout Principles, 7. Responsive Rules, 8. Motion & Interaction (Code-Phase Intent) (+6 more)
 
-### Community 207 - "AdminLayout.jsx"
-Cohesion: 0.18
-Nodes (12): AdminLayout, ToastProvider(), CodeEditor(), SUPPORTED_LANGUAGES, RoadmapGraph(), ThemeContext, ThemeProvider(), useTheme() (+4 more)
+### Community 207 - "App.jsx"
+Cohesion: 0.10
+Nodes (24): AdminLayout, AdminProblemsPage, AdminTestCasesPage, AdminTheoriesPage, AdminUsersPage, App(), TheoriesPage, TheoryDetailPage (+16 more)
 
 ### Community 208 - "2. THE COMBINATORIAL VARIATION ENGINE"
 Cohesion: 0.14
@@ -952,10 +963,6 @@ Nodes (5): GlobalExceptionHandler, org.springframework.http.ResponseEntity, org.
 Cohesion: 0.29
 Nodes (7): 1. 🧠 Socratic AI Tutor (RAG + Groq), 2. ⚡ LeetCode-Grade Coding Workspace, 3. 🛡️ Isolated Sandboxed Execution (Judge0 CE), 4. 🗺️ LiệtCode 150/250 Interactive Roadmap, 5. 📚 Comprehensive DSA Theory Hub, 6. 🔐 Auth, Daily Streak & Account Governance, ✨ Key Features
 
-### Community 218 - "SubmissionStreamManager"
-Cohesion: 0.26
-Nodes (3): Override, SubmissionStreamManager, org.springframework.web.servlet.mvc.method.annotation.SseEmitter
-
 ### Community 219 - "✨ Các Tính Năng Nổi Bật"
 Cohesion: 0.29
 Nodes (7): 1. 🧠 Gia Sư AI Socratic (RAG + Groq), 2. ⚡ Không Gian Lập Trình Chuẩn LeetCode, 3. 🛡️ Môi Trường Chấm Code Cô Lập (Judge0 Sandbox), 4. 🗺️ Lộ Trình Học Thuật Toán LiệtCode 150/250 (DAG Visual Tree), 5. 📚 Thư Viện Lý Thuyết Thuật Toán Toàn Diện, 6. 🔐 Bảo Mật, Chuỗi Ngày Học (Daily Streak) & Quản Trị Hệ Thống, ✨ Các Tính Năng Nổi Bật
@@ -984,9 +991,9 @@ Nodes (8): 8. ANTI-AI-SLOP RULES, Carousel / marquee slop (layout), Content slop
 Cohesion: 0.29
 Nodes (10): clean_category_name(), extract_title_and_slug(), generate_slug(), load_all_neetcode_problems(), parse_markdown_file(), Any, split_statement_and_solution(), os (+2 more)
 
-### Community 226 - "UserRepository"
+### Community 226 - "AuthServiceImpl.java"
 Cohesion: 0.17
-Nodes (9): UserRepository, AuthServiceImpl, Override, collections, com.google.api.client.googleapis.auth.oauth2.GoogleIdToken, googleidtokenverifier, gsonfactory, nethttptransport (+1 more)
+Nodes (10): AdminDashboardServiceImpl, collectors, com.google.api.client.googleapis.auth.oauth2.GoogleIdToken, datetimeformatter, googleidtokenverifier, gsonfactory, localdate, nethttptransport (+2 more)
 
 ### Community 227 - "11. REDESIGN PROTOCOL"
 Cohesion: 0.29
@@ -1016,9 +1023,9 @@ Nodes (7): 13. COLOR & MATERIAL RULES, Background Confidence Rule, Background-im
 Cohesion: 0.29
 Nodes (7): 4. HERO MINIMALISM RULES, Absolute Hero Rules, Graphic Restraint, Headline Rule, Hero Composition Bias, Pre-output check, Typography Execution
 
-### Community 234 - "5.2. Phân hệ Quản trị viên (Admin Portal)"
-Cohesion: 0.40
-Nodes (5): 5.1. Phân hệ Học viên (Giao diện LeetCode Style), 5.2. Phân hệ Quản trị viên (Admin Portal), 5. Hướng Dẫn Truy Cập & Sử Dụng, 📌 Các màn hình chức năng Admin:, 🔑 Cách đăng nhập quyền Admin:
+### Community 234 - "Users"
+Cohesion: 0.17
+Nodes (10): assertequals, assertnotnull, asserttrue, Users, SubmissionService, BackendCoreApplicationTests, SubmissionHarnessIntegrationTest, SubmissionEvaluationIntegrationTest (+2 more)
 
 ### Community 235 - "APPENDICES - Real Source-Backed Reference Material"
 Cohesion: 0.29
@@ -1081,80 +1088,100 @@ Cohesion: 0.50
 Nodes (4): 20. EXAMPLE INTERPRETATIONS, Example 1, Example 2, Example 3
 
 ### Community 251 - "AuthResponse"
-Cohesion: 0.53
-Nodes (3): AuthResponse, LoginGoogleRequest, AuthService
+Cohesion: 0.33
+Nodes (6): AuthController, AuthResponse, LoginGoogleRequest, AuthService, Override, org.springframework.web.bind.annotation.PostMapping
 
 ### Community 253 - "7. Xử Lý Lỗi Thường Gặp (Troubleshooting)"
 Cohesion: 0.40
 Nodes (5): 7. Xử Lý Lỗi Thường Gặp (Troubleshooting), ❓ Lỗi 1: Cổng 5432 đã bị chiếm dụng (PostgreSQL Conflict), ❓ Lỗi 2: Judge0 Sandbox Container báo lỗi hoặc không khởi động, ❓ Lỗi 3: Backend không kết nối được tới AI Service, ❓ Lỗi 4: Không vào được trang Admin (`/admin` bị chuyển hướng về `/roadmap`)
 
-### Community 257 - "App.jsx"
-Cohesion: 0.12
-Nodes (15): getDashboardStats(), AdminDashboardPage, AdminProblemsPage, AdminTestCasesPage, AdminTheoriesPage, AdminUsersPage, App(), WorkspacePage (+7 more)
+### Community 256 - "Judge0Response"
+Cohesion: 0.21
+Nodes (5): Judge0Client, Judge0Response, Status, Judge0ClientIntegrationTest, SubmissionConcurrencyIntegrationTest
+
+### Community 257 - "AdminDashboardPage.jsx"
+Cohesion: 0.32
+Nodes (5): AdminDashboardPage, AdminDashboardPage(), LANGS, statusTone(), timeAgo()
 
 ### Community 258 - "ErrorCode"
-Cohesion: 0.15
+Cohesion: 0.13
 Nodes (13): ErrorCode, INVALID_CREDENTIALS, INVALID_REQUEST, PROBLEM_NOT_FOUND, SUBMISSION_NOT_FOUND, TEST_CASE_NOT_FOUND, THEORY_NOT_FOUND, UNAUTHENTICATED (+5 more)
 
-### Community 259 - "AppException"
-Cohesion: 0.35
-Nodes (5): TestCaseResponse, AppException, Override, TestCaseServiceImpl, org.springframework.transaction.annotation.Transactional
+### Community 259 - "TestCaseResponse"
+Cohesion: 0.29
+Nodes (6): AdminTestCaseController, BatchCreateTestCaseRequest, TestCaseRequest, TestCaseResponse, TestCaseService, org.springframework.web.bind.annotation.PutMapping
 
 ### Community 260 - "SubmissionServiceImpl"
-Cohesion: 0.15
-Nodes (8): BatchResponse, Judge0Response, CodeHarnessService, EvaluationSummary, FinalizationResult, SubmissionServiceImpl, SubmissionSetup, org.springframework.transaction.support.TransactionTemplate
+Cohesion: 0.10
+Nodes (11): Submission, SubmissionRepository, Override, CodeHarnessService, EvaluationSummary, FinalizationResult, Override, SubmissionServiceImpl (+3 more)
+
+### Community 261 - "AdminUserResponse"
+Cohesion: 0.27
+Nodes (5): AdminUserResponse, UpdateUserRoleRequest, UpdateUserStatusRequest, AdminUserServiceImpl, Override
 
 ### Community 262 - "org.springframework.context.annotation.Bean"
-Cohesion: 0.16
-Nodes (14): AiConfig, CorsConfig, JacksonConfig, Judge0Config, com.fasterxml.jackson.databind.ObjectMapper, corsconfiguration, duration, org.springframework.context.annotation.Bean (+6 more)
+Cohesion: 0.17
+Nodes (15): AiConfig, CorsConfig, JacksonConfig, Judge0Config, com.fasterxml.jackson.databind.ObjectMapper, corsconfiguration, duration, org.springframework.context.annotation.Bean (+7 more)
 
 ### Community 263 - "BackendCoreApplication.java"
 Cohesion: 0.25
 Nodes (7): BackendCoreApplication, concurrentmapcachemanager, dotenv, org.springframework.boot.autoconfigure.SpringBootApplication, org.springframework.cache.annotation.EnableCaching, org.springframework.cache.CacheManager, springapplication
 
-### Community 264 - "ProblemServiceImpl"
-Cohesion: 0.35
-Nodes (4): Override, ProblemServiceImpl, org.springframework.cache.annotation.Cacheable, org.springframework.cache.annotation.CacheEvict
-
-### Community 266 - "TheoryDetailPage.jsx"
+### Community 264 - "AppException"
 Cohesion: 0.17
-Nodes (12): getAiHint(), getTheories(), getTheoryBySlug(), getTheoryCategories(), theoryDetailCache, TheoriesPage, TheoryDetailPage, AiTutorDrawer() (+4 more)
+Nodes (11): AppException, TestCaseRepository, Override, ProblemServiceImpl, Override, TestCaseServiceImpl, org.springframework.cache.annotation.Cacheable, org.springframework.cache.annotation.CacheEvict (+3 more)
+
+### Community 265 - ".prepareSourceCode"
+Cohesion: 0.29
+Nodes (4): BatchExecutionProtocol, CaseOutcome, Override, BatchExecutionTest
+
+### Community 266 - "lucide-react"
+Cohesion: 0.11
+Nodes (26): getAiHint(), getCurrentUser(), loginAdmin(), loginWithGoogle(), api, getTheories(), getTheoryBySlug(), getTheoryCategories() (+18 more)
 
 ### Community 267 - "lombok.extern.slf4j.Slf4j"
-Cohesion: 0.18
-Nodes (13): AiServiceClientImpl, Override, Judge0ClientImpl, claims, date, javax.crypto.SecretKey, jwts, keys (+5 more)
+Cohesion: 0.17
+Nodes (13): AiServiceClientImpl, Override, OAuth2AuthenticationSuccessHandler, BatchResponse, Override, Judge0ClientImpl, lombok.extern.slf4j.Slf4j, mediatype (+5 more)
 
 ### Community 268 - "re"
 Cohesion: 0.32
 Nodes (6): build_user_prompt(), _is_empty_or_starter(), _safe_user_text(), pydantic, re, typing
 
 ### Community 269 - "BatchExecutionTest.java"
-Cohesion: 0.10
-Nodes (33): any, anylist, argumentcaptor, assertequals, assertnotnull, asserttrue, SubmissionResponse, SubmitCodeRequest (+25 more)
+Cohesion: 0.12
+Nodes (22): any, anylist, argumentcaptor, base64, bytearrayoutputstream, countdownlatch, executors, executorservice (+14 more)
 
 ### Community 270 - "OpenApiConfig.java"
 Cohesion: 0.29
 Nodes (6): OpenApiConfig, components, info, io.swagger.v3.oas.models.OpenAPI, securityrequirement, securityscheme
 
+### Community 271 - "SubmissionHistoryPanel.jsx"
+Cohesion: 0.50
+Nodes (4): formatDateTime(), LANGUAGE_LABELS, STATUS_META, SubmissionHistoryPanel()
+
+### Community 274 - "4. Các Bước Khởi Chạy Từng Dịch Vụ"
+Cohesion: 0.40
+Nodes (5): 4. Các Bước Khởi Chạy Từng Dịch Vụ, Bước 1: Khởi động Hạ tầng Docker (PostgreSQL & Sandbox), Bước 2: Khởi động Backend Core (Spring Boot 4), Bước 3: Khởi động AI Socratic Tutor Service (FastAPI), Bước 4: Khởi động Frontend Client (React 19 + Vite)
+
 ## Knowledge Gaps
-- **966 isolated node(s):** `name`, `private`, `version`, `type`, `dev` (+961 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 1247 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **64 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **968 isolated node(s):** `name`, `private`, `version`, `type`, `dev` (+963 more)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 1249 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **66 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `Users` connect `ApiResponse` to `lombok.AllArgsConstructor`, `UserRepository`, `JwtAuthenticationFilter.java`, `SubmissionServiceImpl`, `JwtTokenProvider`, `lombok.extern.slf4j.Slf4j`, `org.junit.jupiter.api.Test`, `BatchExecutionTest.java`, `Submission`, `Problem.java`, `SubmissionStreamManager`, `Theories`?**
-  _High betweenness centrality (0.009) - this node is a cross-community bridge._
-- **Why does `ApiResponse` connect `ApiResponse` to `lombok.AllArgsConstructor`, `BatchExecutionTest.java`, `GlobalExceptionHandler.java`?**
+- **Why does `ApiResponse` connect `ApiResponse` to `lombok.AllArgsConstructor`, `lombok.RequiredArgsConstructor`, `TestCaseResponse`, `AdminUserResponse`, `GlobalExceptionHandler.java`, `AuthResponse`?**
   _High betweenness centrality (0.007) - this node is a cross-community bridge._
-- **Why does `SubmissionServiceImpl` connect `SubmissionServiceImpl` to `UserRepository`, `lombok.extern.slf4j.Slf4j`, `org.junit.jupiter.api.Test`, `BatchExecutionTest.java`, `Submission`, `ProblemServiceImpl.java`, `SubmissionStreamManager`?**
+- **Why does `Users` connect `Users` to `lombok.AllArgsConstructor`, `lombok.RequiredArgsConstructor`, `AuthServiceImpl.java`, `SubmissionServiceImpl`, `AdminUserResponse`, `UserRepository`, `AppException`, `JwtTokenProvider.java`, `lombok.extern.slf4j.Slf4j`, `org.junit.jupiter.api.Test`, `BatchExecutionTest.java`, `ApiResponse`, `TestCase`, `Problem`, `SubmissionStreamManager`?**
+  _High betweenness centrality (0.007) - this node is a cross-community bridge._
+- **Why does `UserRepository` connect `UserRepository` to `lombok.AllArgsConstructor`, `Judge0Response`, `AuthServiceImpl.java`, `JwtAuthenticationFilter.java`, `SubmissionServiceImpl`, `AdminUserResponse`, `AppException`, `Users`, `lombok.extern.slf4j.Slf4j`, `org.junit.jupiter.api.Test`, `BatchExecutionTest.java`, `Problem`?**
   _High betweenness centrality (0.006) - this node is a cross-community bridge._
 - **What connects `name`, `private`, `version` to the rest of the system?**
-  _966 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _968 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `lombok.AllArgsConstructor` be split into smaller, more focused modules?**
-  _Cohesion score 0.14155844155844155 - nodes in this community are weakly interconnected._
-- **Should `ApiResponse` be split into smaller, more focused modules?**
-  _Cohesion score 0.05904304944688791 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.11633011413520632 - nodes in this community are weakly interconnected._
+- **Should `lombok.RequiredArgsConstructor` be split into smaller, more focused modules?**
+  _Cohesion score 0.1498612395929695 - nodes in this community are weakly interconnected._
 - **Should `NeetCode-150` be split into smaller, more focused modules?**
   _Cohesion score 0.09523809523809523 - nodes in this community are weakly interconnected._
