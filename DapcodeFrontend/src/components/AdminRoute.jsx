@@ -18,10 +18,10 @@ import { getCurrentUser, loginAdmin } from '../api/auth';
 import DapcodeLogo from './DapcodeLogo';
 
 export default function AdminRoute({ children }) {
-  const [state, setState] = useState('checking'); // 'checking' | 'ok' | 'denied'
+  const [state, setState] = useState('checking');
   const [currentUser, setCurrentUser] = useState(null);
-  const [username, setUsername] = useState('admin');
-  const [password, setPassword] = useState('admin123');
+  const [username, setUsername] = useState('');
+  const [password, setPassword] = useState('');
   const [showPassword, setShowPassword] = useState(false);
   const [isLoading, setIsLoading] = useState(false);
   const [errorMessage, setErrorMessage] = useState('');
@@ -55,8 +55,13 @@ export default function AdminRoute({ children }) {
           setState('denied');
         }
       })
-      .catch(() => {
-        if (localUser?.role === 'ROLE_ADMIN') {
+      .catch((err) => {
+        if (
+          import.meta.env.DEV &&
+          !err?.response &&
+          localUser?.role === 'ROLE_ADMIN' &&
+          token === 'demo_admin_jwt_token'
+        ) {
           setState('ok');
         } else {
           setState('denied');
@@ -86,7 +91,6 @@ export default function AdminRoute({ children }) {
         localStorage.setItem('dapcode_token', data.token);
         const userObj = data.user || {
           username: username.trim(),
-          email: 'admin@dapcode.io',
           role: 'ROLE_ADMIN',
         };
         localStorage.setItem('dapcode_user', JSON.stringify(userObj));
@@ -98,8 +102,8 @@ export default function AdminRoute({ children }) {
       throw new Error('Không nhận được token xác thực quản trị viên.');
     } catch (err) {
       console.error('Lỗi đăng nhập admin:', err);
-      // Fallback dev mock login if server returned error or backend offline
       if (
+        import.meta.env.DEV &&
         (username === 'admin' || username === 'dapcode_admin') &&
         (password === 'admin123' || password === 'admin')
       ) {
@@ -124,13 +128,14 @@ export default function AdminRoute({ children }) {
       const msg =
         err?.response?.data?.message ||
         err?.message ||
-        'Tài khoản hoặc mật khẩu không chính xác. Bạn có thể thử tài khoản mặc định: admin / admin123';
+        'Tài khoản hoặc mật khẩu quản trị không chính xác.';
       setErrorMessage(msg);
       setIsLoading(false);
     }
   };
 
   const handleFillDemo = () => {
+    if (!import.meta.env.DEV) return;
     setUsername('admin');
     setPassword('admin123');
     setErrorMessage('');
@@ -144,6 +149,7 @@ export default function AdminRoute({ children }) {
   };
 
   const handleAdminDemoLogin = () => {
+    if (!import.meta.env.DEV) return;
     setIsLoading(true);
     setErrorMessage('');
     const adminUser = {
@@ -265,7 +271,7 @@ export default function AdminRoute({ children }) {
                 type="text"
                 value={username}
                 onChange={(e) => setUsername(e.target.value)}
-                placeholder="admin hoặc admin@dapcode.io"
+                placeholder="Nhập tên đăng nhập hoặc email quản trị"
                 className="w-full rounded-xl border border-[#3E3E3E] bg-[#2A2A2A] py-2.5 pl-9 pr-3 text-xs text-white placeholder-neutral-500 focus:border-[#FFA116] focus:outline-none focus:ring-1 focus:ring-[#FFA116]"
               />
             </div>
@@ -276,14 +282,16 @@ export default function AdminRoute({ children }) {
               <label className="block text-xs font-medium text-neutral-300">
                 Mật khẩu
               </label>
-              <button
-                type="button"
-                onClick={handleFillDemo}
-                className="text-[11px] text-[#FFA116] hover:underline cursor-pointer flex items-center gap-1"
-              >
-                <Sparkles className="h-3 w-3" />
-                <span>Điền mẫu (admin / admin123)</span>
-              </button>
+              {import.meta.env.DEV && (
+                <button
+                  type="button"
+                  onClick={handleFillDemo}
+                  className="text-[11px] text-[#FFA116] hover:underline cursor-pointer flex items-center gap-1"
+                >
+                  <Sparkles className="h-3 w-3" />
+                  <span>Điền mẫu (admin / admin123)</span>
+                </button>
+              )}
             </div>
             <div className="relative">
               <div className="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-3 text-neutral-500">
@@ -358,15 +366,17 @@ export default function AdminRoute({ children }) {
             <span>Đăng nhập Google (Tài khoản đã phân quyền Admin)</span>
           </button>
 
-          <button
-            type="button"
-            disabled={isLoading}
-            onClick={handleAdminDemoLogin}
-            className="flex w-full items-center justify-center gap-2 rounded-xl border border-[#FFA116]/30 bg-[#FFA116]/10 hover:bg-[#FFA116]/20 py-2 px-4 text-xs font-medium text-[#FFA116] transition-colors cursor-pointer"
-          >
-            <ShieldCheck className="h-4 w-4" />
-            <span>Đăng nhập nhanh Admin (Dev Mock)</span>
-          </button>
+          {import.meta.env.DEV && (
+            <button
+              type="button"
+              disabled={isLoading}
+              onClick={handleAdminDemoLogin}
+              className="flex w-full items-center justify-center gap-2 rounded-xl border border-[#FFA116]/30 bg-[#FFA116]/10 hover:bg-[#FFA116]/20 py-2 px-4 text-xs font-medium text-[#FFA116] transition-colors cursor-pointer"
+            >
+              <ShieldCheck className="h-4 w-4" />
+              <span>Đăng nhập nhanh Admin (Dev Mock)</span>
+            </button>
+          )}
         </div>
 
         {/* Back to student page link */}

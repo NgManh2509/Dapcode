@@ -55,10 +55,14 @@ export default function AuthModal({ isOpen, onClose, onLoginSuccess, promptMessa
   };
 
   const handleAdminDemoLogin = async () => {
+    if (!import.meta.env.DEV) return;
     setIsLoading(true);
     setErrorMsg(null);
     try {
-      const res = await loginAdmin('admin@dapcode.io', 'admin123');
+      const res = await loginAdmin(
+        import.meta.env.VITE_DEV_ADMIN_EMAIL || 'admin@dapcode.io',
+        import.meta.env.VITE_DEV_ADMIN_PASSWORD || 'admin123'
+      );
       const data = res?.data || res;
       if (data && data.token) {
         localStorage.setItem('dapcode_token', data.token);
@@ -179,15 +183,17 @@ export default function AuthModal({ isOpen, onClose, onLoginSuccess, promptMessa
             <span>Đăng nhập nhanh (Guest / Demo)</span>
           </button>
 
-          <button
-            type="button"
-            disabled={isLoading}
-            onClick={handleAdminDemoLogin}
-            className="flex w-full items-center justify-center space-x-2 rounded-xl border border-[#FFA116]/40 bg-[#FFA116]/10 hover:bg-[#FFA116]/20 py-2.5 px-4 text-xs font-semibold text-[#FFA116] transition-colors cursor-pointer"
-          >
-            <ShieldCheck className="h-4 w-4 text-[#FFA116]" />
-            <span>Đăng nhập quyền Admin (Dev / Test)</span>
-          </button>
+          {import.meta.env.DEV && (
+            <button
+              type="button"
+              disabled={isLoading}
+              onClick={handleAdminDemoLogin}
+              className="flex w-full items-center justify-center space-x-2 rounded-xl border border-[#FFA116]/40 bg-[#FFA116]/10 hover:bg-[#FFA116]/20 py-2.5 px-4 text-xs font-semibold text-[#FFA116] transition-colors cursor-pointer"
+            >
+              <ShieldCheck className="h-4 w-4 text-[#FFA116]" />
+              <span>Đăng nhập quyền Admin (Dev / Test)</span>
+            </button>
+          )}
         </div>
 
         <div className="mt-5 flex items-center justify-center space-x-1.5 text-[11px] text-neutral-400 dark:text-neutral-500">
