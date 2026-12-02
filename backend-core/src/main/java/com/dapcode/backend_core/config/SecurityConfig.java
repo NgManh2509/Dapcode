@@ -13,6 +13,8 @@ import org.springframework.security.config.annotation.web.configurers.AbstractHt
 import org.springframework.security.config.http.SessionCreationPolicy;
 import org.springframework.security.web.SecurityFilterChain;
 import org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter;
+import org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder;
+import org.springframework.security.crypto.password.PasswordEncoder;
 
 import lombok.RequiredArgsConstructor;
 
@@ -44,7 +46,8 @@ public class SecurityConfig {
                                                                 "/swagger-ui.html")
                                                 .permitAll()
                                                 .requestMatchers("/oauth2/**", "/login/oauth2/**").permitAll()
-                                                .requestMatchers(HttpMethod.GET, "/api/v1/submissions/**").permitAll()
+                                                .requestMatchers(HttpMethod.GET, "/api/v1/submissions/**")
+                                                .authenticated()
                                                 .requestMatchers("/api/v1/users/me").authenticated()
                                                 .requestMatchers(HttpMethod.POST, "/api/v1/submissions/**")
                                                 .authenticated()
@@ -56,6 +59,10 @@ public class SecurityConfig {
                                                 .successHandler(oauth2AuthenticationSuccessHandler))
                                 .addFilterBefore(jwtAuthenticationFilter, UsernamePasswordAuthenticationFilter.class);
                 return http.build();
+        }
 
+        @Bean
+        public PasswordEncoder passwdEncoder() {
+                return new BCryptPasswordEncoder();
         }
 }

@@ -48,6 +48,11 @@ ai-service:
   base-url: ${AI_SERVICE_BASE_URL:http://localhost:8000}
   connection-timeout-ms: 5000
   read-timeout-ms: 45000
+  internal-api-key: ${AI_INTERNAL_API_KEY:dev-internal-ai-key}
+app:
+  admin:
+    dev-login-enabled: ${ADMIN_DEV_LOGIN_ENABLED:false}
+    dev-password: ${ADMIN_DEV_PASSWORD:}
 
 
 

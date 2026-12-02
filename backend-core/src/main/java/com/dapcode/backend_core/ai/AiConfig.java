@@ -19,6 +19,9 @@ public class AiConfig {
     @Value("${ai-service.read-timeout-ms:45000}")
     private int readTimeoutMs;
 
+    @Value("${ai-service.internal-api-key:}")
+    private String internalApiKey;
+
     @Bean
     public RestClient aiRestClient() {
         SimpleClientHttpRequestFactory factory = new SimpleClientHttpRequestFactory();
@@ -26,6 +29,10 @@ public class AiConfig {
         factory.setConnectTimeout(Duration.ofMillis(connectionTimeoutMs));
         factory.setReadTimeout(Duration.ofMillis(readTimeoutMs));
 
-        return RestClient.builder().baseUrl(baseUrl).requestFactory(factory).build();
+        RestClient.Builder builder = RestClient.builder().baseUrl(baseUrl).requestFactory(factory);
+        if (internalApiKey != null && !internalApiKey.isBlank()) {
+            builder.defaultHeader("X-Internal-Api-Key", internalApiKey);
+        }
+        return builder.build();
     }
 }

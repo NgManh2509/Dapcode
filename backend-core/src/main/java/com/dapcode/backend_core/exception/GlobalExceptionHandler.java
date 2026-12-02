@@ -8,6 +8,9 @@ import org.springframework.web.bind.annotation.RestControllerAdvice;
 import com.dapcode.backend_core.common.ApiResponse;
 import com.dapcode.backend_core.common.ErrorCode;
 
+import lombok.extern.slf4j.Slf4j;
+
+@Slf4j
 @RestControllerAdvice
 public class GlobalExceptionHandler {
 
@@ -40,6 +43,7 @@ public class GlobalExceptionHandler {
 
         @ExceptionHandler(value = Exception.class)
         public ResponseEntity<ApiResponse<Void>> handlingGenericException(Exception exception) {
+                log.error("Unhandled exception", exception);
                 return ResponseEntity
                                 .status(ErrorCode.UNCATEGORIZED_EXCEPTION.getHttpStatus())
                                 .body(ApiResponse.error(ErrorCode.UNCATEGORIZED_EXCEPTION));

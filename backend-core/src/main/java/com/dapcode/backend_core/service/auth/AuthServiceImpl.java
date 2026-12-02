@@ -18,6 +18,7 @@ import com.google.api.client.googleapis.auth.oauth2.GoogleIdToken;
 import com.google.api.client.googleapis.auth.oauth2.GoogleIdTokenVerifier;
 import com.google.api.client.http.javanet.NetHttpTransport;
 import com.google.api.client.json.gson.GsonFactory;
+import org.springframework.security.crypto.password.PasswordEncoder;
 
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
@@ -29,14 +30,38 @@ public class AuthServiceImpl implements AuthService {
     private final UserRepository userRepository;
     private final JwtTokenProvider jwtTokenProvider;
 
+    @Value("${app.admin.dev-login-enabled:false}")
+    private boolean devAdminEnabled;
+
+    @Value("${app.admin.dev-password:}")
+    private String devAdminPassword;
+
+    private volatile GoogleIdTokenVerifier googleIdTokenVerifier;
+
     @Value("${spring.security.oauth2.client.registration.google.client-id}")
     private String googleClientId;
 
+    private final PasswordEncoder passwordEncoder;
+
+    private GoogleIdTokenVerifier getGoogleIdTokenVerifier() {
+        GoogleIdTokenVerifier verifier = googleIdTokenVerifier;
+        if (verifier == null) {
+            synchronized (this) {
+                verifier = googleIdTokenVerifier;
+                if (verifier == null) {
+                    verifier = new GoogleIdTokenVerifier.Builder(new NetHttpTransport(),
+                            GsonFactory.getDefaultInstance()).setAudience(Collections.singletonList(googleClientId))
+                            .build();
+                    googleIdTokenVerifier = verifier;
+                }
+            }
+        }
+        return verifier;
+    }
+
     private GoogleIdToken verifyGoogleIdToken(String idTokenString) {
         try {
-            GoogleIdTokenVerifier verifier = new GoogleIdTokenVerifier.Builder(new NetHttpTransport(),
-                    new GsonFactory()).setAudience(Collections.singletonList(googleClientId)).build();
-            return verifier.verify(idTokenString);
+            return getGoogleIdTokenVerifier().verify(idTokenString);
         } catch (Exception e) {
             log.error("Lỗi khi verify Google ID Token: {}", e.getMessage());
             return null;
@@ -103,39 +128,40 @@ public class AuthServiceImpl implements AuthService {
         String input = req.getUsernameOrEmail() != null ? req.getUsernameOrEmail().trim() : "";
         String password = req.getPassword() != null ? req.getPassword().trim() : "";
 
-        boolean isDefaultAdmin = ("admin".equalsIgnoreCase(input)
-                || "admin@dapcode.io".equalsIgnoreCase(input)
-                || "dapcode_admin".equalsIgnoreCase(input))
-                && ("admin123".equals(password) || "admin".equals(password));
+        boolean isDefaultAdmin = devAdminEnabled
+                && devAdminPassword != null
+                && !devAdminPassword.isBlank()
+                && ("admin".equalsIgnoreCase(input)
+                        || "admin@dapcode.io".equalsIgnoreCase(input)
+                        || "dapcode_admin".equalsIgnoreCase(input))
+                && devAdminPassword.equals(password);
 
-        Users user = null;
+        Users user;
         if (isDefaultAdmin) {
             user = userRepository.findByEmail("admin@dapcode.io")
                     .orElseGet(() -> userRepository.findByUsername("dapcode_admin")
-                            .orElseGet(() -> {
-                                Users newAdmin = Users.builder()
-                                        .username("dapcode_admin")
-                                        .email("admin@dapcode.io")
-                                        .role("ROLE_ADMIN")
-                                        .avatarUrl("https://api.dicebear.com/7.x/bottts/svg?seed=dapcode_admin")
-                                        .xp(9999)
-                                        .streakCount(30)
-                                        .build();
-                                return userRepository.save(newAdmin);
-                            }));
+                            .orElseGet(() -> userRepository.save(Users.builder()
+                                    .username("dapcode_admin")
+                                    .email("admin@dapcode.io")
+                                    .passwordHash(passwordEncoder.encode(devAdminPassword))
+                                    .role("ROLE_ADMIN")
+                                    .avatarUrl("https://api.dicebear.com/7.x/bottts/svg?seed=dapcode_admin")
+                                    .xp(9999)
+                                    .streakCount(30)
+                                    .build())));
+            if (user.getPasswordHash() == null || !user.getPasswordHash().startsWith("$2")) {
+                user.setPasswordHash(passwordEncoder.encode(devAdminPassword));
+                user = userRepository.save(user);
+            }
         } else {
             user = userRepository.findByEmail(input)
                     .orElseGet(() -> userRepository.findByUsername(input).orElse(null));
 
-            if (user == null || !"ROLE_ADMIN".equalsIgnoreCase(user.getRole())) {
-                throw new AppException(ErrorCode.INVALID_CREDENTIALS);
-            }
-
-            if (user.getPasswordHash() != null && !user.getPasswordHash().isBlank()) {
-                if (!password.equals(user.getPasswordHash())) {
-                    throw new AppException(ErrorCode.INVALID_CREDENTIALS);
-                }
-            } else if (!"admin123".equals(password) && !"admin".equals(password)) {
+            if (user == null
+                    || !"ROLE_ADMIN".equalsIgnoreCase(user.getRole())
+                    || user.getPasswordHash() == null
+                    || user.getPasswordHash().isBlank()
+                    || !passwordEncoder.matches(password, user.getPasswordHash())) {
                 throw new AppException(ErrorCode.INVALID_CREDENTIALS);
             }
         }
