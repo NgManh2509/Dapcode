@@ -66,16 +66,17 @@ cp .env.example .env
 
 Nội dung file `backend-core/.env`:
 ```env
-# Chuỗi khóa bí mật JWT (Base64 tối thiểu 256-bit)
 JWT_SECRET=K7vQ8zP2mR4wX9yL1tN5bC0fG3jH6kE8sA1dF4gJ7hL=
-
-# Google OAuth2 Credentials (tùy chọn khi cần đăng nhập qua Google OAuth)
 GOOGLE_CLIENT_ID=dummy-google-client-id
 GOOGLE_CLIENT_SECRET=dummy-google-client-secret
-
-# Địa chỉ AI Service (nếu chạy khác cổng mặc định)
 AI_SERVICE_BASE_URL=http://localhost:8000
+AI_INTERNAL_API_KEY=dev-internal-ai-key
+ADMIN_DEV_LOGIN_ENABLED=false
+ADMIN_DEV_PASSWORD=
 ```
+
+> [!NOTE]
+> `backend-core` đọc trực tiếp từ **biến môi trường hệ thống** (hoặc giá trị mặc định trong `application.yaml`). `AI_INTERNAL_API_KEY` phải khớp với `INTERNAL_API_KEY` bên `AI-service`. Khi chạy local lần đầu cần bật đăng nhập nhanh Admin, set `ADMIN_DEV_LOGIN_ENABLED=true` và `ADMIN_DEV_PASSWORD=admin123` trên Terminal trước khi chạy Spring Boot.
 
 ### 3.2. Cấu hình AI Service (`AI-service/.env`)
 Tạo file `.env` bên trong thư mục `AI-service/` dựa trên file mẫu [`AI-service/.env.example`](AI-service/.env.example):
@@ -85,15 +86,16 @@ cd AI-service
 cp .env.example .env
 ```
 
-Nội dung file `AI-service/.env`:
+Nội dung file `AI-service/.env` *(lấy `GROQ_API_KEY` tại https://console.groq.com/keys)*:
 ```env
-# Lấy API Key miễn phí tại https://console.groq.com/keys
 GROQ_API_KEY=gsk_your_groq_api_key_here
 PORT=8000
 HOST=0.0.0.0
 APP_ENV=development
 EMBEDDING_MODEL=all-MiniLM-L6-v2
 CHROMA_PERSIST_DIR=./data/chroma_db
+INTERNAL_API_KEY=dev-internal-ai-key
+ALLOWED_ORIGINS=http://localhost:8080,http://localhost:5173
 ```
 
 ---
@@ -107,11 +109,9 @@ Khuyến nghị khởi chạy theo đúng thứ tự 4 bước dưới đây tr�
 Mở cửa sổ **Terminal 1**:
 
 ```bash
-# 1. Khởi động cơ sở dữ liệu chính PostgreSQL (dapcode_db)
 cd infra/database
 docker compose -f docker-compose.db.yml up -d
 
-# 2. Khởi động cụm Sandbox chấm bài Judge0 CE + Redis
 cd ../sandbox
 docker compose -f docker-compose.sandbox.yml up -d
 ```
@@ -139,18 +139,24 @@ Mở cửa sổ **Terminal 2**:
 
 ```bash
 cd backend-core
+```
 
-# Trên Windows (PowerShell / Command Prompt):
+Trên Windows (PowerShell):
+```powershell
 .\mvnw.cmd spring-boot:run
+```
 
-# Trên Linux / macOS:
+Trên Linux / macOS:
+```bash
 ./mvnw spring-boot:run
 ```
 
+*(Nếu cần mở đăng nhập nhanh Admin lần đầu để tự lưu hash BCrypt vào DB, chạy thêm `$env:ADMIN_DEV_LOGIN_ENABLED="true"; $env:ADMIN_DEV_PASSWORD="admin123"` trên PowerShell hoặc `ADMIN_DEV_LOGIN_ENABLED=true ADMIN_DEV_PASSWORD=admin123` trên bash trước lệnh trên.)*
+
 > [!NOTE]
-> Khi khởi động lần đầu tiên, **Flyway Migration** sẽ tự động chạy liên tiếp các script từ `V1` đến `V12` trong `backend-core/src/main/resources/db/migration/`:
+> Khi khởi động lần đầu tiên, **Flyway Migration** sẽ tự động chạy liên tiếp các script từ `V1` đến `V13` trong `backend-core/src/main/resources/db/migration/`:
 > - Tạo cấu trúc các bảng (`users`, `problems`, `test_cases`, `theories`, `submissions`,...).
-> - Tự nạp 250 bài tập thuật toán kèm bộ test case chuẩn hóa (`V3`, `V12`).
+> - Tự nạp 250 bài tập thuật toán kèm bộ test case chuẩn hóa (`V3`, `V12`, `V13`).
 > - Tự nạp 29 chuyên đề lý thuyết thuật toán (`V6`).
 > - Tự nạp starter code template (C++, Java, Python 3) cho tất cả 250 bài tập (`V8`, `V12`).
 > - Khởi tạo tài khoản Quản trị viên mặc định `admin@dapcode.io` với quyền `ROLE_ADMIN` (`V10`).
@@ -169,20 +175,13 @@ Mở cửa sổ **Terminal 3**:
 
 ```bash
 cd AI-service
-
-# 1. Tạo môi trường ảo Python
 python -m venv venv
+```
 
-# 2. Kích hoạt môi trường ảo:
-# Trên Windows:
-venv\Scripts\activate
-# Trên Linux/macOS:
-source venv/bin/activate
+Kích hoạt môi trường ảo (`venv\Scripts\activate` trên Windows hoặc `source venv/bin/activate` trên Linux/macOS), rồi cài gói và chạy:
 
-# 3. Cài đặt các thư viện phụ thuộc:
+```bash
 pip install -r requirements.txt
-
-# 4. Chạy service:
 uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload
 ```
 
@@ -203,12 +202,15 @@ Mở cửa sổ **Terminal 4**:
 
 ```bash
 cd DapcodeFrontend
-
-# 1. Cài đặt gói phụ thuộc npm
 npm install
-
-# 2. Khởi chạy máy chủ phát triển Vite
 npm run dev
+```
+
+Để build và chạy thử đúng bản production (ẩn toàn bộ nút Admin Dev/Mock):
+
+```bash
+npm run build
+npm run preview
 ```
 
 Mở trình duyệt và truy cập:
@@ -223,10 +225,10 @@ Mở trình duyệt và truy cập:
 - **Lộ trình học tập (`/roadmap`)**: Biểu đồ đồ thị tri thức tương tác (Roadmap DAG) theo chuẩn độ khó LeetCode.
 - **Danh sách bài tập (`/practice` hoặc `/problems`)**: Bảng bài tập dạng LeetCode Problems (lọc theo danh mục, độ khó Easy/Medium/Hard, trạng thái đã giải, tìm kiếm tức thì `Ctrl + K`).
 - **Workspace luyện code (`/problems/:slug`)**: Giao diện chia 3 khung chuẩn LeetCode:
-  - Khung trái: Tab *Description* (Markdown đề bài, ví dụ, ràng buộc), *Editorial*, *Solutions*, *Submissions*.
-  - Khung phải trên: Monaco Code Editor hỗ trợ đa ngôn ngữ (Python 3, Java, C++), tự động gợi ý phím tắt `Ctrl + Enter` (Run) và `Ctrl + Alt + Enter` (Submit).
+  - Khung trái: Tab *Description* (Markdown đề bài, ví dụ, ràng buộc), *Editorial*, *Solutions*, *Submissions* (lịch sử tối đa 50 lần nộp gần nhất của riêng bài tập đó, hỗ trợ xem & nạp lại code).
+  - Khung phải trên: Monaco Code Editor hỗ trợ đa ngôn ngữ (Python 3, Java, C++), tự động gợi ý phím tắt `Ctrl + Enter` (Run) và `Ctrl + Alt + Enter` (Submit), giới hạn mã nguồn tối đa `64 KB`.
   - Khung phải dưới: Console Drawer cho phép chỉnh sửa Custom Testcases và hiển thị kết quả chấm bài chi tiết qua Server-Sent Events (SSE).
-  - Góc phải dưới: AI Tutor Drawer trò chuyện theo phương pháp Socratic, gợi ý tư duy thuật toán mà không tiết lộ mã nguồn.
+  - Góc phải dưới: AI Tutor Drawer trò chuyện theo phương pháp Socratic, tự động đính kèm ngữ cảnh bài tập & test case lỗi gần nhất, có bộ lọc chống lộ code hoàn chỉnh.
 - **Bài giảng lý thuyết (`/theories`)**: 29 chuyên đề thuật toán từ cơ bản đến nâng cao.
 
 ---
@@ -236,11 +238,11 @@ Mở trình duyệt và truy cập:
 Trang quản trị được bảo vệ chặt chẽ bởi `AdminRoute`, chỉ cho phép tài khoản có quyền **`ROLE_ADMIN`** truy cập.
 
 #### 🔑 Cách đăng nhập quyền Admin:
-- **Cách 1 (Nhanh nhất khi dev / test):**
-  1. Bấm nút **Sign In** ở góc trên bên phải Navbar.
-  2. Chọn nút màu cam: **"Đăng nhập quyền Admin (Dev / Test)"**.
-  3. Bấm vào Avatar $\rightarrow$ chọn **"Trang Quản trị (Admin)"** hoặc truy cập thẳng `http://localhost:5173/admin`.
-- **Cách 2 (Sử dụng tài khoản Google thật):**
+- **Cách 1 (Chế độ Dev / Test cục bộ):**
+  1. Khởi chạy `backend-core` kèm biến môi trường `ADMIN_DEV_LOGIN_ENABLED=true` và `ADMIN_DEV_PASSWORD=admin123`, đồng thời chạy Frontend bằng `npm run dev` *(các nút Admin Dev chỉ hiện ở môi trường dev và tự bị loại bỏ hoàn toàn khi `npm run build`)*.
+  2. Bấm **Sign In** ở góc trên bên phải Navbar $\rightarrow$ chọn **"Đăng nhập quyền Admin (Dev / Test)"** (hoặc truy cập `http://localhost:5173/admin`).
+  3. Sau lần đăng nhập đầu tiên, Backend tự băm mật khẩu bằng **BCrypt** lưu vào cột `password_hash` trong PostgreSQL — từ các lần sau bạn có thể tắt `ADMIN_DEV_LOGIN_ENABLED` mà vẫn đăng nhập bằng tài khoản + mật khẩu bình thường.
+- **Cách 2 (Sử dụng tài khoản Google thật — khuyên dùng cho production):**
   1. Đăng nhập Google bình thường vào Dapcode.
   2. Mở cơ sở dữ liệu PostgreSQL và chạy câu lệnh nâng quyền:
      ```sql
@@ -273,10 +275,7 @@ cd seedingData
    ```
 2. **Cào & Chuẩn hóa bài giảng lý thuyết bằng Gemini API:**
    ```bash
-   # Chạy thử nghiệm 2 bài đầu tiên
    python seed_theory.py --limit 2
-
-   # Chạy toàn bộ và tự sao chép sang migrations của backend:
    python seed_theory.py --copy-to-migrations
    ```
 Chi tiết cấu hình xem tại [seedingData/README.md](seedingData/README.md).
@@ -288,9 +287,8 @@ Chi tiết cấu hình xem tại [seedingData/README.md](seedingData/README.md).
 ### ❓ Lỗi 1: Cổng 5432 đã bị chiếm dụng (PostgreSQL Conflict)
 - **Nguyên nhân**: Máy tính đã có dịch vụ PostgreSQL cục bộ cài sẵn đang chạy ngầm.
 - **Cách khắc phục**:
-  - Dừng dịch vụ PostgreSQL cục bộ:
+  - Dừng dịch vụ PostgreSQL cục bộ (Windows PowerShell):
     ```powershell
-    # Windows:
     Stop-Service postgresql*
     ```
   - Hoặc đổi cổng ánh xạ ngoài trong file `infra/database/docker-compose.db.yml` (ví dụ `5433:5432`) và cập nhật `spring.datasource.url` trong `backend-core/src/main/resources/application.yaml`.
@@ -309,20 +307,21 @@ Chi tiết cấu hình xem tại [seedingData/README.md](seedingData/README.md).
 
 ---
 
-### ❓ Lỗi 3: Backend không kết nối được tới AI Service
-- **Hiện tượng**: Bấm "Hỏi AI Tutor" trên Workspace báo lỗi kết nối hoặc phản hồi chậm.
+### ❓ Lỗi 3: Backend không kết nối được tới AI Service (hoặc lỗi `401 Unauthorized`)
+- **Hiện tượng**: Bấm "Hỏi AI Tutor" trên Workspace báo lỗi kết nối, lỗi `401`, hoặc phản hồi chậm.
 - **Cách khắc phục**:
-  1. Đảm bảo Terminal chạy `AI-service` đang lắng nghe trên cổng `8000`.
+  1. Đảm bảo Terminal chạy `AI-service` đang lắng nghe trên cổng `8000` (`curl http://localhost:8000/health`).
   2. Kiểm tra `GROQ_API_KEY` trong file `AI-service/.env` có hợp lệ hay không.
-  3. Kiểm tra file `backend-core/src/main/resources/application.yaml` có trỏ đúng `ai-service.base-url: http://localhost:8000`.
+  3. Kiểm tra `AI_INTERNAL_API_KEY` (bên `backend-core`) và `INTERNAL_API_KEY` (bên `AI-service/.env`) **phải trùng nhau** (mặc định local đều là `dev-internal-ai-key`).
+  4. Kiểm tra file `backend-core/src/main/resources/application.yaml` có trỏ đúng `ai-service.base-url: http://localhost:8000`.
 
 ---
 
-### ❓ Lỗi 4: Không vào được trang Admin (`/admin` bị chuyển hướng về `/roadmap`)
-- **Nguyên nhân**: Người dùng chưa đăng nhập hoặc tài khoản chưa có vai trò `ROLE_ADMIN`.
+### ❓ Lỗi 4: Không đăng nhập được Admin hoặc bị từ chối truy cập `/admin`
+- **Nguyên nhân**: Tài khoản chưa có vai trò `ROLE_ADMIN`, chưa có `password_hash` dạng BCrypt trong DB, hoặc `ADMIN_DEV_LOGIN_ENABLED` đang là `false` (mặc định).
 - **Cách khắc phục**:
-  - Bấm **Sign In** trên Navbar $\rightarrow$ chọn **"Đăng nhập quyền Admin (Dev / Test)"**.
-  - Hoặc kiểm tra trong database: `SELECT id, username, email, role FROM users;` để chắc chắn tài khoản có `role = 'ROLE_ADMIN'`.
+  - Khi chạy local lần đầu để tạo hash BCrypt cho `admin@dapcode.io`: khởi chạy `backend-core` kèm `ADMIN_DEV_LOGIN_ENABLED=true` và `ADMIN_DEV_PASSWORD=admin123`, rồi đăng nhập 1 lần qua nút **"Đăng nhập quyền Admin (Dev / Test)"** (chỉ hiện khi chạy `npm run dev`).
+  - Hoặc đăng nhập Google và nâng quyền trực tiếp trong PostgreSQL (`UPDATE users SET role = 'ROLE_ADMIN' WHERE email = '...';`).
 
 ---
 
