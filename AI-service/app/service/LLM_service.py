@@ -8,10 +8,12 @@ from app.schema.tutor import HintRequest, HintResponse
 
 logger = logging.getLogger(__name__)
 
-_FENCED_CODE_RE = re.compile(r"```([a-zA-Z0-9_+-]*)\s*\n(.*?)```", re.DOTALL)
+_FENCED_CODE_RE = re.compile(r"(```|~~~)([a-zA-Z0-9_+-]*)[ \t]*\n(.*?)\1", re.DOTALL)
 _REAL_CODE_LEAK_RE = re.compile(
     r"(?:\bdef\s+\w+\s*\(|\bclass\s+Solution\b|\bpublic\s+(?:class|int|void|boolean|String|List)\b|"
-    r"#include\s*<|\bstd::|\bvector\s*<|\bunordered_map\s*<|\bHashMap\s*<|\bSystem\.out\b|\bconsole\.log\b)"
+    r"#include\s*<|\bstd::|\bvector\s*<|\bunordered_map\s*<|\bHashMap\s*<|\bSystem\.out\b|\bconsole\.log\b|"
+    r"\bfor\s+[\w, ]{1,30}\bin\s+(?:range|enumerate)\s*\(|\bfor\s*\(\s*(?:int|long|auto|size_t)\b|"
+    r"\bwhile\s*\(|\breturn\s+\[)"
 )
 
 
@@ -26,8 +28,8 @@ def _sanitize_hint_output(text: str) -> str:
         return "Hiện AI Tutor chưa tạo được phản hồi phù hợp. Bạn thử bấm gửi lại nhé!"
 
     def _replace_fence(match: re.Match) -> str:
-        lang = (match.group(1) or "").strip().lower()
-        body = match.group(2) or ""
+        lang = (match.group(2) or "").strip().lower()
+        body = match.group(3) or ""
         if lang in ("pseudocode", "pseudo") and not _REAL_CODE_LEAK_RE.search(body):
             return f"```pseudocode\n{body.strip()}\n```"
         return (
